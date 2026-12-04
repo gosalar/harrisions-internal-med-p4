@@ -1,0 +1,499 @@
+[
+  {
+    "id": "077",
+    "number": 77,
+    "title": "Cancer Cell Biology",
+    "section": "neoplastic",
+    "author": "Jeffrey W. Clark, Dan L. Longo",
+    "minutes": 40,
+    "lede": "Malignant cells shed the brakes on division, death, and place. The chapter follows those failures from the cell cycle to vessels, metabolism, and immune escape.",
+    "bedside": "On rounds, a former smoker has a 1.6 cm lung adenocarcinoma and a single liver lesion. You explain that a mass near a centimeter already contains on the order of a billion cells, yet most are no longer dividing, so a drug aimed only at cycling cells leaves a quiet reservoir that can restart when the mass shrinks. Tissue genotyping still matters: EGFR, ALK, ROS1, MET, RET, BRAF, NTRK, and KRAS 12C each change the drug, and the liver lesion may not match the lung. You send both a tissue panel and circulating-tumor DNA, and you say that a deep response is not a cure. If the lesion later grows, the next question is a kinase-pocket mutation or a bypass pathway, not an automatic switch to an unrelated cytotoxic.",
+    "anchors": [
+      "A detectable primary mass is about 1 cm and about 10^9 cells; patients often present near 10^10 cells, and a lethal burden is usually 10^12 to 10^13 cells.",
+      "Growth fraction starts at 100% in the first malignant cell and is often under 5% at clinical presentation.",
+      "Telomeres are 15–20 kb of TTAGGG at birth; more than 90% of human cancers express high levels of telomerase.",
+      "Many normal cells stop after 25–50 population doublings in vitro; cultured fibroblasts may divide 30–50 times before crisis.",
+      "Aflatoxin exposure is linked to arginine-to-serine at p53 codon 249 and to hepatocellular carcinoma; germline p53 mutation causes Li-Fraumeni syndrome.",
+      "Kinase-inhibitor treatment of CML is associated with survival above 80% at 10 years. Adding rituximab to chemotherapy improves diffuse large B-cell lymphoma cure rates by about 15%.",
+      "KRAS 12C is the most common RAS mutation in lung cancer. PARP inhibitors are approved in selected BRCA-mutant ovarian, breast, prostate, and pancreatic cancers.",
+      "The stem-like fraction in AML and CML is estimated at under 1%. One model puts cancer stem cells at 0.001–1% of malignant cells.",
+      "Oxidative phosphorylation yields about 36 ATP per glucose, anaerobic glycolysis 2, and aerobic glycolysis about 4. In murine models, VEGF-pathway blockade normalizes tumor vessels for only about 5–6 days."
+    ],
+    "ideas": [
+      {
+        "term": "Oncogene",
+        "gloss": "A growth-promoting gene whose altered form drives proliferation. Viral animal-tumor genes led to the cellular originals; a single dominant mutant can start some leukemias, lymphomas, melanomas, and lung adenocarcinomas."
+      },
+      {
+        "term": "Tumor-suppressor gene",
+        "gloss": "A gene that normally blocks inappropriate cycle progression or survival. p53 and Rb are the prototypes, and cancers usually disable both copies or the pathways they control."
+      },
+      {
+        "term": "Gompertzian growth",
+        "gloss": "Tumor expansion slows as the mass enlarges because not every daughter cell stays in cycle and cell loss continues. The growth fraction falls long before the tumor is lethal."
+      },
+      {
+        "term": "Oncogene addiction",
+        "gloss": "Dependence on one activated signaling path for growth and survival, even if other paths are also abnormal. Blocking that node is selectively toxic to the addicted cell."
+      },
+      {
+        "term": "Synthetic lethality",
+        "gloss": "Loss of either of two functions is tolerated, but loss of both kills the cell. BRCA1 or BRCA2 loss plus PARP inhibition is the worked example."
+      },
+      {
+        "term": "Anoikis",
+        "gloss": "Apoptosis triggered by loss of attachment to extracellular matrix. A cell that metastasizes has to suppress this death signal."
+      },
+      {
+        "term": "Warburg effect",
+        "gloss": "Use of aerobic glycolysis by many cancer cells. Less ATP is made per glucose than by oxidative phosphorylation, but lactate and biosynthetic building blocks increase."
+      },
+      {
+        "term": "Angiogenic switch",
+        "gloss": "The transition in which pro-angiogenic signals outweigh inhibitors and the tumor recruits new vessels. Hypoxia, inflammation, and oncogene or suppressor lesions can tip that balance."
+      },
+      {
+        "term": "Vascular mimicry",
+        "gloss": "Tumor cells themselves form parts of vascular channels, often lined by matrix they secrete, rather than a pure endothelial tube."
+      },
+      {
+        "term": "Circulating tumor DNA",
+        "gloss": "DNA released into blood when cancer cells die. It can sample more of the heterogeneous tumor than one biopsy and is being studied for response, resistance, and earlier detection."
+      }
+    ],
+    "path": [
+      {
+        "id": "phenotype",
+        "kicker": "Definitions",
+        "title": "Monoclonal start, heterogeneous tumor",
+        "body": "A neoplasm is benign when proliferation is unregulated but the mass neither invades nor metastasizes. Malignancy adds both invasion and the ability to spread. Carcinomas come from epithelium, sarcomas from mesenchyme, and leukemias, lymphomas, and plasma-cell dyscrasias, including myeloma, from hematopoietic tissue. Nearly every cancer begins in one cell and is therefore monoclonal. It does not remain uniform. Genetic and epigenetic change, stroma, infiltrating cells, contacts, secreted factors, oxygen, and nutrients differ from region to region and between metastases. A treatment that kills most cells can leave a resistant subset that repopulates the mass. A few cancers are, at least at first, driven by one dominant gene: abl in chronic myeloid leukemia, braf in about half of melanomas, c-myc in Burkitt lymphoma, and egfr, alk, ros1, met, ret, braf, or ntrk in subsets of lung adenocarcinoma. Oncogenes were identified first as genes of viruses that cause animal tumors, then as altered versions of normal cellular genes. Most human cancers instead collect many lesions over years. The phenotype often advances from hyperplasia to adenoma, dysplasia, carcinoma in situ, and invasive cancer. Added capabilities include invasion, metastasis, angiogenesis, and remodeling of the extracellular environment. Normal adult cells resist that path with extensive DNA repair and a broad damage response.",
+        "points": [
+          "Benign growth lacks invasion and metastasis; malignant growth has both.",
+          "Names follow tissue of origin: carcinoma, sarcoma, or a hematopoietic neoplasm.",
+          "Monoclonal origin does not prevent later spatial and clonal heterogeneity.",
+          "Single early drivers include abl, braf, c-myc, and several lung adenocarcinoma kinases.",
+          "Most cancers move through recognizable preinvasive steps over many years."
+        ]
+      },
+      {
+        "id": "niche",
+        "kicker": "Organ logic",
+        "title": "Growth that ignores the niche",
+        "body": "In most organs only primitive cells proliferate. Differentiation removes that capacity, and stem-cell expansion waits on local receptors and on signals carried in blood. Without those cues the cell is quiescent: out of cycle, but able to return. Notch and STING participate in quiescence, but the full in-body circuit is still incomplete. The stop is environmental. Regenerating liver halts once the resected portion is replaced, and marrow halts when blood counts normalize. Cancer cells do not accept that they have outgrown the parent niche. A detectable primary is about 1 cm and about 10^9 cells. Presentation is often near 10^10 cells, and a lethal burden is usually 10^12 to 10^13. Human tumors follow Gompertzian kinetics. Not every daughter divides, rates differ inside the mass, and cell loss continues, so the growth fraction falls from 100% in the first malignant cell to often under 5% at diagnosis. That fraction resembles marrow and gut epithelium, which helps explain toxicity from drugs aimed at dividing cells. Hypoxia, starvation, irreparable damage without apoptosis, and normal neighboring cells all slow the mass. A quiet subset can still restart when treatment improves local conditions. Marrow speeds up after injury and then stops. A tumor speeds up and has no production goal at which to stop.",
+        "points": [
+          "Quiescence is reversible G0, not terminal differentiation.",
+          "Liver and marrow stop when the physiologic deficit is replaced; tumors do not.",
+          "Clinical masses are already huge, but the cycling fraction is usually small.",
+          "Gompertzian kinetics means birth minus death, not endless doubling of every cell.",
+          "Cell extrusion of unneeded or mutant cells can fail and may contribute to spread."
+        ]
+      },
+      {
+        "id": "pediatric",
+        "kicker": "Age",
+        "title": "Why childhood cancers behave differently",
+        "body": "Genetic and other molecular change is as central in childhood cancer as in adult cancer, but the host and the genome are not the same. Pediatric cancers are much less common, have a different spectrum, and do not share the same weight of environmental and lifestyle risk. Many begin during embryogenesis. Typical tissues are mesodermal, including sarcomas and hematologic cancers such as acute lymphoblastic leukemia and lymphomas, or ectodermal, including neuronal tumors of brain and spinal cord. They generally carry fewer genetic changes and a lower mutational burden than adult cancers. Two clinical consequences follow from that biology and from the patient. Less genetic complexity means fewer coexisting escape tracks, and children can usually tolerate more intensive chemotherapy than older adults. Childhood cancers are therefore, as a group, much more responsive to chemotherapy and are cured more often. That contrast should not be flattened into a claim that pediatric tumors are trivial or that an adult solid-tumor regimen can simply be intensified in reverse. An adult carcinoma shaped by years of stepwise damage and broad clonal diversity will not answer a cytotoxic program the way a less complex childhood leukemia does. The practical lesson is to read mutational burden, tissue of origin, and tolerable dose intensity together before predicting response.",
+        "points": [
+          "The mutation principle is shared; epidemiology, spectrum, and burden are not.",
+          "Many pediatric cancers start in embryonic mesoderm or neuroectoderm.",
+          "Fewer genetic lesions and greater chemotherapy tolerance both favor cure.",
+          "Do not extrapolate childhood response rates to genetically complex adult carcinomas."
+        ]
+      },
+      {
+        "id": "cell-cycle",
+        "kicker": "Checkpoints",
+        "title": "Brakes at G1, G2, and the spindle",
+        "body": "The division cycle runs through G1, S, G2, and M, and cells can leave it for quiescent G0. Surveillance is tightest at G1/S, at G2/M, and at the spindle during mitosis. Proteins that enforce those stops are tumor suppressors when intact. p53 and Rb are the central examples, and nearly every cancer disables the G1 checkpoint in at least one way. In G1 the cell asks whether DNA, repair machinery, replicative enzymes, nucleotides, and energy are adequate. Rb is the brake. Sequential cyclin-dependent kinases phosphorylate it only when the cell is ready, releasing E2F/DP1 and turning on S-phase genes. If the cell is not ready, p21Cip1/Waf1, p16Ink4a, and p27Kip1 can block those kinases. After the genome has been duplicated, a second inventory asks whether every segment was copied once and repaired, and whether chromosome number and DNA content are right, before mitosis builds two daughters. Damage at that point normally calls p53. During M, chromosomes must attach to the spindle, DNA content should not sit above or below 4n, and centromeres must be paired. Failure should start death rather than yield aneuploid daughters. A broken spindle checkpoint lets aneuploidy accumulate, and in some tumors it is the dominant genetic feature. In others the primary lesion is failed DNA repair rather than failed chromosome counting.",
+        "points": [
+          "Rb releases E2F/DP1 only after CDK phosphorylation.",
+          "p21, p16Ink4a, and p27Kip1 can stop CDKs when G1 is not ready.",
+          "Almost every cancer has a G1 defect that allows S phase despite a faulty setup.",
+          "The spindle checkpoint is meant to prevent aneuploid daughters.",
+          "Tumors tend to show either abnormal chromosome number or defective repair, not both."
+        ]
+      },
+      {
+        "id": "p53-repair",
+        "kicker": "Genome",
+        "title": "p53, virus, and the repair choice",
+        "body": "p53 is kept scarce by mdm2, a ubiquitin ligase that both blocks and degrades it. DNA damage activates ATM, the related kinase ATR, and Chk1 and Chk2. Phosphorylation releases p53, which then halts the cycle, induces repair, or starts apoptosis if damage is severe. Oncogenes open a second door. Myc and E2F raise p14ARF from the Ink4a locus that also encodes p16Ink4a. ARF competes for mdm2, so p53 accumulates and can arrest the cell through p21, kill it, or lock it in irreversible G1 senescence. The p53 gene on 17p is among the most often mutated genes. Typically one allele is mutated in the tumor and the other is deleted or silenced. Aflatoxin changes arginine to serine at codon 249 and is linked to hepatocellular carcinoma. Germline mutation causes Li-Fraumeni syndrome. Overexpressed mdm2 can disable p53 without a p53 mutation, and either route favors chromosomal instability. Human papillomavirus removes both brakes at once: E6 speeds p53 turnover and E7 inhibits Rb, and both are required to transform epithelium. Repair may instead fail at mismatch repair or at break, cross-link, or excision repair. Tumors usually have either aneuploidy or a repair defect, not both, and further DNA injury from chemotherapy or radiation can exploit that gap. Restoring a lost suppressor remains much harder than inhibiting an active oncogene.",
+        "points": [
+          "mdm2 both blocks and degrades p53 until ATM/ATR and Chk1/Chk2 release it.",
+          "The oncogene checkpoint runs through p14ARF, not through the initial DNA-damage kinases.",
+          "Two-hit loss is typical: mutation of one allele plus deletion or silencing of the other.",
+          "HPV E6 and E7 disable p53 and Rb together.",
+          "Signature damage matters: aflatoxin codon 249, and germline disease in Li-Fraumeni syndrome."
+        ]
+      },
+      {
+        "id": "senescence",
+        "kicker": "Telomeres",
+        "title": "Arrest, crisis, and telomerase",
+        "body": "Cellular senescence is permanent exit from the cycle while the cell stays alive. It can block a nascent tumor, yet secretions from senescent cells can later feed tumor-promoting inflammation. In culture most normal cells cannot grow forever. Fibroblasts may divide 30 to 50 times and then enter crisis, often as p21 rises. A few cells emerge with changes that allow unrestrained growth. DNA polymerase cannot finish chromosome tips, so telomeres shorten every division. At birth they are 15 to 20 kb of TTAGGG repeats, folded into a protective T-loop. A critically short telomere trips a p53 checkpoint. Unprotected ends then fuse or rearrange and usually kill the cell. Loss of Rb and p53 lets cells pass that barrier, a step thought critical for most cancers, usually by turning telomerase back on. Telomerase adds TTAGGG to the 3-prime end through the reverse transcriptase hTERT and an RNA template. Ordinary somatic cells lack enough activity. Stem cells of marrow, gut, skin, and the germline are exceptions. More than 90% of human cancers express high telomerase and avoid crisis. Normal stem cells need the enzyme too, so inhibiting it is not tumor-specific. Inherited telomerase failure causes dyskeratosis congenita, marrow failure, and higher leukemia risk, sometimes with lung or liver fibrosis. Radiation, chemotherapy, reactive oxygen, and oncogenes can impose a similar arrest.",
+        "points": [
+          "Senescence can suppress a clone or, through inflammation, support one.",
+          "The in vitro arrest after many doublings is real; its importance inside patients is still uncertain.",
+          "Bypass of telomere crisis usually means telomerase, especially hTERT, is back on.",
+          "More than 90% of cancers keep telomerase high enough for indefinite division.",
+          "Dyskeratosis congenita shows that too little telomerase also causes disease, including marrow failure."
+        ]
+      },
+      {
+        "id": "signaling",
+        "kicker": "Kinases",
+        "title": "Short-lived signals that cancer locks on",
+        "body": "Signals arrive from neighbors, stroma, distant hormones, or the cell itself. Tyrosine kinases and serine/threonine kinases dominate cancer pathways, MEK can modify both threonine and tyrosine, and phosphatases make a normal signal brief. Three receptor-tyrosine-kinase routes cross-talk. Grb2/mSOS turns on Ras, which engages Raf, MEK, and ERK1/2, feeding AP-1, serum-response factor, Myc, cyclin D1, and CDK complexes. PI3K converts PIP2 to PIP3, a dock for PDK1 and Akt. PDK1 acts on Akt and mTOR; Akt opposes apoptosis and advances the cycle; mTOR and p70S6K raise protein synthesis. PLC-gamma makes diacylglycerol and raises calcium, activating protein kinase C. Cytokine receptors use JAK to phosphorylate STAT proteins, and integrins use FAK and c-Src to reshape the cytoskeleton. Mutation, amplification, or translocation can hold a receptor or a downstream node on, driving proliferation, survival, migration, and angiogenesis. EGFR-mutant lung cancer responds to osimertinib and related inhibitors. Other lung cancers are treated through ALK, ROS1, NTRK, MET, HER2, or RET. BRAF inhibitors are highly active in melanoma and thyroid cancer and are combined with partners for lung, colon, and other BRAF V600E tumors. MEK blockade also works in BRAF-mutant melanoma, and combined BRAF plus MEK inhibition beats either drug alone, including in BRAF-mutant lung cancer. JAK inhibitors are used when JAK2 drives a myeloproliferative neoplasm.",
+        "points": [
+          "RAS–RAF–MEK–ERK, PI3K–Akt–mTOR, and PLC-gamma are the three RTK-linked maps.",
+          "JAK–STAT and integrin–FAK–Src signaling sit outside classical growth-factor RTKs.",
+          "A pathway drawn as a straight line still cross-talks with the others.",
+          "BRAF plus MEK blockade is stronger than either inhibitor alone in BRAF-mutant melanoma.",
+          "Lock-on can come from mutation, amplification, or a chromosomal translocation."
+        ]
+      },
+      {
+        "id": "targeted-use",
+        "kicker": "Drugs",
+        "title": "Matching a drug to a lesion, then to resistance",
+        "body": "Imatinib is effective against BCR-ABL in CML and against mutant KIT or PDGFR-alpha in GIST. Ponatinib retains activity against T315I, the ATP-pocket mutant that blocks earlier ABL inhibitors. Idelalisib inhibits PI3K-delta in CLL. Alpelisib is aimed at PIK3CA-mutant breast cancer. Everolimus and temsirolimus inhibit mTOR and are active in renal cell carcinoma and in selected well-differentiated nonfunctional neuroendocrine tumors; everolimus is also used in breast cancer. Genotyping now guides treatment of metastatic lung, gastroesophageal, melanoma, breast, and colorectal cancer, and adjuvant breast cancer. DNA shed into blood can sample more than one site and may track response, resistance, and recurrence, or detect cancer earlier if the test is specific enough. No targeted drug alone has cured a cancer, although CML survival exceeds 80% at 10 years and HER2 antibodies plus chemotherapy improve breast-cancer survival. Resistance is expected. Pocket mutations block ATP-competitive drugs, other pathways bypass the block, and off-target kinase effects limit dose. Antibody–drug conjugates deliver toxin to CD30, HER2, CD33, CD22, or CD79b. Combinations change cure rates: rituximab adds about 15% to chemotherapy cure in diffuse large B-cell lymphoma. Trastuzumab plus chemotherapy is active in HER2-high breast, gastric, and esophageal cancer and can be deepened with pertuzumab or, in HER2-positive gastric and esophageal cancer, with pembrolizumab.",
+        "points": [
+          "Ponatinib is the BCR-ABL inhibitor identified against T315I; asciminib inhibits BCR-ABL allosterically.",
+          "A blood DNA assay can see heterogeneity that one biopsy misses, but sensitivity and specificity still limit use.",
+          "Targeted monotherapy controls some diseases for years and has not by itself been curative.",
+          "Ask whether resistance is a drug-blocking mutation or a bypass pathway before choosing the next agent.",
+          "Hormone receptors are drugs targets too: tamoxifen, aromatase inhibitors, and androgen blockade."
+        ]
+      },
+      {
+        "id": "hormones-ras",
+        "kicker": "Addiction",
+        "title": "RAS, transcription factors, and hormone receptors",
+        "body": "RAS mutations, especially KRAS, are the most common oncogene mutations and are hard to drug because RAS is not a kinase. It is active bound to GTP and inactive bound to GDP, and active RAS preferentially binds BRAF. Inhibitors of KRAS 12C, the most common RAS mutation in lung cancer, are approved for those lung cancers. Oncogene addiction is the vulnerability this creates. A cell that depends on one activated path can be killed by blocking it, as when a BRAF-mutant cell dies after MEK inhibition. NF-kappaB is a second kind of target. The p65/p50 dimer is held in the cytoplasm by I-kappa-B until IKK marks that inhibitor for proteasomal destruction. Free NF-kappaB then turns on survival genes. Bortezomib, carfilzomib, and ixazomib produce remissions in myeloma partly by preserving I-kappa-B, and also by stabilizing many other proteins. Tamoxifen can regress metastatic ER-positive breast cancer and reduce recurrence. It blocks the receptor in breast but can stimulate uterus, with a small rise in uterine cancer. Aromatase inhibitors block androgen-to-estrogen conversion in breast and fat, outperform tamoxifen in postmenopausal ER-positive disease, and are sometimes used before menopause together with an LHRH agonist. Prostate cancer is deprived of androgen by orchiectomy or LHRH agonists or antagonists, by androgen-receptor blockade, or by inhibiting CYP17, which makes androgens from cholesterol.",
+        "points": [
+          "KRAS 12C is druggable; most other RAS mutants remain much harder because RAS is a GTP switch.",
+          "Addiction means one mutant path has become the survival path, so a downstream inhibitor can still work.",
+          "Myeloma proteasome inhibitors act partly, not only, by keeping I-kappa-B intact.",
+          "Tamoxifen is tissue-selective: antagonist in breast, agonist in bone and uterus.",
+          "Aromatase inhibitors are preferred over tamoxifen for many postmenopausal ER-positive patients."
+        ]
+      },
+      {
+        "id": "synthetic",
+        "kicker": "Lethal pairs",
+        "title": "Synthetic lethality when a suppressor is gone",
+        "body": "Replacing a deleted tumor suppressor is much harder than inhibiting an activated oncogene, because the protein is often missing and normal function is difficult to restore. Synthetic lethality is the workaround. Loss of either of two genes is tolerated, but loss of both kills the cell, so a drug against the second gene can kill a tumor that already lost the first. BRCA1 or BRCA2 loss removes homologous recombination, the accurate repair of double-strand breaks. PARP proteins help repair single-strand breaks. Blocking PARP is therefore lethal mainly in the BRCA-deficient cell, which falls back on error-prone nonhomologous end joining. PARP inhibitors are approved for BRCA-mutant ovarian, breast, and pancreatic cancers, and the approval list also includes prostate cancer, with the caveat that not every agent is approved for every one of those cancers. The same search can find a partner gene that an oncogene-addicted cell cannot spare. Other selective liabilities can be paired this way, including cyclin and CDK abnormalities, Bcl-2 or NF-kappaB survival programs, KRAS-driven glucose uptake, stromal dependence, and VEGF made in response to HIF-2alpha in renal cell carcinoma. Resistance to blocking one oncogene path still almost always appears. Isogenic cells that differ only in a repair gene are one way to screen for the next lethal partner.",
+        "points": [
+          "Synthetic lethality kills only when two vulnerabilities are present together.",
+          "PARP inhibition is selective because homologous recombination is already gone.",
+          "Approved use is tied to BRCA-mutant ovarian, breast, pancreatic, and prostate cancers, not to every solid tumor.",
+          "The strategy is a substitute for putting a deleted suppressor back.",
+          "Addiction and synthetic lethality are related ideas: both exploit a dependency the normal cell does not share."
+        ]
+      },
+      {
+        "id": "epigenome",
+        "kicker": "Chromatin",
+        "title": "Silencing that does not change the code",
+        "body": "Epigenetic change alters expression across at least one division without changing the DNA letters. The tools are cytosine methylation, mainly at CpG sites, histone acetylation or methylation, and higher-order folding. Hypermethylation often silences the remaining allele of a tumor suppressor after the other copy is mutated or deleted. Hypomethylation is common as well. Methylation patterns in circulating DNA may mark cancer more specifically than mutations alone. Acetylation of histone H3 and H4 tails opens chromatin. Unlike a deletion, the mark can be reversed. Methylated p16Ink4a in some pancreatic cancers and in myeloma leaves CDK4/cyclin D unchecked. VHL, BRCA1, and STK11 can be silenced in sporadic renal, breast, and colon cancers. MLH1 silencing contributes to sporadic microsatellite-unstable colon cancer, and MSH2 can be silenced when the 3-prime end of EPCAM is mutated in a subset of hereditary nonpolyposis colon cancer. PML-RARalpha from t(15;17) recruits deacetylases and freezes acute promyelocytic leukemia at the promyelocyte stage. All-trans retinoic acid releases that block, and the maturing cells can infiltrate the lung. HDAC inhibitors are approved in cutaneous and peripheral T-cell lymphoma and in myeloma. The demethylating agent 5-aza-2-deoxycytidine is approved in myelodysplastic syndrome but is poorly soluble and myelosuppressive. MicroRNAs, about 22 nucleotides, and longer noncoding RNAs also rewire expression, but RNA drugs are not yet routine.",
+        "points": [
+          "Two-hit silencing is often mutation plus methylation of the remaining allele.",
+          "ATRA is the paradigm for reversing a fusion-driven chromatin block in acute promyelocytic leukemia.",
+          "HDAC inhibitors are approved in specified T-cell lymphomas and myeloma, not as general solid-tumor drugs.",
+          "MLH1 or MSH2 silencing produces mismatch-repair failure and microsatellite instability.",
+          "miRNA and lncRNA patterns are real cancer biology; targeted RNA therapy is still investigational."
+        ]
+      },
+      {
+        "id": "cell-death",
+        "kicker": "Survival",
+        "title": "Apoptosis, autophagy, and pumps",
+        "body": "Cancer blocks the death programs that oncogene stress would normally trigger. Extrinsic apoptosis starts when Fas ligand or TRAIL cross-links CD95/Fas or DR4 and DR5, recruiting FADD and caspase-8, then effector caspases-3 and -7. Intrinsic apoptosis releases cytochrome c and SMAC from mitochondria after DNA damage, detachment, oncogene stress, or growth-factor loss. Cytochrome c, dATP, APAF-1, and caspase-9 activate the same executioners, while SMAC inhibits inhibitor-of-apoptosis proteins. Bcl-2, Bcl-XL, and Mcl-1 restrain Bax and Bak. BH3-only proteins, including Bad, Bim, Bid, Puma, and Noxa, let Bax or Bak porate the outer membrane. The local ratio decides the outcome. Follicular lymphoma overexpresses Bcl-2 through t(14;18); Bcl-2 is also high in CLL and in prostate, breast, lung cancer, and melanoma. Venetoclax, a BH3 mimetic, is approved for refractory CLL with 17p deletion and is active in AML. TRAIL agonists look selective in the laboratory, perhaps because normal cells have decoy receptors or FLIP, but meaningful clinical activity is not yet shown. PI3K/Akt, NF-kappaB, and silencing of APAF-1 or caspase-8 raise the death threshold. Other regulated deaths, still incompletely mapped in cancer, include pyroptosis, ferroptosis, and necroptosis. Autophagy can clear damaged organelles early, then help an established tumor survive chemotherapy. P-glycoprotein exports anthracyclines and vinca alkaloids, and blocking that one pump has not reliably reversed clinical resistance.",
+        "points": [
+          "Extrinsic death uses death receptors and caspase-8; intrinsic death uses mitochondria, cytochrome c, and caspase-9.",
+          "Whether the inner path fires depends on antiapoptotic Bcl-2 relatives versus BH3-only proteins.",
+          "Venetoclax is a BCL2-directed BH3 mimetic, not a general poison of every survival protein.",
+          "Autophagy can be antitumor early and protumor once the cancer is established and stressed.",
+          "P-glycoprotein explains some anthracycline and vinca resistance, but blocking it alone has not solved multidrug resistance."
+        ]
+      },
+      {
+        "id": "metastasis",
+        "kicker": "Spread",
+        "title": "Leaving, arriving, and living in bone",
+        "body": "Most deaths from solid tumors come from metastasis. Invasion requires adhesion to basement membrane, local proteolysis, and movement through the opening. Loss of matrix contact normally triggers anoikis, so that death program has to be suppressed. Many epithelial cancers, though not all, also undergo epithelial-to-mesenchymal transition, trading anchors for motility while keeping unregulated proliferation. In the circulation they must exit again, find a niche, evade immunity, and recruit vessels. Oligoclonal clusters establish metastases more readily than single cells. The rate-limiting step is survival and expansion at the distant site. Quiescent cells there can evade both immunity and drugs aimed at division. HER2 increases the metastatic potential of breast cancer, and adjuvant trastuzumab improves survival when HER2 is positive. Preclinical contributors include HIF-1 and HIF-2, cMET, VEGFR, SRC, focal adhesion kinase, matrix metalloproteinases 1 and 2, and COX-2. Loss of metastasis-suppressor genes, which normally promote apoptosis, restrain division, or limit migration, favors spread. Bone shows what a foreign niche demands. Metastases cause pain, fracture, and hypercalcemia. Osteoclasts require RANK, stroma supplies RANK ligand, and osteoprotegerin is a decoy. Tumors secrete PTH, PTH-related peptide, IL-1, or Mip1 and tilt the balance toward resorption. Myeloma activates osteoclasts and inhibits osteoblasts, producing lytic lesions. Denosumab blocks RANK ligand, and bisphosphonates inhibit osteoclast function.",
+        "points": [
+          "Invasion is adhesion, proteolysis, then movement; anoikis must be turned off.",
+          "EMT is important for many epithelial metastases and unnecessary for some.",
+          "The bottleneck is growth at the distant site, not entry into the circulation.",
+          "Clusters of cells can establish metastases more readily than single cells.",
+          "Bone destruction is a RANKL-high state; denosumab and bisphosphonates interrupt osteoclasts."
+        ]
+      },
+      {
+        "id": "stem-cells",
+        "kicker": "Reservoirs",
+        "title": "Stem-like cells and adaptive resistance",
+        "body": "Only a minority of normal cells can renew a tissue, and tumors show a similar split. Few cells start colonies in culture or form tumors efficiently in NOD/SCID mice. In AML and CML that fraction is estimated below 1%. These cells are Thy1-negative, CD34-positive, and CD38-negative, lack other differentiation markers, and resemble stem cells that have escaped homeostatic control. One model places them at 0.001 to 1% of cancer cells. They renew without limit but cycle slowly. Bulk growth comes from an expanded stem pool, an unregulated transit-amplifying population, and failed apoptosis. Many relapses are the reservoir growing back after the bulk was killed. The phenotype is also not fixed. Epithelial-to-mesenchymal transition can give other epithelial cells stem-like behavior, so treating only today’s stem-like fraction will not erase self-renewal. Normal niches use asymmetric division plus sonic hedgehog, Notch, beta-catenin, telomerase, and Bmi-1, while restraining p16Ink4a/Arf and p53. Cancer stem cells keep renewal and ignore those cues. Plasticity widens resistance further: poor drug delivery, altered uptake, metabolism, target level or sequence, pathway switching, DNA-damage handling, blocked apoptosis, and immune evasion. Most metastatic cancers eventually resist the regimen in use. Germ-cell tumors are the stated exception that chemotherapy can still cure after spread.",
+        "points": [
+          "A small, slowly cycling subset can initiate leukemia experimentally and express a primitive CD34-positive, CD38-negative phenotype.",
+          "Bulk tumor growth is mostly transit-amplifying cells, not the stem-like fraction itself.",
+          "EMT means stem-like behavior can be acquired, so the target cannot be limited to today’s stem phenotype.",
+          "Resistance is a menu: delivery, efflux, metabolism, target mutation, pathway switching, and immune escape.",
+          "Metastatic germ-cell tumors are the chapter’s exception to inevitable chemotherapy resistance."
+        ]
+      },
+      {
+        "id": "metabolism",
+        "kicker": "Fuel",
+        "title": "Aerobic glycolysis, oncometabolites, and obesity",
+        "body": "Cancer cells must build biomass and still make ATP, and cells inside one tumor do not share one program. Many use aerobic glycolysis, the Warburg effect, converting glucose to lactate even when oxygen is present. Differentiated cells in oxygen use oxidative phosphorylation, about 36 ATP per glucose. Anaerobic glycolysis yields about 2 ATP and aerobic glycolysis about 4, favoring building blocks. FDG-PET detects the glucose avidity. cMYC, HIF1, RAS, p53, pRB, and AKT help set the shift. Approved mTOR inhibitors touch this network: temsirolimus in renal cell carcinoma and everolimus in breast cancer, neuroendocrine tumors, and renal cell carcinoma. Glutamine is a second inefficient fuel. IDH1 and IDH2 mutations recur in gliomas, AML, and intrahepatic cholangiocarcinoma. They make 2-hydroxyglutarate instead of alpha-ketoglutarate, disturbing methylation dioxygenases and blocking differentiation. Mutant IDH inhibitors are approved in IDH-mutant AML and cholangiocarcinoma, and a dual inhibitor is approved for IDH-mutant low-grade gliomas and astrocytomas. Metformin can activate AMPK downstream of LKB1, but a clear anticancer role is not established. Obesity raises the risk of postmenopausal breast, colorectal, ovarian, endometrial, esophageal, gallbladder, thyroid, and kidney cancers. Candidate links include insulin, IGF-1, leptin, IL-6, and TNF-alpha. Survival effects diverge, with worse outcomes in some breast cancers, possibly better survival in some advanced colorectal cancers, and stronger checkpoint-inhibitor effect in obese patients.",
+        "points": [
+          "Warburg metabolism trades ATP yield for biosynthetic intermediates and shows up on FDG-PET.",
+          "IDH mutations create 2-hydroxyglutarate, a methylation poison, and are directly druggable in named cancers.",
+          "mTOR inhibitors are the metabolism-adjacent drugs already in routine use for specified tumors.",
+          "Metformin is biologically plausible through AMPK and is not an established cancer drug.",
+          "Obesity is a risk state with mixed effects on survival and on immunotherapy response."
+        ]
+      },
+      {
+        "id": "microenvironment",
+        "kicker": "Neighborhood",
+        "title": "The angiogenic switch and its signals",
+        "body": "A tumor contains more than malignant cells. Lymphocytes, macrophages and other myeloid cells, endothelium, nerves, fibroblasts, fat, matrix, and secreted factors cross-talk. The mix shapes metabolism, growth, plasticity, metastasis, immune escape, and drug resistance. New vessels are one product of that conversation. The angiogenic switch is the moment pro-angiogenic signals outweigh inhibitors, driven by hypoxia, inflammation, or lesions in oncogenes and suppressors. Endothelium is stimulated, proteases open matrix, cells migrate, and tubes form. Some tumors simply co-opt nearby host vessels. Most secrete VEGF and sprout. HIF-1 contributes more to the metabolic response to hypoxia, and HIF-2 more to angiogenesis. VHL, an E3 ubiquitin ligase, normally targets HIF for degradation; VHL loss in some renal cancers lets HIF and then VEGF persist. VEGF-A has at least four isoforms and binds VEGFR1 and VEGFR2. VEGFR2 is the more direct driver of endothelial proliferation, migration, and survival. In normal adult endothelium VEGFR1 can act as a decoy for VEGF-A, yet it still matters in embryos and in tumor angiogenesis. Stromal Ang1 binds Tie-2 and, with PDGF and basic FGF, keeps vessels nonleaky and covered by pericytes. Ang2 from remodeling endothelium competes with Ang1, strips that stability, and lets VEGF remodel the vessel. Sprouting cells also signal through ephrin-B2 and EPH and use integrins alpha-v beta-3, alpha-v beta-5, and alpha-5 beta-1.",
+        "points": [
+          "The microenvironment is an active, changing accomplice in growth and resistance.",
+          "The angiogenic switch is a balance tipping toward vessel formation, not a single mutation.",
+          "HIF-2 and VHL loss are a major route to VEGF, especially in renal cancer.",
+          "VEGFR2 drives endothelium; VEGFR1 can restrain VEGF-A in normal adult vessels.",
+          "Ang2 must destabilize Ang1/Tie-2 vessels before VEGF can sprout them effectively."
+        ]
+      },
+      {
+        "id": "antiangiogenic",
+        "kicker": "Vessels",
+        "title": "Abnormal flow and anti-VEGF treatment",
+        "body": "Tumor vessels are tortuous, dilated, and excessively branched, with few pericytes, uneven flow, hypoxic acidic pockets, and high interstitial pressure. Open junctions and a poor basement membrane make them leak, and absent intratumoral lymphatics raise pressure and impair drug delivery. Hypoxia selects apoptosis-resistant clones, often by loss of p53. Tumor cells may also line channels, called vascular mimicry. Lymphatic growth depends on VEGFR3 and its ligands VEGF-C and VEGF-D. VEGF-C levels correlate with regional node metastasis in lung, prostate, and colorectal cancer. Bevacizumab binds VEGF and modestly improves chemotherapy in colon, lung, ovarian, and cervical cancers, has immunotherapy combinations in renal cancer, and has activity alone in glioblastoma. Ramucirumab blocks VEGFR2 in gastric, colon, and lung cancer. Ziv-aflibercept traps VEGF-family ligands in colorectal cancer. Hypertension is the common adverse effect and is usually manageable. Uncommon serious risks include arterial thrombosis, such as stroke or myocardial infarction, bleeding, bowel perforation, and impaired wound healing. Renal cell carcinoma is particularly sensitive to VEGF blockade. A HIF-2alpha inhibitor is approved for renal cell carcinoma, pancreatic neuroendocrine tumors, and hemangioblastomas in germline VHL disease. Approved immunotherapy pairings include durvalumab plus bevacizumab in hepatocellular carcinoma and lenvatinib plus pembrolizumab in endometrial cancer and renal cell carcinoma. In mice, early VEGF blockade normalizes vessels for only about 5 to 6 days before continued treatment collapses them.",
+        "points": [
+          "Leaky high-pressure vessels are a delivery barrier, not just a nutrient supply.",
+          "Vascular mimicry means some channels are lined by tumor cells rather than endothelium.",
+          "VEGF antibodies and VEGF-receptor blockers are modest partners, strongest in selected cancers such as renal cell carcinoma.",
+          "Expect hypertension; watch for rare thrombosis, bleeding, perforation, and wound failure.",
+          "Any normalization window is brief, about 5–6 days in murine models."
+        ]
+      },
+      {
+        "id": "immune-escape",
+        "kicker": "Immunity",
+        "title": "How a cancer hides in plain sight",
+        "body": "Immunity limits cancer as well as infection. Risk rises with inherited immune defects, with the immunosuppression used to maintain allogeneic transplants, and with HIV. Innate immunity is immediate and broad and does not remember a specific antigen. Adaptive immunity needs that innate start, then expands antigen-specific clones and remembers them. The system must clear foreign antigens without attacking self. Cancers, born from normal cells, reuse those safeguards. They downregulate MHC and tumor antigens, display inhibitory proteins such as PD-L1, secrete TGF-beta, recruit regulatory T cells, induce T-cell tolerance, and reduce death receptors. Because the mass is heterogeneous and the microenvironment keeps changing, several of these mechanisms run at once and shift over time. Tissue macrophages and myeloid-derived suppressor cells can both blunt effector T cells and feed inflammatory growth. Response to present-day immunotherapy is sharply uneven. Melanoma, renal cell carcinoma, Merkel cell carcinoma, mismatch-repair-deficient microsatellite-unstable cancers, and lymphomas including Hodgkin lymphoma respond relatively often. Microsatellite-stable pancreatic and colon cancers generally do not. Mutational burden, neoantigens, checkpoint-ligand expression, the density of infiltrating lymphocytes, and host genetics all contribute. PD-L1 expression is good enough to help choose PD-1 or PD-L1 antibodies in non-small-cell lung and gastroesophageal cancers. No marker, including PD-L1, predicts response for most tumors. Turning a nonresponsive cancer into a responsive one is a major open problem.",
+        "points": [
+          "Innate immunity starts the response; adaptive immunity supplies specificity and memory.",
+          "Escape copies normal self-tolerance: less MHC, more PD-L1, more regulatory T cells, and secreted TGF-beta.",
+          "Suppressor myeloid cells can both block T cells and promote tumor growth.",
+          "MSI-high and some inflamed tumors respond; microsatellite-stable pancreas and colon usually do not.",
+          "PD-L1 guides selected lung and gastroesophageal decisions and does not settle most other cancers."
+        ]
+      },
+      {
+        "id": "immunotherapy",
+        "kicker": "Treatment",
+        "title": "Pushing immunity or releasing the brake",
+        "body": "Cancer immunotherapy either activates a response or releases a brake. Interferon, IL-2, and antibodies against targets such as CD20 or HER2 can focus local killing. A more direct method rewrites the patient’s T cells with a chimeric receptor. CD19-directed products are approved in acute lymphoblastic leukemia and diffuse large B-cell lymphoma. BCMA-directed CAR-T is approved in myeloma. Toxicities are substantial: cytokine release syndrome, organ injury when the antigen is shared with normal tissue, neurotoxicity, and a possible later risk of T-cell malignancy. Antigen loss is the common resistance, so multi-antigen combinations and allogeneic off-the-shelf products are under study. Tumor-infiltrating lymphocytes given with IL-2 are approved for melanoma. Checkpoint antibodies take the brake off instead of supplying a new antigen. Antibodies against CTLA-4, PD-1, PD-L1, and LAG3 are approved; relatlimab blocks LAG3 and is combined with nivolumab in melanoma. PD-1 or PD-L1 blockade is used across many carcinomas and selected lymphomas and, independent of the organ, in cancers with high microsatellite instability or high tumor mutational burden. Combined CTLA-4 and PD-1 blockade is approved in melanoma, renal cell carcinoma, hepatocellular carcinoma, non-small-cell lung cancer, mesothelioma, and MSI-high metastatic colorectal cancer. Antibodies are also being developed against CD27, CD40, TIM-3, and TIGIT.",
+        "points": [
+          "Activation and checkpoint release are different strategies and are often combined.",
+          "CD19 CAR-T is approved in ALL and large B-cell lymphoma; BCMA CAR-T is approved in myeloma.",
+          "Plan for cytokine release, neurotoxicity, shared-antigen organ injury, and later antigen-negative relapse.",
+          "TIL therapy plus IL-2 is an approved melanoma approach, limited by the ability to expand the cells.",
+          "High MSI or high mutational burden is a tumor-agnostic setting for PD-1 or PD-L1 blockade."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "What malignant cells stop doing",
+        "caption": "Use this as a map of lost controls, not as a list of independent diseases.",
+        "columns": [
+          "Lost control",
+          "Usual molecular change",
+          "What the tumor gains"
+        ],
+        "rows": [
+          [
+            "Cycle entry",
+            "Less Rb or p53 activity, more Ras or Myc drive",
+            "S phase despite damaged DNA or missing checkpoints"
+          ],
+          [
+            "Maturation",
+            "Differentiation programs stay repressed, often by a leukemia fusion",
+            "Arrest short of terminal differentiation, sometimes with stem-like behavior"
+          ],
+          [
+            "Apoptosis",
+            "p53 loss or more antiapoptotic Bcl-2 family activity",
+            "Unstable clones expand instead of dying"
+          ],
+          [
+            "Genome maintenance",
+            "Mismatch-repair failure, or more often chromosomal instability",
+            "Point mutations or aneuploidy that differ from cell to cell"
+          ],
+          [
+            "Division counting",
+            "Escape from Rb, p16INK4a, and p53 after many doublings, often with telomerase",
+            "Continued growth; many human cancers express telomerase"
+          ],
+          [
+            "Niche and vessels",
+            "Ignored stop signals; more VEGF, FGF, IL-8, or angiopoietin, or loss of endostatin, tumstatin, or thrombospondin",
+            "Growth past the normal organ boundary, fed by new vessels"
+          ],
+          [
+            "Place",
+            "Lost gap junctions and cadherins, more matrix metalloproteinases, sometimes EMT",
+            "Invasion, then spread limited by survival in a foreign site"
+          ],
+          [
+            "Immune visibility and fuel",
+            "Less MHC, impaired dendritic or T cells, more regulatory T cells, antigen loss; glycolysis favored under hypoxia",
+            "Immune clearance fails and biosynthesis continues"
+          ]
+        ]
+      },
+      {
+        "title": "Target classes to remember by the dependency",
+        "caption": "Match the drug class to the lesion the chapter actually ties it to; the source approval list is longer and still changing.",
+        "columns": [
+          "Dependency",
+          "Examples named in the chapter",
+          "Where it is used",
+          "Limit to remember"
+        ],
+        "rows": [
+          [
+            "BCR-ABL, KIT, or PDGFR",
+            "Imatinib, dasatinib, nilotinib, bosutinib, ponatinib, asciminib",
+            "CML and GIST",
+            "T315I blocks several ATP-site drugs; ponatinib still covers that mutant"
+          ],
+          [
+            "EGFR and related receptors",
+            "Osimertinib, erlotinib, dacomitinib, mobocertinib; trastuzumab and pertuzumab for HER2",
+            "Selected lung, pancreatic, breast, gastric, and esophageal cancers",
+            "Exon 19, L858R, T790M, and exon 20 insertions are not the same lesion"
+          ],
+          [
+            "BRAF V600E and MEK",
+            "Vemurafenib, dabrafenib, encorafenib with trametinib, cobimetinib, or binimetinib",
+            "Melanoma, thyroid cancer, and combinations in lung, colon, and other V600E tumors",
+            "The pair is more effective than either drug alone"
+          ],
+          [
+            "PI3K, AKT, or mTOR",
+            "Idelalisib, alpelisib, everolimus, temsirolimus",
+            "CLL, PIK3CA-mutant breast cancer, renal cell carcinoma, selected neuroendocrine tumors",
+            "Isoform and tumor type decide which inhibitor is relevant"
+          ],
+          [
+            "Homologous recombination",
+            "Olaparib, rucaparib, niraparib, talazoparib",
+            "BRCA-mutant ovarian, breast, prostate, and pancreatic cancers",
+            "Not every PARP inhibitor is approved for every one of those cancers"
+          ],
+          [
+            "BCL2 survival",
+            "Venetoclax",
+            "CLL with 17p deletion; also active in AML",
+            "A BH3 mimetic helps cells that depend on BCL2"
+          ],
+          [
+            "Closed chromatin",
+            "Vorinostat, romidepsin, belinostat, panobinostat; 5-aza-2-deoxycytidine",
+            "Cutaneous or peripheral T-cell lymphoma, myeloma, myelodysplastic syndrome",
+            "The demethylating agent is poorly soluble and myelosuppressive"
+          ],
+          [
+            "VEGF signaling",
+            "Bevacizumab, ramucirumab, ziv-aflibercept, and several multikinase inhibitors",
+            "Colon, lung, gastric, renal, liver, glioblastoma, and related indications",
+            "Blood pressure rises often; thrombosis, bleeding, perforation, and poor healing are uncommon but serious"
+          ],
+          [
+            "T-cell recognition",
+            "CTLA-4, PD-1, PD-L1, and LAG3 antibodies; CD19 or BCMA CAR-T; melanoma TIL therapy",
+            "Responsive solid tumors, MSI-high or high-mutational-burden cancers, and specified B-cell or myeloma diseases",
+            "Stable pancreatic and colon cancers respond poorly; antigen loss defeats CAR-T"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating monoclonal origin as if every cell in the diagnosed mass still shares one genome and one drug sensitivity.",
+      "Assuming a clinical tumor is mostly in cycle. The growth fraction is often under 5%, so antiproliferative therapy misses a restartable reservoir.",
+      "Expecting chromosomal instability and defective mismatch repair in the same tumor. The chapter treats these as alternative patterns.",
+      "Reading one biopsy as the genotype of every metastasis, or treating circulating tumor DNA as a finished early-detection test.",
+      "Stopping after imatinib failure in CML without distinguishing T315I, another pocket mutation, and pathway bypass.",
+      "Expecting a kinase inhibitor alone to cure, or extrapolating checkpoint responses in melanoma and MSI-high disease to microsatellite-stable pancreatic or colon cancer.",
+      "Forgetting that VEGF-pathway drugs commonly raise blood pressure and can rarely cause arterial thrombosis, bleeding, perforation, or impaired wound healing."
+    ],
+    "questions": [
+      {
+        "q": "A newly found primary cancer is about 1 cm across. Which statement best matches the growth kinetics in this chapter?",
+        "choices": [
+          "The mass contains about 10^6 cells and, because every daughter cell divides, a lethal burden is days away.",
+          "The mass contains about 10^9 cells, but Gompertzian kinetics have already dropped the growth fraction, often below 5%.",
+          "The mass contains about 10^12 cells, which is already the usual lethal burden.",
+          "The mass contains about 10^10 cells and, at that size, has by definition already metastasized."
+        ],
+        "answer": 1,
+        "why": "Clinical detection begins near 1 cm, about a billion cells, and many patients present closer to ten billion. A lethal burden is usually a trillion to ten trillion cells. Growth is Gompertzian: not every daughter stays in cycle, and the growth fraction has usually fallen from 100% to under 5%. A drug aimed only at dividing cells therefore leaves survivors that can resume proliferation when the mass shrinks."
+      },
+      {
+        "q": "A BRCA1-mutant ovarian cancer is treated with a PARP inhibitor. Why is the killing selective?",
+        "choices": [
+          "The drug restores the missing BRCA1 protein by gene replacement.",
+          "Homologous recombination is already lost, so blocking PARP-dependent single-strand repair becomes lethal.",
+          "PARP inhibitors directly inhibit BRAF V600E in the MAP kinase pathway.",
+          "These tumors are selected because they have both aneuploidy and intact mismatch repair."
+        ],
+        "answer": 1,
+        "why": "BRCA1 or BRCA2 loss removes accurate repair of double-strand breaks. PARP supports repair of single-strand breaks. Blocking PARP turns those lesions into breaks the BRCA-deficient cell cannot fix faithfully, and error-prone end joining kills it. A cell with intact BRCA survives the same block. That pairing is synthetic lethality. These drugs are used for BRCA-mutant ovarian, breast, pancreatic, and prostate cancers, and not every agent is approved for every one of those cancers."
+      },
+      {
+        "q": "CML progresses on imatinib and the kinase now shows T315I. Which interpretation fits the chapter?",
+        "choices": [
+          "T315I is an EGFR exon 20 insertion and should be treated with an exon-20 EGFR inhibitor.",
+          "T315I changes the BCR-ABL ATP-binding pocket so imatinib cannot bind; ponatinib can still inhibit that mutant.",
+          "The mutation proves the clone has lost oncogene addiction, so further kinase therapy is futile.",
+          "T315I is a telomerase mutation and predicts response to a telomerase vaccine."
+        ],
+        "answer": 1,
+        "why": "Many kinase inhibitors compete with ATP. Threonine-to-isoleucine at BCR-ABL codon 315 sits in that pocket and prevents imatinib binding, so the mutant clone expands. Ponatinib is the inhibitor identified as still active against T315I. This is on-target resistance, not proof that the pathway stopped mattering. Bypass of the blocked pathway is a separate escape and needs a different partner drug."
+      },
+      {
+        "q": "Which statement best guides use of PD-1 or PD-L1 blockade?",
+        "choices": [
+          "Microsatellite-stable pancreatic cancer is the prototype of a checkpoint-responsive tumor.",
+          "PD-L1 can guide therapy in non-small-cell lung and gastroesophageal cancers, and high MSI or high mutational burden is an agnostic setting, but no marker predicts most tumors.",
+          "CTLA-4 antibodies are approved only for myeloma and work by agonizing DR4 and DR5.",
+          "Checkpoint antibodies are curative as single agents in every metastatic solid tumor."
+        ],
+        "answer": 1,
+        "why": "Checkpoint antibodies do not help every histology. Melanoma, renal cell carcinoma, Merkel cell carcinoma, MSI-high mismatch-repair-deficient tumors, and some lymphomas respond more often. Microsatellite-stable pancreatic and colon cancers generally do not. PD-L1 expression guides PD-1 or PD-L1 antibody use in non-small-cell lung and gastroesophageal cancers. High MSI or high mutational burden is a cancer-agnostic setting. No single marker predicts most tumors."
+      }
+    ],
+    "diagrams": [
+      "cell-cycle",
+      "cancer-steps"
+    ],
+    "seeAlso": [
+      "076",
+      "078",
+      "084",
+      "090",
+      "096",
+      "110"
+    ]
+  }
+]

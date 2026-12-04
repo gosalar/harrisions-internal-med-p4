@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "116",
+    "number": 116,
+    "title": "Plasma Cell Disorders",
+    "section": "hematopoietic",
+    "author": "Nikhil C. Munshi, Dan L. Longo, Kenneth C. Anderson",
+    "minutes": 28,
+    "lede": "A late B-cell clone can secrete one immunoglobulin for years or destroy bone, kidney, and normal antibody production. The spike alone does not name the disease.",
+    "bedside": "A 71-year-old former bus driver is admitted after slipping off a curb. The pelvic film shows a punched-out lesion, hemoglobin is 9.2 g/dL, calcium is 11.8 mg/dL, and creatinine is 2.4 mg/dL. He has had two pneumonias this year and blames his back pain on the driver's seat. Serum electrophoresis shows a narrow gamma band, but the urine dipstick is negative. You hold iodinated contrast, start saline, and send immunofixation with serum free light chains before anyone labels the band a harmless protein of aging.",
+    "anchors": [
+      "In 2024, U.S. estimates were 35,780 new myeloma cases and 12,540 deaths; median age at diagnosis is 69 years.",
+      "Black men and women have incidence rates of 17.1 and 13.0 per 100,000, nearly twice the white rates of 8.1 and 5.1.",
+      "About half of myelomas are hyperdiploid; the other half carry 14q32 translocations such as t(11;14), t(4;14), or t(14;16).",
+      "KRAS and NRAS are each mutated in about 20 percent; TP53, DIS3, FAM46C, and BRAF are mutated in 5 to 10 percent.",
+      "Bone pain affects nearly 70 percent of patients; renal failure occurs in nearly 25 percent, and some renal pathology in more than half.",
+      "Anemia is present in about 80 percent; serious infection occurs in more than 75 percent at some point, and is the presentation in about 25 percent.",
+      "MGUS is found in 1 percent of people older than 50 and up to 10 percent older than 75, and progresses at about 1 percent per year.",
+      "Symptomatic myeloma median overall survival is now 8 or more years; standard-risk disease expects 8 to 10 or more years, high-risk disease 3 to 4 years."
+    ],
+    "ideas": [
+      {
+        "term": "M component",
+        "gloss": "A narrow electrophoretic band made by one clone. It must reach about 5 g/L before densitometry is reliable, and immunofixation is what proves it is a single heavy or light chain."
+      },
+      {
+        "term": "CRAB and biomarkers",
+        "gloss": "End-organ injury is hypercalcemia, renal insufficiency, anemia, or lytic bone disease. Myeloma can also be defined by 60 percent or more clonal marrow plasma cells, a free-light-chain ratio of at least 100, or more than one MRI focal lesion."
+      },
+      {
+        "term": "SLiM biomarkers",
+        "gloss": "The malignancy biomarkers catch active myeloma before classic CRAB damage: a large marrow burden, an extreme involved-to-uninvolved light-chain ratio with the involved chain at least 100 mg/L, or more than one focal lesion of at least 5 mm."
+      },
+      {
+        "term": "ISS",
+        "gloss": "The International Staging System pairs serum beta-2 microglobulin with albumin. Beta-2 microglobulin is the strongest single survival predictor and stands in for older anatomic staging, which no longer separates outcomes after modern therapy."
+      },
+      {
+        "term": "MYD88 L265P",
+        "gloss": "This somatic mutation is present in more than 90 percent of Waldenstrom macroglobulinemia and in most IgM MGUS. It drives TLR and IL-1 receptor signaling through IRAK and NF-kappa B and also activates BTK."
+      },
+      {
+        "term": "POEMS",
+        "gloss": "Polyneuropathy, a monoclonal plasma-cell disorder, and a major feature such as sclerotic bone, Castleman disease, or high VEGF, plus a minor feature such as organomegaly, edema, endocrinopathy, skin change, papilledema, or thrombocytosis."
+      }
+    ],
+    "path": [
+      {
+        "id": "m-protein",
+        "kicker": "The clone",
+        "title": "What the M protein actually tells you",
+        "body": "Plasma-cell disorders are monoclonal neoplasms of late B cells. A mature B cell destined for IgG already displays both mu and gamma with the same idiotype, then normally proliferates only after it meets antigen. In these diseases that control is lost, so injury comes from tumor bulk, secreted immunoglobulin or subunits, cytokines, and the host response. Each antibody is two heavy chains of about 50,000 molecular weight and two light chains of about 25,000. Allelic exclusion commits the clone to one light-chain isotype. Class switch can later change the heavy-chain isotype without changing the idiotype. Light chains are made in slight excess; the kidney clears them, and healthy urine contains less than 10 mg a day. Electrophoresis shows polyclonal immunoglobulin as a broad gamma hump. A clone draws a narrow spike, usually in gamma but sometimes in beta-2 or alpha-2, once the protein reaches at least 5 g/L, about a billion secreting cells. Immunofixation names the single heavy or light chain. The amount of M protein tracks burden during therapy, but it is a poor screen in well people because the same band occurs in chronic lymphocytic leukemia, other lymphomas, some solid and myeloid tumors, cirrhosis, sarcoid, Gaucher disease, autoimmune disease, and after transplantation. Papular mucinosis and necrobiotic xanthogranuloma are rare skin associations; about 10 percent of the latter reach myeloma. Solitary bone or extramedullary plasmacytomas show an M protein in fewer than one third of cases.",
+        "points": [
+          "Isotypes separate antibody classes; idiotypes mark one clone; allotypes are allelic differences within a species.",
+          "IgG myeloma is most common because class frequency roughly follows serum concentration; IgA is next and IgD is rare.",
+          "About 20 percent of myelomas secrete only light chains, and about 1 percent are biclonal or triclonal.",
+          "Five percent of patients with sensorimotor neuropathy also carry a monoclonal paraprotein."
+        ]
+      },
+      {
+        "id": "crab",
+        "kicker": "Organ damage",
+        "title": "Bone, infection, kidney, and thick blood",
+        "body": "Myeloma cells bind marrow stroma and matrix through adhesion molecules. That contact, plus IL-6, IGF-1, and VEGF, drives growth, drug resistance, and migration through Ras/Raf/MAPK, PI3K/Akt, and protein kinase C. Plasmacytoid dendritic cells, myeloid-derived suppressor cells, and TH17 cells support the tumor, while helper, cytotoxic, B, and natural-killer T cells are suppressed. Bone pain is the leading symptom. Osteoclasts are activated by IL-1, lymphotoxin, VEGF, RANK ligand, MIP-1 alpha, and TNF, while osteoblasts are suppressed by DKK-1, so lesions are purely lytic and a bone scan is a weak test. Calcium floods out of bone. Vertebral collapse can compress the cord. Infection follows hypogammaglobulinemia from both poor production and faster destruction of normal antibody: the fractional catabolic rate rises from a normal 2 percent to 8 to 16 percent. Pneumonia and pyelonephritis dominate, with pneumococcus, Staphylococcus aureus, and Klebsiella in the lung and gram-negative rods in the urine. Dexamethasone, BCMA-directed CAR-T cells and bispecific antibodies, and bortezomib add their own infection risks, including herpesvirus reactivation. Hypercalcemia is the most common cause of renal failure. Light chains also poison tubules, beginning as adult Fanconi syndrome. Amyloid, uric acid, infection, nonsteroidal drugs, contrast, bisphosphonates, and rare direct infiltration contribute. The M protein is cationic, so the anion gap falls and sodium can look falsely low. Hyperviscosity symptoms usually begin above 4 centipoise, often near 4 g/dL of IgM, 5 g/dL of IgG3, or 7 g/dL of IgA.",
+        "points": [
+          "Alkaline phosphatase usually stays normal because osteoblasts are quiet, even when bone destruction is extensive.",
+          "Light-chain proteinuria is not the dipstick albumin of glomerular disease and is not accompanied by hypertension.",
+          "Deep-vein thrombosis is a specific risk of thalidomide, lenalidomide, and pomalidomide.",
+          "Neuropathy is more often sensory than motor and is linked more to IgM than to other isotypes; more than half of those IgM proteins bind MAG.",
+          "Cord compression, fracture, hyperviscosity, sepsis, and hypercalcemia are emergencies even though nodes, spleen, and gut rarely enlarge."
+        ]
+      },
+      {
+        "id": "spectrum",
+        "kicker": "Where to draw the line",
+        "title": "MGUS, smoldering myeloma, and myeloma-defining events",
+        "body": "Myeloma requires clonal marrow plasma cells, generally more than 10 percent, a serum or urine M component, and at least one myeloma-defining event. The cells are CD138 positive and light-chain restricted. MGUS is vastly more common: a non-IgM M protein below 30 g/L, clonal plasma cells below 10 percent, and no myeloma-defining event or related amyloid. Every myeloma is preceded by MGUS, yet only about 1 percent of MGUS cases progress each year. Non-IgG type, an abnormal free-light-chain ratio, and an M protein above 15 g/L mark higher risk. None of those three features means about a 5 percent chance of progression over 20 years; all three mean about 60 percent. Smoldering myeloma needs an IgG or IgA M protein of at least 30 g/L, urinary monoclonal protein of at least 500 mg per day, or 10 to 60 percent clonal plasma cells, still without a defining event. Marrow plasmacytosis above 10 percent, an abnormal light-chain ratio, and an M protein above 30 g/L stratify it: one feature predicts about 25 percent progression in 5 years, and all three about 76 percent. Active myeloma is CRAB injury or a biomarker of malignancy: calcium more than 1 mg/dL above the upper limit or above 11 mg/dL, creatinine clearance below 40 mL/min or creatinine above 2 mg/dL, hemoglobin 2 g/dL below normal or under 10 g/dL, a lytic lesion, at least 60 percent clonal plasma cells, an involved-to-uninvolved free-light-chain ratio of at least 100 with the involved chain at least 100 mg/L, or more than one MRI lesion of at least 5 mm. If the marrow burden is under 10 percent, more than one bone lesion is required so a solitary plasmacytoma is not overcalled.",
+        "points": [
+          "Solitary bone plasmacytoma is one lytic lesion without marrow plasmacytosis; extramedullary disease favors nasopharynx or sinuses.",
+          "Both solitary lesions are highly radiosensitive, often at about 40 Gy, with median survival of at least 10 years.",
+          "An M protein that vanishes after local radiation and then returns suggests occult marrow disease and a need for systemic therapy.",
+          "Bone plasmacytomas may recur elsewhere or become myeloma; extramedullary plasmacytomas rarely do.",
+          "Nonsecretory myeloma has no M protein by immunofixation, at least 10 percent clonal plasma cells or a plasmacytoma, and end-organ damage."
+        ]
+      },
+      {
+        "id": "workup",
+        "kicker": "Risk",
+        "title": "The workup that changes intensity",
+        "body": "The serum M protein is IgG in 53 percent, IgA in 25 percent, and IgD in 1 percent; 20 percent of patients have only light chains. About two thirds of patients with a serum M protein also spill light chains. Fewer than 1 percent have no identifiable protein, usually because the kidney has catabolized the light chains, and the serum free-light-chain assay now finds most of those cases. Dipsticks miss light chains, and the heat test is falsely negative in about half of light-chain myeloma. Lambda chains are more often nephrotoxic and amyloidogenic than kappa. About half of IgM paraproteins cause hyperviscosity, versus 2 to 4 percent of IgA or IgG proteins; among IgG, the IgG3 subclass aggregates most readily. Plasma-cell leukemia, more than 2000 plasma cells per microliter, is rare overall, about 1 percent, but disproportionately seen in IgD and IgE disease. Standard staging pairs beta-2 microglobulin with albumin in the International Staging System. Stage I, about 28 percent of patients, is beta-2 microglobulin below 3.5 mg/L with albumin at least 3.5 g/dL. Stage III, about 33 percent, is the high beta-2-microglobulin group, and stage II is the remaining 39 percent. Durie-Salmon staging no longer predicts outcome after high-dose therapy and newer drugs. Karyotyping is not recommended because plasma cells proliferate slowly. Sequencing, or FISH if sequencing is unavailable, separates standard risk, 75 to 80 percent with expected survival of 8 to 10 or more years, from high risk, 20 to 25 percent with expected survival of 3 to 4 years. High risk is deletion 17p at a 20 percent cutoff or a TP53 mutation, t(4;14), t(14;16), or t(14;20) together with 1p loss or 1q gain, biallelic 1p loss or combined 1p loss and 1q gain, and beta-2 microglobulin above 5.5 mg/L with a normal creatinine. Isolated deletion 13q and t(11;14) are not high-risk markers. Lactate dehydrogenase, circulating plasma cells, and performance status also worsen prognosis. PET/CT separates smoldering from active disease, confirms a solitary plasmacytoma, and follows oligo- or nonsecretory myeloma. MRI maps marrow and cord compression. Viscosity is measured for IgM, high IgA, or an M protein above 7 g/dL, and MYD88 with CXCR4 when the protein is IgM.",
+        "points": [
+          "Beta-2 microglobulin is the light chain of class I HLA and the single strongest survival predictor.",
+          "A high labeling index and a high LDH mark more proliferative, poorer-risk disease.",
+          "Use the higher plasma-cell percentage if the aspirate and core biopsy disagree, and prove clonality by light-chain restriction.",
+          "Abdominal fat-pad biopsy is the screen when amyloid is in the differential.",
+          "FDG-avid skeletal lesions can resolve when a complete response is reached, so PET is also a response tool."
+        ]
+      },
+      {
+        "id": "induction",
+        "kicker": "First treatment",
+        "title": "Triplets, quadruplets, and who goes to transplant",
+        "body": "MGUS needs no antitumor therapy. Higher-risk MGUS is rechecked about every 6 months with electrophoresis, blood count, creatinine, and calcium; lower-risk disease can be seen yearly or less. Severe polyneuropathy attributed to the protein may justify plasma exchange, rituximab for IgM disease, or myeloma-like therapy for IgG or IgA disease. Smoldering myeloma is observed unless it is high risk, where lenalidomide alone or with dexamethasone can delay active myeloma. Symptomatic disease needs induction, then consolidation or maintenance, then a plan for relapse. Transplant-eligible patients typically receive four to six cycles of a proteasome inhibitor, lenalidomide, and dexamethasone, now often with an anti-CD38 antibody. Lenalidomide plus bortezomib or carfilzomib and dexamethasone approaches a 100 percent response rate and a complete-response rate above 50 percent. Other triplets exceed a 90 percent response rate. Four-drug induction is becoming standard because responses are deeper. Physiologic age above 70, serious cardiopulmonary disease, or frailty makes a patient transplant-ineligible, but the same classes are used with dose reductions. Daratumumab, lenalidomide, and dexamethasone produced a 93 percent overall response and a 47 percent complete-response rate; weekly lenalidomide, bortezomib, and dexamethasone produced 86 and 32 percent. Melphalan-prednisone combinations are no longer preferred. Stem cells should be collected within 6 months of starting lenalidomide because longer exposure impairs mobilization. High-dose melphalan with autologous rescue adds complete responses and prolongs progression-free and overall survival, but cure is rare. Tandem transplant helps mainly the uncommon patient who does not reach a complete or very good partial response after the first graft. Early versus delayed transplant did not differ in overall survival in one randomized comparison, so delay is an option. Allogeneic transplantation is now rarely used outside a trial.",
+        "points": [
+          "Three drug classes dominate initial therapy: immunomodulatory drugs, proteasome inhibitors, and CD38 antibodies.",
+          "Maintenance lenalidomide after transplant improves progression-free survival, and one trial showed an overall-survival gain.",
+          "The small rise in second cancers with lenalidomide maintenance is outweighed by fewer myeloma deaths.",
+          "High-risk cytogenetics may justify pairing lenalidomide with bortezomib or ixazomib; daratumumab maintenance also helped after transplant.",
+          "Nonmyeloablative allogeneic transplantation is investigational and is used to seek a graft-versus-myeloma effect."
+        ]
+      },
+      {
+        "id": "relapse",
+        "kicker": "Later lines",
+        "title": "Antibodies, bispecifics, and what response means",
+        "body": "Relapse can be treated with lenalidomide or bortezomib if either is unused. Carfilzomib and pomalidomide retain activity after those drugs fail. Ixazomib plus lenalidomide and dexamethasone is an all-oral relapsed regimen. Daratumumab, against CD38, works alone and better with bortezomib or lenalidomide and dexamethasone; a subcutaneous formulation is less toxic. Isatuximab, another CD38 antibody, is combined with pomalidomide or carfilzomib. Elotuzumab, against SLAMF7, is active only in combination, typically with lenalidomide and dexamethasone. Belantamab mafodotin delivers a microtubule poison to BCMA and needs eye monitoring; combinations with pomalidomide or a proteasome inhibitor deepen responses. Panobinostat, a histone deacetylase inhibitor, is approved with bortezomib and dexamethasone. Selinexor blocks nuclear export. Melflufen is a peptide-conjugated alkylator activated by aminopeptidase inside the myeloma cell. Idecabtagene vicleucel is a BCMA CAR-T product after at least two prior lines that included an immunomodulatory drug, a proteasome inhibitor, and a CD38 antibody. In a heavily pretreated population with a median of six prior lines, 81 percent responded and 33 percent reached a complete response. Ciltacabtagene autoleucel, after at least one prior line including a proteasome inhibitor and an immunomodulatory drug in patients refractory to lenalidomide, produced a 98 percent response rate and an 82 percent complete-response rate. Cytokine release and neurotoxicity dominate the early risk. Teclistamab and elranatamab engage BCMA and CD3; talquetamab engages GPRC5D and CD3. After four prior lines they produce responses in 60 to 70 percent, with about a quarter complete responses, plus cytokine release, neurotoxicity, and serious infection. The serum M protein falls slowly because intact immunoglobulin has a half-life of about 3 weeks; free light chains, with a functional half-life near 6 hours, move within days but are unreliable if the tubules are damaged. A conventional complete response is loss of the M protein and a normal marrow by light microscopy. Minimal residual disease at one cell in a million predicts longer progression-free and overall survival. Median survival is 8 or more years. Death is usually progressive myeloma, renal failure, sepsis, or treatment-related myelodysplasia; nearly a quarter of patients die of unrelated vascular, lung, or metabolic disease.",
+        "points": [
+          "BCMA is largely restricted to normal and malignant plasma cells, which is why several new drugs share that target.",
+          "Herpes zoster prophylaxis is required with bortezomib and with CD38 antibodies.",
+          "Lenalidomide needs thrombosis prophylaxis: aspirin if risk is ordinary, and warfarin, low-molecular-weight heparin, or a direct oral anticoagulant if risk is high.",
+          "Weekly subcutaneous bortezomib causes less neuropathy than the older intravenous schedule.",
+          "Anti-BCMA cellular therapy and bispecific antibodies can erase normal plasma cells, so intravenous immunoglobulin is often needed."
+        ]
+      },
+      {
+        "id": "relatives",
+        "kicker": "Related diseases",
+        "title": "Waldenstrom, POEMS, and the heavy-chain diseases",
+        "body": "Supportive care is as important as the antitumor drugs. Hypercalcemia usually yields to a bisphosphonate, glucocorticoid, saline, and natriuresis; calcitonin is rarely needed. Pamidronate 90 mg or zoledronate 4 mg monthly for 12 to 24 months, then every 2 to 3 months, cuts skeletal events. Jaw osteonecrosis and kidney injury are the costs. Denosumab 120 mg monthly is an alternative. Kyphoplasty or vertebroplasty helps a painful collapsed vertebra. Hydration protects the kidney; plasmapheresis clears light chains far more efficiently than peritoneal dialysis, but whether it reverses renal failure is unsettled. Effective bortezomib-based therapy improves renal function in more than half of patients. Lenalidomide must be dose-reduced when it is renally cleared. Plasmapheresis is the acute treatment for hyperviscosity. Conjugate pneumococcal vaccine is preferred over polysaccharide vaccine. Cord compression needs urgent MRI, glucocorticoid, and radiation, and surgery if the deficit is worsening. Waldenstrom macroglobulinemia is a lymphoplasmacytic lymphoma secreting IgM, with nodes and hepatosplenomegaly rather than lytic bone or hypercalcemia. Marrow shows more than 10 percent IgM-positive, CD19-positive, CD20-positive cells that are usually CD10 and CD23 negative, plus mast cells. MYD88 L265P is found in more than 90 percent and separates it from marginal-zone lymphoma, IgM myeloma, and CLL. CXCR4 mutations, in 30 to 40 percent, bring higher marrow burden, more hyperviscosity, and slower ibrutinib responses. Median age is 64. The IgM is often above 30 g/L, but only about 20 percent of patients spill light chains and the light chain is kappa in 80 percent. About 10 percent of the macroglobulins are cryoglobulins, so blood for that test must stay warm. Treat only symptomatic disease, cytopenia, hyperviscosity, or bulky organs. Eighty percent of IgM is intravascular, so plasma exchange works quickly. First-line choices are a BTK inhibitor, bendamustine or cyclophosphamide, or a proteasome inhibitor, usually with rituximab. Rituximab can flare IgM. Median survival is about 50 months, but many patients never need therapy. Ibrutinib produced a 91 percent response after one prior line, best when MYD88 is mutated and CXCR4 is wild type. POEMS combines a demyelinating neuropathy with sclerotic myeloma and high VEGF; treat the clone, not with plasma exchange. Gamma heavy-chain disease causes nodes, fever, and palatal edema from Waldeyer ring and often accompanies rheumatoid arthritis. Alpha heavy-chain disease, the most common, is the Mediterranean lymphoma related to Campylobacter jejuni; early immunoproliferative small-intestinal disease remits with antibiotics in 30 to 70 percent. Mu heavy-chain disease is a rare CLL-like picture with vacuolated lymphocytes and urinary kappa light chains.",
+        "points": [
+          "IgM myeloma, unlike Waldenstrom, has lytic bone lesions, CD138-positive plasma cells, and usually t(11;14).",
+          "Do not start rituximab alone when the IgM level is already high enough to threaten hyperviscosity.",
+          "Autologous transplant is no longer recommended for Waldenstrom because BTK inhibitors and other drugs are effective.",
+          "POEMS lymphadenopathy often looks like Castleman disease and is linked to IL-6; isolated sclerotic lesions may respond to radiotherapy.",
+          "Heavy-chain diseases secrete a truncated heavy chain with an intact Fc and an Fd deletion, and no light chain."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "From MGUS to myeloma that needs treatment",
+        "caption": "Use this to decide who is observed and who already has a myeloma-defining event.",
+        "columns": [
+          "State",
+          "Clone and protein",
+          "Action"
+        ],
+        "rows": [
+          [
+            "MGUS",
+            "Non-IgM M protein under 30 g/L and clonal plasma cells under 10 percent, no end-organ event",
+            "Observe; recheck higher-risk disease about every 6 months"
+          ],
+          [
+            "Smoldering myeloma",
+            "M protein at least 30 g/L, urine protein at least 500 mg/day, or 10 to 60 percent plasma cells, still no defining event",
+            "Observe, except selected high-risk patients in whom lenalidomide may delay progression"
+          ],
+          [
+            "Active myeloma",
+            "Clonal plasma cells or a plasmacytoma plus CRAB damage or a biomarker of malignancy",
+            "Start systemic therapy and plan supportive care"
+          ],
+          [
+            "Solitary plasmacytoma",
+            "One bone or soft-tissue lesion, normal marrow, no other CRAB lesion",
+            "Local radiation, then watch the M protein"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Calling a narrow spike myeloma without a myeloma-defining event, or watching a patient who already has a biomarker of malignancy.",
+      "Trusting a urine dipstick or a bone scan to find light chains and lytic disease.",
+      "Giving iodinated contrast or letting a hypercalcemic patient become volume depleted.",
+      "Delaying stem-cell collection until lenalidomide has been used for many months.",
+      "Starting rituximab in Waldenstrom when the IgM is high enough to flare into hyperviscosity.",
+      "Forgetting zoster prophylaxis with bortezomib or a CD38 antibody, and thrombosis prophylaxis with an immunomodulatory drug.",
+      "Treating IgM myeloma, which has lytic bone and t(11;14), as if it were Waldenstrom."
+    ],
+    "questions": [
+      {
+        "q": "A 74-year-old has an IgG kappa spike of 1.2 g/dL, 6 percent clonal marrow plasma cells, hemoglobin 13 g/dL, creatinine 0.9 mg/dL, normal calcium, and no lytic lesions. The free-light-chain ratio is normal. What is the most appropriate next step?",
+        "choices": [
+          "Start lenalidomide, bortezomib, and dexamethasone",
+          "Observe and repeat electrophoresis and organ laboratories on a low-risk schedule",
+          "Collect stem cells and proceed to high-dose melphalan",
+          "Begin plasmapheresis because the protein is IgG"
+        ],
+        "answer": 1,
+        "why": "The protein is under 30 g/L, the marrow clone is under 10 percent, and there is no CRAB event or malignancy biomarker, so this is MGUS. Only about 1 percent progress each year, and absence of a non-IgG isotype, an abnormal light-chain ratio, and a protein above 1.5 g/dL marks lower risk. Treatment starts when a myeloma-defining event appears, not because a spike exists. Plasmapheresis is for symptomatic hyperviscosity, which is uncommon with ordinary IgG."
+      },
+      {
+        "q": "A patient with newly diagnosed myeloma has back pain, leg weakness, and urinary retention. Hemoglobin, calcium, and creatinine are abnormal, and there is an IgA spike. Which action comes first?",
+        "choices": [
+          "Schedule elective kyphoplasty next week",
+          "Start oral melphalan and prednisone and reassess in a month",
+          "Obtain urgent MRI and give glucocorticoid plus radiation if cord compression is confirmed",
+          "Order a radionuclide bone scan as the definitive skeletal study"
+        ],
+        "answer": 2,
+        "why": "New lower-extremity neurologic signs, focal back pain, or loss of bowel and bladder control can be cord compression from vertebral collapse. The next step is emergency MRI, glucocorticoid, and local radiation, with surgical decompression if the deficit is substantial or worsening. A bone scan undercalls lytic myeloma because osteoblastic activity is suppressed. Kyphoplasty treats pain from collapse; it does not replace emergency decompression."
+      },
+      {
+        "q": "Which finding places a patient in the high-risk myeloma group rather than the standard-risk group?",
+        "choices": [
+          "Hyperdiploidy and t(11;14)",
+          "Isolated deletion of 13q",
+          "Deletion 17p in 20 percent or more of cells, or a TP53 mutation",
+          "An IgG rather than an IgA M protein"
+        ],
+        "answer": 2,
+        "why": "High-risk disease, about 20 to 25 percent of patients with expected survival of 3 to 4 years, includes deletion 17p at a 20 percent cutoff or TP53 mutation, and the adverse 14q32 translocations when accompanied by 1p loss or 1q gain. Hyperdiploidy, t(11;14), and deletion 13q are standard-risk findings. Heavy-chain isotype affects complications such as hyperviscosity, but it is not the cytogenetic risk split used for expected survival."
+      },
+      {
+        "q": "A patient with Waldenstrom macroglobulinemia has headache, retinal vein segmentation, and an IgM of 5 g/dL. MYD88 is mutated and CXCR4 is wild type. What is the best immediate move?",
+        "choices": [
+          "Rituximab alone today",
+          "Plasmapheresis, then a BTK inhibitor usually combined with rituximab",
+          "High-dose melphalan with autologous transplant as initial therapy",
+          "Local radiation to the spleen"
+        ],
+        "answer": 1,
+        "why": "About 80 percent of IgM is intravascular, so plasma exchange promptly treats hyperviscosity with altered consciousness, visual change, or paresis. Disease-directed therapy for symptomatic Waldenstrom is a BTK inhibitor, an alkylator, or a proteasome inhibitor, commonly with rituximab. Rituximab alone can flare IgM and should be withheld or preceded by exchange when the level is high. Ibrutinib responses are best with mutated MYD88 and wild-type CXCR4. Transplant is no longer initial therapy."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "113",
+      "117",
+      "119"
+    ]
+  },
+  {
+    "id": "117",
+    "number": 117,
+    "title": "Amyloidosis",
+    "section": "hematopoietic",
+    "author": "John L. Berk, Vaishali Sanchorawala",
+    "minutes": 22,
+    "lede": "Amyloid is misfolded protein laid down as extracellular fibrils. Naming the precursor, not the organ syndrome, is what chooses the treatment.",
+    "bedside": "A 67-year-old man is sent for nephrotic syndrome and a new diastolic cardiomyopathy. The tongue is not large, but he has periorbital purpura after a cough and numb feet. Serum electrophoresis is nearly flat, yet immunofixation shows a small lambda band and the free-light-chain ratio is high. You do not call this hypertensive heart disease. After local anesthetic you aspirate abdominal fat with a 16-gauge needle, ask for Congo red, and plan mass spectrometry before anyone starts myeloma-style chemotherapy.",
+    "anchors": [
+      "Abdominal fat stained with Congo red is positive in more than 80 percent of systemic amyloidosis.",
+      "Mass spectrometry of the deposit has about 88 percent sensitivity and 96 percent specificity for typing.",
+      "AL incidence is estimated at 8 to 12 per 100,000; kidney is involved in 60 to 70 percent and heart in 70 to 80 percent.",
+      "Macroglossia occurs in only about 10 percent of AL, and factor X binding in 5 to 10 percent.",
+      "Only about 20 to 30 percent of AL patients are fit for high-dose melphalan and autologous transplant, which yields a complete hematologic response in about 40 percent of those treated.",
+      "Untreated AL median survival was about 1 to 2 years; untreated ATTR survival is 4 to 15 years depending on nerve versus heart.",
+      "Heart-failure survival is a median of about 6 months in untreated AL versus 42 to 48 months in untreated ATTR.",
+      "The transthyretin variant V122I is present in nearly 4 percent of African American and Afro-Caribbean people.",
+      "Wild-type ATTR is found at autopsy in 25 percent of hearts from men aged 80 or older."
+    ],
+    "ideas": [
+      {
+        "term": "AX nomenclature",
+        "gloss": "A means amyloid and X is the precursor protein. AL is light chain, ATTR is transthyretin, AA is serum amyloid A, and Abeta2M is beta-2 microglobulin."
+      },
+      {
+        "term": "Congo red birefringence",
+        "gloss": "The beta-sheet fibril turns green under polarized light after Congo red. Collagen and other ordered proteins look white, so the color is the clue."
+      },
+      {
+        "term": "Oligomer toxicity",
+        "gloss": "Fibrils disrupt organ architecture, but soluble oligomers may be the more toxic species because they injure cells and generate oxidative stress before a mass of amyloid is obvious."
+      },
+      {
+        "term": "dFLC",
+        "gloss": "The difference between involved and uninvolved free light chains measures the AL clone. A very low difference, under 50 mg/L, predicts better survival regardless of cardiac stage."
+      },
+      {
+        "term": "ATTRv versus ATTRwt",
+        "gloss": "Variant transthyretin is inherited and can hit nerve and heart. Wild-type protein misfolds with age, mainly in men from the seventh decade, and is now the most prevalent amyloidosis worldwide."
+      }
+    ],
+    "path": [
+      {
+        "id": "typing",
+        "kicker": "Name the protein",
+        "title": "Fat, Congo red, then mass spectrometry",
+        "body": "Amyloidosis is a group of misfolding diseases in which protein leaves the cell and deposits as insoluble fibrils with a shared antiparallel beta-sheet fold. The label is AX: A for amyloid and X for the precursor. Systemic disease is the focus here. AL is an immunoglobulin light chain from a plasma-cell or B-cell clone and can accompany myeloma or lymphoma. ATTR comes from mutant or wild-type transthyretin. AA is serum amyloid A during long inflammation or infection. Abeta2M is beta-2 microglobulin after years of dialysis. Localized deposits, including brain amyloid-beta, are a different clinical problem. Fat aspirated with a 16-gauge needle is positive in more than 80 percent of systemic cases and spares an open biopsy. Congo red produces green birefringence under polarized light; collagen stays white. Fibrils are about 10 nm across. Typing is mandatory because treatments do not overlap. Laser microdissection and mass spectrometry are the standard, with reported sensitivity near 88 percent and specificity near 96 percent, and they do not require a panel of antisera. Immunohistochemistry can bind nonspecifically. Gene sequencing, not the mass spectrum alone, confirms a hereditary mutation. A monoclonal protein plus a positive stain is not enough, because MGUS is common with age.",
+        "points": [
+          "Suspect amyloid in unexplained nephropathy, diastolic cardiomyopathy, neuropathy, enteropathy, or macroglossia.",
+          "If fat is negative and suspicion remains, biopsy kidney, heart, liver, tongue, or gut.",
+          "Serum amyloid P, apolipoproteins, glycosaminoglycans, and metals ride along with the fibril.",
+          "Routine blood counts are usually normal, but the sedimentation rate is often high."
+        ]
+      },
+      {
+        "id": "al-clinic",
+        "kicker": "Light chain",
+        "title": "How AL announces itself",
+        "body": "AL is the systemic amyloid most often diagnosed in North America, estimated at 8 to 12 cases per 100,000, usually after age 40, and progressive if ignored. Lambda chains predominate. Any organ outside the central nervous system can be involved. Kidney disease, in 60 to 70 percent, is usually nephrotic, with low albumin, high lipids, and edema. Albumin under 2 g/dL generally means pedal edema or anasarca. Interstitial rather than glomerular amyloid can raise creatinine without proteinuria. Heart disease, in 70 to 80 percent, is the main cause of death. The ECG may show low limb-lead voltage and a pseudoinfarct pattern. Echo shows concentric thickening and diastolic dysfunction. Atria contract poorly even in sinus rhythm, so thrombus forms. MRI shows subendocardial late gadolinium enhancement. NT-proBNP, BNP, and troponin stage the heart and track activity, but renal failure falsely raises them. Neuropathy is sensorimotor, autonomic, or both: early satiety, bowel disturbance, dry eyes and mouth, impotence, orthostasis, and bladder failure. Macroglossia and raccoon-eye purpura are nearly pathognomonic, yet macroglossia is present in only about 10 percent. Factor X sticks to fibrils and causes bleeding in 5 to 10 percent. The liver picture is cholestasis with a high alkaline phosphatase and preserved synthetic function. The spleen is often infiltrated and may be functionally hyposplenic without much enlargement.",
+        "points": [
+          "Electrophoresis often misses the small AL clone; immunofixation or a free-light-chain assay finds a monoclonal protein in more than 90 percent.",
+          "Judge the free-light-chain ratio, not only the absolute level, because kidney failure elevates both isotypes.",
+          "Marrow plasma cells are typically 5 to 30 percent in about 90 percent of patients, and clonality must be shown.",
+          "Screen anyone labeled smoldering myeloma for AL if the heart, kidney, or nerves are involved.",
+          "A free-light-chain difference under 50 mg/L predicts better survival whatever the cardiac stage."
+        ]
+      },
+      {
+        "id": "al-treat",
+        "kicker": "Treat the clone",
+        "title": "Who can receive melphalan, and who cannot",
+        "body": "Cardiac staging uses NT-proBNP and troponin, later adding the light-chain difference; a Boston system uses BNP and troponin I. A renal stage built from 24-hour protein and filtration rate predicts dialysis by 2 years. Untreated median survival was about 1 to 2 years. Current drugs attack the marrow clone. High-dose melphalan and autologous transplant produce a hematologic complete response in about 40 percent of treated patients, judged by loss of the clone and of the light chain on immunofixation and free-light-chain assay. Organ improvement, if it comes, lags 6 to 12 months. Remissions can last beyond 15 years, longer than typical myeloma remissions. Only 20 to 30 percent of patients are fit enough, and transplant mortality exceeds that of other blood cancers because the heart, nutrition, and several organs are already failing. For ineligible patients, cyclophosphamide, bortezomib, and dexamethasone plus daratumumab is an approved combination. Bortezomib with melphalan and dexamethasone can offset both 1q21 gain and t(11;14). If neuropathy bars bortezomib, melphalan-dexamethasone or an immunomodulatory drug is used. High-risk disease, about 15 to 20 percent, means cardiac stage IIIb or class III to IV heart failure and is usually excluded from trials. Digoxin, calcium-channel blockers, and beta blockers are relatively contraindicated because they bind fibrils and worsen block and failure. Anticoagulate atrial standstill even without fibrillation.",
+        "points": [
+          "Diuretics are the main heart-failure drugs; amiodarone is used for arrhythmia, and defibrillators work less well in a thick ventricle.",
+          "Midodrine supports orthostatic blood pressure; motility agents help gut autonomic failure.",
+          "ACE inhibitors have not been shown to slow renal progression and are used cautiously.",
+          "Antifibril antibodies are in trials combined with clone-directed therapy, not as a substitute for it."
+        ]
+      },
+      {
+        "id": "aa",
+        "kicker": "Inflammation",
+        "title": "AA amyloid follows the acute-phase protein",
+        "body": "AA amyloid is the N-terminal piece of serum amyloid A, an acute-phase protein made in the liver and carried on HDL. Sustained elevation, usually for years, precedes fibrils, although infection can deposit amyloid faster. Almost any chronic inflammatory disease can do it: rheumatoid arthritis, inflammatory bowel disease, ankylosing spondylitis, familial Mediterranean fever and other periodic fevers, or chronic infection such as tuberculosis, osteomyelitis, or endocarditis. In the United States and Europe it now occurs in fewer than 2 percent of those illnesses, because inflammation and infection are controlled better. Castleman disease, lymphoma, and renal-cell carcinoma are also causes, so CT imaging and microbiologic studies belong in the workup. Up to 20 percent of AA cases have no identified driver. The kidney is usually first. Liver, spleen, and autonomic nerves follow. Cardiomyopathy is late, in about 10 to 25 percent, so the bedside picture can mimic AL until the deposit is typed. Treatment is the underlying disease. Falling serum amyloid A slows new fibril formation. Colchicine 1.2 to 1.8 mg daily is standard for familial Mediterranean fever and is not useful for other AA or for other amyloids. TNF, IL-1, and IL-6 blockers can shut off hepatic serum amyloid A production. A fibril-directed drug, eprodisate, failed in phase 3. Nephrotic edema is treated with diuretics, stockings, and sometimes albumin.",
+        "points": [
+          "Do not start plasma-cell chemotherapy for AA; there is no pathogenic light chain.",
+          "The fibril is an 8-kDa fragment of the 12-kDa precursor, usually 76 amino acids from the N terminus.",
+          "Symptoms do not reliably separate AA from AL, so typing is not optional.",
+          "Look for an occult tumor or infection when the history has no obvious inflammatory disease."
+        ]
+      },
+      {
+        "id": "attr",
+        "kicker": "Transthyretin",
+        "title": "Stabilizers, silencers, and the aging heart",
+        "body": "Hereditary amyloidoses are autosomal dominant. Variant transthyretin has more than 130 mutations, usually one amino-acid change. U.S. incidence is under 1 in 100,000, with founder clusters in Portugal, Sweden, and Japan. V122I occurs in nearly 4 percent of African American and Afro-Caribbean people and causes late cardiac disease without a hypertensive history. Neuropathy starts as a length-dependent small-fiber picture and then becomes autonomic. Carpal tunnel, tendon rupture, and spinal stenosis can precede nerve or heart disease by one or two decades, especially in wild-type disease. Wild-type transthyretin is a disease of aging, not inheritance, and is the most prevalent amyloid worldwide. It is reported in 25 percent of hearts from men aged 80 or older. Untreated survival is 4 to 15 years. Heart-failure survival is a median of 42 to 48 months, versus about 6 months in AL. Liver transplant is now rare and limited to early V30M neuropathy with little systemic amyloid, because later grafts progress as wild-type protein stacks on old deposits. Diflunisal and tafamidis stabilize the tetramer and slow but seldom stop disease. Gene silencers halt neurologic progression more reliably, and 35 to 60 percent of treated patients improve sensation. Cardiomyopathy trials of silencers are ongoing. Brain and vitreous disease can appear late because drugs aimed at the liver do not cross into those sites.",
+        "points": [
+          "Kindreds share timing and organ pattern, but incomplete penetrance makes many cases look sporadic.",
+          "DNA sequencing, not mass spectrometry, is the standard for naming the mutation.",
+          "Non-ATTR hereditary proteins include apolipoproteins AI and AII, fibrinogen A alpha, lysozyme, and gelsolin.",
+          "Gelsolin disease is recognized by lattice corneal dystrophy and cranial neuropathy.",
+          "LECT2 causes renal amyloid in Hispanic and Pakistani patients, but no coding mutation has been found."
+        ]
+      },
+      {
+        "id": "other",
+        "kicker": "Other deposits",
+        "title": "Dialysis amyloid and deposits that stay local",
+        "body": "Beta-2 microglobulin is the invariant chain of class I HLA, molecular mass 11.8 kDa, so it sits above the cutoff of some dialysis membranes and accumulates in long-standing kidney failure. The resulting amyloid is rheumatologic: carpal tunnel is often first, then persistent joint effusions, spondyloarthropathy, and bone cysts. In the past, effusions were found in up to 50 percent of people dialyzed for more than 12 years. Large joints are bilateral. The fluid is noninflammatory, and Congo red on the sediment shows the protein. Visceral deposits in gut, heart, tendons, and buttock fat are less common. Newer high-flux membranes have made the disease less frequent. There is no proven fibril-specific drug. Stopping dialysis after a kidney transplant may ease symptoms. A rare hereditary form also exists. Localized AL, produced by a clone sitting in airway, bladder, skin, or a node, should not be treated with systemic chemotherapy. Surgery or about 20 Gy can clear the local deposit. Patients belong in a center that sees these rare patterns. Across all types, the practical sequence is the same: think of amyloid when several systems fail together, prove the fibril, type it, and only then choose clone-directed therapy, control of inflammation, or a transthyretin stabilizer or silencer. Referral centers add specialized typing and trials.",
+        "points": [
+          "Do not assume every carpal tunnel in a dialysis patient is mechanical; stain the tissue.",
+          "Wild-type ATTR also causes carpal tunnel years before cardiomyopathy, so the histories overlap.",
+          "Serum amyloid P imaging is not required once Congo red and mass spectrometry have typed the deposit.",
+          "A monoclonal protein in a patient with ATTR must still be worked up so AL is not missed."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Which amyloid you are treating",
+        "caption": "Match the precursor to the organ pattern and the first therapeutic move.",
+        "columns": [
+          "Type",
+          "Precursor",
+          "Usual picture",
+          "First move"
+        ],
+        "rows": [
+          [
+            "AL",
+            "Immunoglobulin light chain",
+            "Kidney, heart, tongue, periorbital purpura, factor X deficiency",
+            "Clone-directed therapy; selected patients get high-dose melphalan"
+          ],
+          [
+            "AA",
+            "Serum amyloid A",
+            "Kidney first, heart late, after years of inflammation or infection",
+            "Suppress the underlying disease; colchicine only for familial Mediterranean fever"
+          ],
+          [
+            "ATTRv",
+            "Mutant transthyretin",
+            "Neuropathy, autonomic failure, cardiomyopathy; V122I is mainly cardiac",
+            "Tetramer stabilizer or gene silencer; liver transplant only in early selected cases"
+          ],
+          [
+            "ATTRwt",
+            "Wild-type transthyretin",
+            "Older men, heart, earlier carpal tunnel and tendon rupture",
+            "Stabilizer; silencers for cardiomyopathy are under study"
+          ],
+          [
+            "Abeta2M",
+            "Beta-2 microglobulin",
+            "Dialysis arthropathy, carpal tunnel, bone cysts",
+            "Better dialysis membranes; symptoms may ease after transplant"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Starting myeloma drugs because a monoclonal protein exists, before the deposit is typed.",
+      "Using serum electrophoresis alone to exclude AL.",
+      "Giving digoxin, a calcium-channel blocker, or a beta blocker for amyloid cardiomyopathy.",
+      "Calling wild-type cardiac amyloid AL because both thicken the ventricle.",
+      "Using colchicine for AA that is not familial Mediterranean fever.",
+      "Treating localized airway or bladder amyloid with systemic chemotherapy."
+    ],
+    "questions": [
+      {
+        "q": "A 70-year-old man has nephrotic syndrome, thick ventricles, low-voltage limb leads, and a small IgG lambda on immunofixation. Fat pad Congo red is positive. What is required before treatment?",
+        "choices": [
+          "Start bortezomib the same day because the light chain proves AL",
+          "Type the deposit by mass spectrometry or equivalent, and sequence genes if the type is unclear",
+          "Empiric colchicine while cultures are pending",
+          "Liver transplant to remove the source of the light chain"
+        ],
+        "answer": 1,
+        "why": "A monoclonal protein is common with age and does not prove that the fibril is light chain. Mass spectrometry of the deposit is the typing standard and outperforms immunohistochemistry. Hereditary proteins can mimic AL, and MGUS can coexist with ATTR, so gene sequencing is added when the type is uncertain. Colchicine treats familial Mediterranean fever, not AL. The liver makes variant transthyretin, not the light chain."
+      },
+      {
+        "q": "Which cardiac regimen is most appropriate for confirmed AL cardiomyopathy with atrial standstill in sinus rhythm?",
+        "choices": [
+          "A beta blocker and a calcium-channel blocker to improve filling",
+          "Digoxin loading for the low-voltage ECG",
+          "Diuretics, anticoagulation despite sinus rhythm, and clone-directed therapy if the patient is eligible",
+          "Immediate implantable defibrillator in every patient because sudden death is mechanical"
+        ],
+        "answer": 2,
+        "why": "Amyloid ventricles fill poorly, and digoxin, calcium-channel blockers, and beta blockers bind fibrils and can worsen block and failure. Diuretics are the main hemodynamic drugs. Atria often fail to contract even in sinus rhythm, so anticoagulation is considered without atrial fibrillation. Defibrillators are less effective in a thick wall and are not automatic. The disease-modifying step is still to suppress the plasma-cell clone."
+      },
+      {
+        "q": "A man of African ancestry presents at 72 with diastolic heart failure, no hypertension, and a history of bilateral carpal tunnel surgery a decade earlier. There is no monoclonal protein. Which diagnosis is most likely?",
+        "choices": [
+          "AA amyloid from occult osteomyelitis",
+          "Variant transthyretin amyloidosis, including V122I, or wild-type ATTR",
+          "Localized bladder amyloid",
+          "Beta-2 microglobulin amyloid, even though he has never dialyzed"
+        ],
+        "answer": 1,
+        "why": "V122I transthyretin is present in nearly 4 percent of African American and Afro-Caribbean people and causes late concentric hypertrophy without a hypertensive history. Wild-type ATTR also presents in older men, and carpal tunnel or tendon disease often precedes the heart by one to two decades. Absence of a monoclonal protein makes AL less likely but does not replace tissue typing. AA and dialysis-related amyloid have different settings."
+      },
+      {
+        "q": "Familial Mediterranean fever has produced AA amyloid and nephrotic syndrome. Which statement about treatment is correct?",
+        "choices": [
+          "Colchicine 1.2 to 1.8 mg daily is disease-specific therapy and lowers the amyloidogenic acute-phase drive",
+          "Colchicine is equally effective for every cause of AA amyloid",
+          "High-dose melphalan is first-line because the fibril is a light chain",
+          "Eprodisate is standard of care after a positive phase 3 trial"
+        ],
+        "answer": 0,
+        "why": "AA fibrils come from serum amyloid A, not immunoglobulin. For familial Mediterranean fever, colchicine at 1.2 to 1.8 mg daily is standard and is not helpful for other AA causes or other amyloids. Other inflammatory drivers are treated with the disease-specific anti-inflammatory or antimicrobial drug, including cytokine blockers when those pathways dominate. Eprodisate failed in phase 3. Melphalan targets a plasma-cell clone and does not treat AA."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "116",
+      "119",
+      "120"
+    ]
+  },
+  {
+    "id": "118",
+    "number": 118,
+    "title": "Transfusion Therapy and Biology",
+    "section": "hematopoietic",
+    "author": "Pierre Tiberghien, Olivier Garraud, Jacques Chiaroni",
+    "minutes": 30,
+    "lede": "A unit of blood is a drug with a type, a dose, and a list of immune, volume, and infectious complications. The indication should be as specific as the crossmatch.",
+    "bedside": "During a night-shift transfusion for a hemoglobin of 6.8 g/dL, a 58-year-old woman develops fever, back pain, and red urine after the first few milliliters. Blood pressure falls. You stop the unit, keep the line open with saline, and send the bag and a fresh sample to the bank before anyone restarts blood. The clerk finds that the tube was labeled with the roommate's sticker. Clerical identity failure, not a rare antigen, is the usual story behind acute ABO hemolysis.",
+    "anchors": [
+      "About 390 red-cell antigens sit in about 45 blood-group systems; routine matching of Rh, Kell, Duffy, Kidd, and MNS covers about 95 percent of compatibility.",
+      "D antigen is present in 85 percent of people of European ancestry, 93 percent of African ancestry, and more than 99 percent of Asian ancestry.",
+      "From 2017 to 2021, about 37 transfusion deaths a year were reported to the FDA among roughly 15 million components; TACO caused 32 percent, TRALI 21 percent, hemolysis 21 percent, and microbial contamination 13 percent.",
+      "One red-cell unit raises hemoglobin about 1 g/dL and hematocrit about 3 percent in an adult who is not bleeding.",
+      "A stable patient is usually transfused below 7 g/dL; orthopedic or cardiac surgery and known cardiovascular disease use 8 g/dL, and acute coronary disease 9 to 10 g/dL.",
+      "D-negative recipients of D-positive red cells form anti-D in about 20 to 22 percent of cases; the rate after platelets is about 1 percent.",
+      "Each red-cell unit contains 200 to 250 mg of iron.",
+      "Transfusion GVHD is fatal in more than 90 percent of cases; prevention is irradiation of at least 25 Gy or pathogen reduction."
+    ],
+    "ideas": [
+      {
+        "term": "Leukoreduction",
+        "gloss": "Removing donor white cells to fewer than 1 to 5 million per unit lowers fever, intracellular pathogen transmission including CMV, alloimmunization, and immune modulation."
+      },
+      {
+        "term": "Minor ABO incompatibility",
+        "gloss": "Donor plasma antibody against the recipient's red cells, most often from a platelet unit suspended in 100 to 300 mL of plasma. Low-titer anti-A or anti-B, often a cutoff near 1/64, and additive solution reduce the risk."
+      },
+      {
+        "term": "TRALI",
+        "gloss": "Acute noncardiogenic lung edema during or within 6 hours of transfusion, sometimes as late as 72 hours, typically from donor anti-HLA or anti-HNA antibody priming recipient neutrophils."
+      },
+      {
+        "term": "TACO",
+        "gloss": "Hydrostatic pulmonary edema from volume, usually within 12 hours, often with hypertension and a high BNP. It is now the leading reported cause of transfusion death."
+      },
+      {
+        "term": "Passenger lymphocyte",
+        "gloss": "Donor B cells in a graft make antibody against the recipient's red cells, usually from minor ABO mismatch, with hemolysis about 5 to 14 days after transplant."
+      }
+    ],
+    "path": [
+      {
+        "id": "components",
+        "kicker": "The unit",
+        "title": "What is actually in the bag",
+        "body": "Transfusion uses red-cell concentrates, platelets, and plasma, not the fractionated drugs made from plasma such as immunoglobulin, albumin, and factor concentrates. Collection is whole blood or apheresis. Almost all units are allogeneic. Preoperative autologous donation rarely helps and is kept for rare phenotypes. Aside from granulocytes and mononuclear-cell products, universal leukoreduction to under 1 to 5 million white cells is recommended. That step lowers febrile reactions, CMV and other intracellular pathogens, alloimmunization, and immunomodulation. Irradiation at about 25 to 35 Gy, or pathogen reduction, prevents transfusion-associated graft-versus-host disease. Plasma reduction helps after severe allergy. Red cells are stored near 4 degrees C for 25 to 42 days, in a volume of about 250 to 300 mL, hematocrit 50 to 70 percent, and only 10 to 30 mL of plasma. Platelets are kept at 20 to 24 degrees C with agitation for 3 to 7 days, or at 4 degrees C without motion for up to 14 to 21 days. A therapeutic dose is at least 200 billion platelets. Plasma, 200 to 300 mL, is frozen for 1 to 2 years and should meet fibrinogen of at least 2 g/L and factor VIII of at least 0.5 IU/mL. Platelet additive solution can replace about two thirds of the plasma. Glycerol-frozen red cells preserve rare phenotypes for years.",
+        "points": [
+          "Whole blood still has a role in acute traumatic bleeding when it is group O with low-titer anti-A and anti-B, or ABO identical.",
+          "A favored massive-transfusion ratio is 1 red-cell unit to 1 plasma unit to one quarter of a whole-blood platelet dose.",
+          "Cryoprecipitate, a pool of 4 or 5 units, supplies fibrinogen, factor VIII, von Willebrand factor, and factor XIII.",
+          "Granulocyte transfusions are considered for refractory bacterial or fungal infection when neutrophils are under 100 per microliter; proof of benefit is lacking."
+        ]
+      },
+      {
+        "id": "groups",
+        "kicker": "Compatibility",
+        "title": "ABO, Rh, and the antibodies that hemolyze",
+        "body": "About 390 antigens are grouped into about 45 systems. They are either carbohydrate or protein. ABO is the carbohydrate system that matters most. The A and B transferases add specific sugars to H substance; group O has unconverted H and makes natural anti-A and anti-B without ever being transfused, because gut bacteria display similar sugars. Group O is the universal red-cell donor and group AB the universal plasma donor, with the reverse true for plasma. Platelets should be ABO identical when possible; if not, use plasma with low-titer anti-A or anti-B. D is the most immunogenic protein antigen of Rh and defines Rh-positive status. It is present in 85, 93, and more than 99 percent of people of European, African, and Asian ancestry. Kell is third in immunogenicity after ABO and Rh. K is present in about 9 percent of Europeans and 2 percent of Africans. Duffy-negative red cells, Fy(a-b-), reach 70 to 100 percent in some African populations and resist Plasmodium vivax, but those patients can form anti-Fy3 or anti-Fy5. Kidd antibodies vanish from serum and return as delayed hemolysis. The MNS antigen U is a problem in some people of African ancestry. Bombay, or H-deficient, red cells must come from rare-donor inventories. Five systems, Rh, Kell, Duffy, Kidd, and MNS, provide about 95 percent of routine compatibility.",
+        "points": [
+          "Give D-negative and K-negative red cells, and D-compatible platelets, to girls and women who may bear children.",
+          "If a D-negative patient without anti-D must receive D-positive red cells in an emergency, anti-D immunoprophylaxis is used when future pregnancy is possible.",
+          "Anti-CD38 therapy can bind red cells and confuse the antibody screen; dithiothreitol treatment of the test cells is one workaround.",
+          "McLeod phenotype lacks Kx, weakens Kell antigens, and combines acanthocytes with a muscular dystrophy.",
+          "Type O malaria is generally less severe than non-O disease, a reminder that blood groups also interact with pathogens."
+        ]
+      },
+      {
+        "id": "use",
+        "kicker": "Indications",
+        "title": "Thresholds are not the same for every patient",
+        "body": "Red cells are for anemia that threatens oxygen delivery, not for iron, B12, or folate deficiency. In a hemodynamically stable adult the usual threshold is under 7 g/dL. Orthopedic surgery, cardiac surgery, and preexisting cardiovascular disease use under 8 g/dL, and acute coronary disease under 9 to 10 g/dL. Those numbers do not apply to neonates, severe thrombocytopenia, or chronic transfusion-dependent anemia. Give one unit, then reassess. A unit raises hemoglobin about 1 g/dL and hematocrit about 3 percent if bleeding has stopped. Exchange transfusion replaces sickle or thalassemic red cells. Prophylactic platelets are considered at 5,000 per microliter without fever, 10,000 to 20,000 with fever or infection, 50,000 for surgery, DIC, or endoscopy, and 80,000 for neurosurgery, eye surgery, or ECMO. Do not transfuse platelets for immune thrombocytopenia, thrombotic microangiopathy, or heparin-induced thrombocytopenia unless there is life-threatening bleeding. Cold-stored platelets may still stop bleeding despite a poor count increment. Plasma at 10 to 15 mL/kg replaces factors. Plasma exchange at 45 to 60 mL/kg removes a pathogenic antibody, as in TTP. Cryoprecipitate is for low fibrinogen, or for von Willebrand disease and hemophilia A only when concentrates are unavailable. A pool raises fibrinogen about 0.3 to 1 g/L. Donor lymphocyte infusion is a transplant tool, not a routine blood-bank product.",
+        "points": [
+          "ABO-compatible cellular products and RhD matching in pregnancy-capable patients are the baseline, with further antigen matching if the screen is positive or transfusion will be chronic.",
+          "HLA-matched or crossmatched platelets are for refractoriness caused by anti-HLA antibody.",
+          "HPA-compatible platelets are required for fetal or neonatal alloimmune thrombocytopenia.",
+          "Convalescent plasma is established for Argentine hemorrhagic fever and remains experimental for many viral pneumonias."
+        ]
+      },
+      {
+        "id": "hemolysis",
+        "kicker": "Hemolysis",
+        "title": "Intravascular now, extravascular next week",
+        "body": "Acute immune hemolysis is lysis of donor red cells by preformed recipient antibody during transfusion or within 24 hours. Anti-A and anti-B cause most fatal reactions, but Rh, Kell, and Duffy antibodies can be severe. The usual root cause is a wrong unit or a wrong tube, not an exotic phenotype. Acute hemolysis is estimated at 1 to 10 per 100,000 components and delayed hemolysis at 5 to 40. Fever of 1 to 2 degrees, back or chest pain, hypotension, hemoglobinuria, and hemoglobinemia are the picture. DIC and kidney failure may follow. Stop the transfusion, recheck identity, and support blood pressure and urine output with saline. Platelets, plasma, and fibrinogen are added if DIC is bleeding. Delayed hemolysis is an anamnestic IgG response. The screen was negative because the antibody had fallen, then it returns 1 to 2 weeks later with jaundice and a falling hemoglobin. Extravascular clearance by macrophages, often with C3, is the mechanism when complement does not go to the membrane-attack complex. Nonimmune hemolysis comes from overheating, freezing, hypotonic fluid given with blood, or a pressure pump. In sickle cell disease a hyperhemolytic reaction can drop hemoglobin below the pretransfusion value and is worsened by more red cells. Passenger lymphocytes can hemolyze recipient red cells about 5 to 14 days after transplant.",
+        "points": [
+          "A high-titer anti-A or anti-B in a platelet unit can hemolyze the recipient; additive solution lowers that plasma load.",
+          "Intravenous immunoglobulin itself can contain anti-A or anti-B and hemolyze group A or AB patients, especially children treated for Kawasaki disease.",
+          "Anti-D used for ITP hemolyzes D-positive red cells on purpose; that is not a clerical error.",
+          "The indirect antiglobulin test finds antibody in serum; the direct test finds antibody or complement already on the red cell."
+        ]
+      },
+      {
+        "id": "immune",
+        "kicker": "Other immune injury",
+        "title": "Fever, allergy, lung injury, and the graft that attacks",
+        "body": "Febrile nonhemolytic reactions are the most common events with cellular products, up to about 300 per 100,000, with a rise of at least 1 degree C plus chills. Cytokines in the bag or recipient antibody against donor cells are responsible. Diagnose them only after infection and hemolysis are excluded. Prestorage leukoreduction prevents many, and antipyretic premedication does not reliably help and can hide a serious reaction. Mild allergy, rash and itch, occurs at about 100 per 100,000 and is treated by pausing and giving an antihistamine. Anaphylaxis, about 5 per 100,000, can follow a few milliliters and is treated by stopping the unit and giving adrenaline 0.3 to 0.5 mg subcutaneously. TRALI is hypoxia and noncardiogenic edema during or within 6 hours, occasionally to 72 hours, at about 0.5 to 10 per 100,000. Donor anti-HLA class II is the classic trigger; class I and anti-HNA also count, and bioactive lipids can injure lung without antibody. Male and never-pregnant or antibody-negative female plasma donors have lowered the rate. Treatment is supportive. Transfusion GVHD appears 5 to 10 days later with cytopenias, rash, diarrhea, and liver injury, and is fatal in more than 90 percent. Irradiate at-risk recipients and every granulocyte unit with at least 25 Gy. Post-transfusion purpura is delayed thrombocytopenia, usually anti-HPA-1a. Anti-HLA antibodies cause most immune platelet refractoriness.",
+        "points": [
+          "TRALI and circulatory overload both cause dyspnea; hypertension and BNP favor overload, and the timelines differ, 6 hours versus 12.",
+          "Leukoreduction lowers HLA alloimmunization but does not prevent GVHD; viable lymphocytes must be inactivated.",
+          "Washed red cells are for recurrent severe allergic reactions, not for routine febrile reactions.",
+          "Immunomodulation from donor leukocytes is real enough to have improved some kidney-graft survival, and is less with leukoreduced blood."
+        ]
+      },
+      {
+        "id": "volume",
+        "kicker": "Nonimmune harm",
+        "title": "Volume, citrate, potassium, and iron",
+        "body": "Circulatory overload is under-recognized and is now the leading cause of transfusion death, at roughly 10 to 100 events per 100,000. Age, kidney disease, heart failure, a large volume, and a fast rate are the risks. Dyspnea, hypoxia, alveolar infiltrates, systolic hypertension, and a high BNP define it; fever can occur and does not prove hemolysis or sepsis. Prevent it by identifying the susceptible patient, running one red-cell unit over 3 to 4 hours, and using a diuretic when the patient is stable. Treat by stopping the transfusion, giving oxygen, and diuresing. Massive transfusion, half the blood volume in 3 hours or more than 5 to 10 red-cell units, adds citrate toxicity, hypothermia, hyperkalemia, and dilutional coagulopathy. Citrate binds calcium and causes perioral tingling and cardiac depression; give calcium through a separate line. A blood warmer prevents cold-related arrhythmia. Stored and irradiated red cells leak potassium and can injure neonates and patients in renal failure. Each red-cell unit delivers 200 to 250 mg of iron. Repeated transfusion loads the liver, endocrine organs, and heart, and death can be arrhythmic. Ferritin and MRI guide chelation. Hypotension that stops when the unit stops is often a bradykinin effect, especially on an ACE inhibitor. Do not restart that unit. A link with neonatal enterocolitis or with posterior reversible encephalopathy is still unproven.",
+        "points": [
+          "TACO can be fatal even when the indication for blood was correct; rate is part of the prescription.",
+          "Hypocalcemia from citrate is treated with calcium, not with more plasma.",
+          "Iron overload is an adverse event of chronic transfusion, not only of hemochromatosis.",
+          "Do not restart a unit after hypotensive or hemolytic symptoms, even if the blood pressure recovers."
+        ]
+      },
+      {
+        "id": "microbes",
+        "kicker": "Infection",
+        "title": "What still gets through the screen",
+        "body": "Donor questions and laboratory testing have made classic viral transmission rare, but the window just after infection can still hide a low-level pathogen. Bacterial sepsis remains the standout, especially platelets stored at room temperature. Yersinia can grow in refrigerated red cells. Onset is abrupt fever and chills that may reach shock, DIC, and death, sometimes from endotoxin already in the bag. Culture the patient and the unit and start broad antibiotics at once. Diversion of the first 10 to 30 mL, culture, and pathogen reduction have pushed platelet sepsis well below the older 5 to 30 per million. Pathogen reduction of platelets and plasma misses spores and several nonenveloped viruses, including hepatitis A, parvovirus B19, and hepatitis E. With nucleic acid testing, residual HIV, hepatitis B, and hepatitis C risk is well under 1 per million products. Leukoreduction further lowers HTLV and CMV. Hepatitis E and West Nile virus are controlled by nucleic acid testing where they circulate. Malaria is under 0.1 per million in nonendemic regions. Babesia is an American problem in endemic areas and can sit in a serologic window. Four cases of variant Creutzfeldt-Jakob transmission were recognized in the United Kingdom before universal leukoreduction. Dengue, Zika, and chikungunya are rarely documented as clinical transfusion infections. Postdonation fever is a reason to quarantine the units.",
+        "points": [
+          "A fever over 2 degrees C during transfusion is sepsis or acute hemolysis until proved otherwise.",
+          "Syphilis transmission is now below 0.01 per million with serologic screening.",
+          "Parvovirus B19 matters mainly for seronegative recipients; most adults are already immune.",
+          "New agents will appear; surveillance, travel deferral, and pathogen reduction are the response, not a longer list of symptoms to memorize."
+        ]
+      },
+      {
+        "id": "steward",
+        "kicker": "Judgment",
+        "title": "Rare blood, alternatives, and when not to transfuse",
+        "body": "People who lack a high-frequency public antigen, or who carry a private one and have become immunized, cannot be supplied from the ordinary shelf. Rare-donor programs and frozen units exist for Bombay blood and for complex alloimmunization in sickle cell disease, where the phenotype common in African ancestry is scarce in many Northern Hemisphere inventories. Patient blood management is the other half of safety: treat iron deficiency before elective surgery, reduce blood loss, and do not transfuse to a number. Tranexamic acid prevents bleeding across several hemorrhagic settings. Erythropoietin raises red-cell production in chronic kidney disease and some other anemias. Thrombopoietin-receptor agonists can spare platelets after chemotherapy. Transplant and gene editing, including CRISPR approaches, cut transfusion need in sickle cell disease and thalassemia major. Cultured red cells and platelets may eventually cover rare phenotypes. Efficacy now sits beside safety. Linked donor and recipient databases are how the field will learn which donor, unit, and recipient traits actually change outcomes. A practical bedside rule remains: stop the transfusion at the first warning sign in the table of fever, hypotension, dyspnea, hemoglobinuria, or rash, keep the intravenous line, and do not restart the same unit. Nutritional anemia, immune thrombocytopenia, thrombotic microangiopathy, and heparin-induced thrombocytopenia are situations in which red cells or platelets are the wrong first drug.",
+        "points": [
+          "Sickle cell alloimmunization is prevented by extended matching, not by transfusing random compatible units forever.",
+          "Cryopreserved rare units are a bridge, not a chronic plan, because post-thaw shelf life is short.",
+          "A double ABO type on separately drawn samples is a defense against the wrong-blood-in-tube error when electronic crossmatch is not universal.",
+          "The direct antiglobulin test after a reaction should be interpreted with the clerical check, not instead of it."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Reaction patterns worth stopping the transfusion for",
+        "caption": "Use the timing and the dominant sign to separate immune hemolysis, lung injury, volume overload, and bacterial sepsis.",
+        "columns": [
+          "Picture",
+          "Timing",
+          "Mechanism",
+          "First move"
+        ],
+        "rows": [
+          [
+            "Fever, pain, hemoglobinuria, shock",
+            "During or within 24 hours",
+            "Preformed ABO or other alloantibody; intravascular hemolysis",
+            "Stop, verify identity, saline, support kidney and pressure"
+          ],
+          [
+            "Jaundice and falling hemoglobin",
+            "1 to 2 weeks",
+            "Anamnestic IgG, usually extravascular",
+            "Identify the antibody and avoid that antigen"
+          ],
+          [
+            "Fever and rigors, stable pressure",
+            "Within 4 hours",
+            "Cytokines or anti-leukocyte antibody",
+            "Exclude hemolysis and sepsis; leukoreduce future units"
+          ],
+          [
+            "Hypoxia, noncardiogenic edema",
+            "Within 6 hours",
+            "Donor anti-HLA or anti-HNA, or bioactive mediators",
+            "Support ventilation; do not diurese as the only plan"
+          ],
+          [
+            "Hypoxia, hypertension, high BNP",
+            "Within 12 hours",
+            "Circulatory overload",
+            "Oxygen, diuretic, slower future transfusions"
+          ],
+          [
+            "Abrupt high fever and shock",
+            "During or within hours",
+            "Bacterial contamination, especially platelets",
+            "Cultures and immediate broad antibiotics"
+          ],
+          [
+            "Rash, cytopenias, diarrhea, hepatitis",
+            "5 to 10 days",
+            "Engrafted donor T cells",
+            "Usually fatal; prevention is irradiation"
+          ],
+          [
+            "Purpura and very low platelets",
+            "5 to 12 days",
+            "Anti-HPA antibody, often anti-HPA-1a",
+            "Immunoglobulin; further platelets may fail"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Restarting a unit after fever, pain, or hypotension because the first symptom seemed mild.",
+      "Transfusing platelets into TTP, HIT, or ITP as if the count were a production problem.",
+      "Calling every post-transfusion dyspnea TRALI and missing volume overload, which is now the more common killer.",
+      "Forgetting anti-D prophylaxis when a D-negative girl or woman receives D-positive red cells.",
+      "Irradiating too late, or not at all, for a relative's directed donation or a patient on a purine analogue.",
+      "Chasing a hemoglobin number in iron deficiency or a stable patient already above the threshold.",
+      "Ignoring anti-CD38 interference and delaying compatible blood for a patient with myeloma."
+    ],
+    "questions": [
+      {
+        "q": "A hemodynamically stable man admitted with pneumonia has hemoglobin 7.4 g/dL, no bleeding, and no heart disease. Which plan matches the usual red-cell threshold?",
+        "choices": [
+          "Transfuse two units now to reach 10 g/dL",
+          "Observe without red cells and treat the infection, rechecking the hemoglobin",
+          "Give plasma because the hemoglobin is low",
+          "Start chronic iron chelation"
+        ],
+        "answer": 1,
+        "why": "For a stable inpatient the usual restrictive threshold is under 7 g/dL. Orthopedic or cardiac surgery and known cardiovascular disease move that line to 8, and acute coronary disease to 9 to 10. This patient is above 7 and is not in those groups, so red cells are not indicated. Plasma does not treat anemia. Chelation is for iron overload from repeated transfusion, not for a single borderline hemoglobin."
+      },
+      {
+        "q": "Ten minutes into a platelet transfusion a patient becomes hypotensive and hypoxic with bilateral infiltrates and a normal BNP. He was neutropenic but not fluid overloaded. What is the best classification?",
+        "choices": [
+          "Transfusion-associated circulatory overload",
+          "Transfusion-related acute lung injury",
+          "Delayed hemolytic transfusion reaction",
+          "Post-transfusion purpura"
+        ],
+        "answer": 1,
+        "why": "TRALI is acute hypoxia and noncardiogenic edema during or within 6 hours, often from donor HLA or neutrophil antibody. A normal BNP and no fluid overload argue against TACO, which tends to cause hypertension and a high BNP and can present out to 12 hours. Delayed hemolysis is a falling count and jaundice a week or two later. Post-transfusion purpura is thrombocytopenia at 5 to 12 days, not acute lung injury."
+      },
+      {
+        "q": "Which recipient must receive irradiated cellular components?",
+        "choices": [
+          "A healthy adult getting two red-cell units after hip replacement",
+          "A patient receiving fludarabine, or a directed unit from a blood relative",
+          "Anyone with a history of febrile nonhemolytic reactions",
+          "A patient with IgA deficiency and prior hives"
+        ],
+        "answer": 1,
+        "why": "Transfusion GVHD requires donor lymphocytes that the host cannot reject. Risk groups include congenital immunodeficiency, hematopoietic transplant, purine or pyrimidine analogues, anti-CD52 antibody, intrauterine transfusion, and a blood relative donor. Granulocytes are always irradiated. At least 25 Gy, or pathogen reduction, is prevention, and established disease is fatal in more than 90 percent. Fever is prevented by leukoreduction. IgA deficiency is managed with washed or IgA-deficient products, not irradiation."
+      },
+      {
+        "q": "A D-negative woman of childbearing potential is emergently given D-positive red cells because the blood bank has no D-negative units and she has no anti-D. What follow-up reduces future hemolytic disease of the fetus?",
+        "choices": [
+          "No follow-up, because one unit cannot immunize",
+          "Anti-D immunoglobulin to prevent sensitization",
+          "Lifelong irradiated blood only",
+          "Immediate exchange transfusion to remove every D-positive cell before any antibody can form"
+        ],
+        "answer": 1,
+        "why": "About 20 to 22 percent of D-negative recipients form anti-D after D-positive red cells. Emergency transfusion is acceptable when anti-D is absent, but a woman who may become pregnant should receive anti-D antibody to prevent alloimmunization. Platelets immunize much less often, about 1 percent, but D-compatible platelets are still preferred. Irradiation prevents GVHD, not anti-D. Routine exchange is not the prophylaxis described for this situation."
+      }
+    ],
+    "diagrams": [
+      "transfusion"
+    ],
+    "seeAlso": [
+      "119",
+      "120",
+      "121"
+    ]
+  },
+  {
+    "id": "119",
+    "number": 119,
+    "title": "Hematopoietic Cell Transplantation",
+    "section": "hematopoietic",
+    "author": "Frederick R. Appelbaum",
+    "minutes": 26,
+    "lede": "Transplantation replaces a diseased marrow and, when the donor is someone else, adds an immune attack on the tumor. The graft source and the intensity of conditioning decide the risks.",
+    "bedside": "A 54-year-old woman with acute myeloid leukemia in first remission has no sibling. A registry search finds an HLA-matched unrelated donor, and her team plans a reduced-intensity regimen because of prior heart disease. On day 18 she has a new rash, watery diarrhea, and a rising bilirubin. You do not call it chemotherapy toxicity alone. Skin biopsy is arranged, calcineurin-inhibitor levels are checked, and you remember that grade II to IV acute graft-versus-host disease needs systemic treatment, not observation.",
+    "anchors": [
+      "More than 100,000 hematopoietic-cell transplants were performed worldwide in 2022.",
+      "The chance a given full sibling is HLA-identical is 1 in 4; the chance the patient has such a sibling is 1 minus 0.75 to the power of the number of siblings.",
+      "After HLA-identical sibling transplantation, graft rejection is about 1 to 3 percent and severe acute graft-versus-host disease about 15 percent.",
+      "Registries of more than 40 million volunteers find an HLA-matched unrelated donor for about 60 percent of searches; the search itself averages 3 to 4 months.",
+      "Autologous products should contain more than 2.5 million CD34 cells per kilogram; plerixafor rescues the 5 to 10 percent who fail growth factor alone.",
+      "With marrow, neutrophils reach 100 per microliter around day 16 and 500 around day 22. Peripheral-blood stem cells are about a week faster, and cord blood about a week slower.",
+      "Sinusoidal obstruction syndrome occurs in 3 to 10 percent, peaks near day 16, and kills about 30 percent of those who develop it.",
+      "Matched-sibling transplantation cures more than 95 percent of patients under 40 with severe aplastic anemia when cyclophosphamide and antithymocyte globulin are used."
+    ],
+    "ideas": [
+      {
+        "term": "Graft versus tumor",
+        "gloss": "Donor immune cells kill residual malignancy. Relapse is lowest when graft-versus-host disease occurs, higher without it, and highest after T-cell depletion or a syngeneic graft."
+      },
+      {
+        "term": "Reduced-intensity conditioning",
+        "gloss": "Regimens such as fludarabine plus melphalan, or the nonmyeloablative pair fludarabine plus 200 cGy of total-body irradiation, trade more relapse for less organ toxicity and are preferred in older or frail patients."
+      },
+      {
+        "term": "Sinusoidal obstruction",
+        "gloss": "Formerly veno-occlusive disease. Conditioning injures hepatic sinusoids, fibrin is deposited, and tender liver, ascites, jaundice, and fluid retention follow. Defibrotide lowers mortality in severe cases."
+      },
+      {
+        "term": "Post-transplant cyclophosphamide",
+        "gloss": "High-dose cyclophosphamide after the graft depletes alloreactive T cells and has made haploidentical family donors a routine option, not only a last resort."
+      }
+    ],
+    "path": [
+      {
+        "id": "sources",
+        "kicker": "The graft",
+        "title": "Who can donate, and from where",
+        "body": "A stem cell can regenerate the whole lymphohematopoietic system, home to marrow, and survive freezing. About 1 percent of patients have an identical twin. A syngeneic graft causes neither graft-versus-host disease nor tumor contamination, but it also lacks a graft-versus-tumor effect. Allogeneic donors differ at major HLA antigens, or only at minor antigens if HLA is matched. HLA-A, B, C, and D travel as haplotypes. Rejection rises as family donors mismatch one, two, or three antigens, although post-transplant cyclophosphamide has made a shared haplotype usable. ABO barriers are crossed by removing incompatible red cells or isoagglutinins, but delayed hemolysis still occurs. Marrow is collected from the iliac crests, typically 1.5 to 5 times 10 to the 8th nucleated cells per kilogram, and more cells improve survival. Mobilized blood, after 4 or 5 days of G-CSF, engrafts faster. In siblings that speed, plus fewer relapses, outweighs extra chronic graft-versus-host disease. In unrelated donors the extra chronic disease has no survival payoff, yet blood is still used because collection is easier. Cord blood is available quickly, tolerates mismatch, and causes less graft-versus-host disease, but counts recover slowly and a low cell dose risks graft failure. A double cord can cover a larger adult even though only one donor persists. With cord, unrelated, and haploidentical options, almost every patient has a donor.",
+        "points": [
+          "Autologous transplantation cannot cause graft-versus-host disease or rejection, but it can reinfuse tumor and has no graft-versus-tumor effect.",
+          "Purging tumor from an autologous product has not been shown in randomized trials to improve survival.",
+          "Plerixafor, a CXCR4 antagonist, frees stem cells when growth factor alone fails.",
+          "Donor-specific HLA antibodies in the recipient predict poor engraftment and should be checked before a mismatched graft."
+        ]
+      },
+      {
+        "id": "condition",
+        "kicker": "Preparation",
+        "title": "How intense the regimen needs to be",
+        "body": "Conditioning must clear the disease and, for an allogeneic graft, prevent rejection. Severe combined immunodeficiency transplanted from a matched sibling needs no conditioning: there is no malignant population, and the child cannot reject the graft. Aplastic anemia needs immunosuppression, not tumor ablation, so cyclophosphamide plus antithymocyte globulin is enough. Thalassemia and sickle cell disease add busulfan to erase hyperplastic host hematopoiesis. Malignant regimens combine drugs whose dose limit is marrow, not some other organ: busulfan, cyclophosphamide, melphalan, thiotepa, carmustine, etoposide, and total-body irradiation. Much of the cure is immunologic. Relapse is lowest after acute and chronic graft-versus-host disease, higher without it, and highest after T-cell depletion or a twin graft. Donor lymphocyte infusion can remit relapse without another conditioning course. That observation justified reduced-intensity regimens. Nonmyeloablative fludarabine plus 200 cGy total-body irradiation would cause only transient cytopenias if no graft were given. Reduced-intensity fludarabine plus melphalan would cause serious but not necessarily fatal myelosuppression. Engraftment is reliable, transplant-related death falls, and relapse rises, so fit patients with measurable disease still receive high-dose regimens. Marrow is filtered and may be red-cell depleted, T-cell depleted, or purged. Infusion through a central line is usually tolerated. Dimethyl sulfoxide from a frozen product causes brief nausea because of its taste and smell. Collection itself is safe.",
+        "points": [
+          "Fanconi anemia requires less alkylator because the cells are hypersensitive to DNA crosslinks.",
+          "High-dose cyclophosphamide causes hemorrhagic cystitis unless the bladder is irrigated or MESNA is given.",
+          "Choose intensity from disease burden, age, and comorbidity, not from a single institutional recipe.",
+          "A second full-dose regimen within 100 days is poorly tolerated; reduced intensity is safer for graft failure."
+        ]
+      },
+      {
+        "id": "recovery",
+        "kicker": "Early course",
+        "title": "Counts, organ toxicity, and graft failure",
+        "body": "Counts nadir within days, then the graft recovers. Marrow reaches 100 neutrophils per microliter by about day 16 and 500 by day 22. Mobilized blood is roughly a week faster and cord blood a week slower. Post-transplant myeloid growth factor shortens recovery by 3 to 5 days. Platelets follow neutrophils. Innate cells return quickly, but adaptive immunity takes 1 to 2 years, with B cells back by about 6 months after autologous and 9 months after allogeneic grafts. Sinusoidal obstruction syndrome hits 3 to 10 percent, from injury to hepatic endothelium, fibrin, and a local hypercoagulable state. Tender hepatomegaly, ascites, jaundice, and fluid retention peak near day 16. Prior intensive chemotherapy, any hepatitis, and intense regimens predispose. Mortality is about 30 percent, and defibrotide reduces it. Transplant-associated thrombotic microangiopathy occurs in 5 to 10 percent around 1 month, with schistocytes, high LDH, thrombocytopenia, and kidney injury. Calcineurin and mTOR inhibitors contribute; some patients respond to eculizumab. Graft failure is lack of recovery or loss after a brief take. Autologous failure reflects too few cells, storage damage, later myelotoxic drugs, CMV, or HHV-6. Allogeneic rejection is mostly T-cell mediated and is more common with light conditioning, T-cell depletion, mismatch, or cord blood. Growth factor is tried first. Reinfusion without more immunosuppression usually fails if host lymphocytes persist.",
+        "points": [
+          "Palifermin, a keratinocyte growth factor, shortens autologous mucositis.",
+          "Late lung disease splits into steroid-responsive organizing pneumonia and bronchiolitis obliterans, the latter tied to chronic graft-versus-host disease and rarely fully reversible.",
+          "Cataracts occur in 10 to 20 percent, especially after irradiation and steroids, and femoral-head osteonecrosis in about 10 percent.",
+          "Most men become azoospermic and most postpubertal women lose ovarian function, but pregnancy can still occur."
+        ]
+      },
+      {
+        "id": "gvhd",
+        "kicker": "Alloreactivity",
+        "title": "Acute and chronic graft-versus-host disease",
+        "body": "Acute disease appears within 3 months, peaking near 4 weeks, as a maculopapular rash, anorexia or diarrhea, and hepatitis. Biopsy is usually required because drugs and infection mimic it. Skin, bile ducts, and intestinal crypts show lymphocyte injury. Grade I disease, limited skin only, does not change survival and is not treated systemically. Grades II to IV do, and they are more common with mismatch, unrelated donors, and multiparous female donors. About 30 percent of matched-sibling recipients still develop significant acute disease despite prophylaxis. Standard prevention is a calcineurin inhibitor plus methotrexate. Adding mycophenolate, abatacept, or post-transplant cyclophosphamide, or using antithymocyte globulin or T-cell depletion, further reduces risk. Prednisone 1 to 2 mg/kg daily is initial therapy. Steroid-refractory disease sometimes responds to ruxolitinib. Chronic disease, in 20 to 50 percent, usually starts between 3 months and 2 years and looks autoimmune: sicca, rash, fasciitis, bronchiolitis obliterans, and cholestasis. Peripheral-blood grafts, mismatch, and prior acute disease raise the risk. Systemic prednisone helps 40 to 60 percent. Steroid-resistant disease may receive ibrutinib, ruxolitinib, or belumosudil. Mortality averages about 15 percent and ranges from 5 to 50 percent with severity. Immunosuppression often continues 1 to 3 years, with trimethoprim-sulfamethoxazole throughout. Late acute disease and overlap syndromes are treated like their classic counterparts. A few recipients later develop autoimmune hemolysis or immune thrombocytopenia.",
+        "points": [
+          "Grade II acute disease already includes mild liver or gut involvement and needs treatment.",
+          "Do not wait for the 3-month mark if the syndrome is clearly acute or clearly chronic.",
+          "Chronic disease is an infection-prone state; investigate fever rather than escalating only the steroid.",
+          "A little graft-versus-host disease may protect against relapse, but severe disease still shortens survival."
+        ]
+      },
+      {
+        "id": "infection",
+        "kicker": "Pathogens",
+        "title": "What to prevent, and when immunity returns",
+        "body": "Early on, neutropenia dominates. Most centers start broad antibiotics once neutrophils fall below 500 per microliter. Fluconazole is standard fungal prophylaxis and improves survival; mold-active azoles are reserved for higher risk, including prior invasive fungal infection. Herpes-simplex-seropositive patients receive acyclovir or valacyclovir. One published approach uses levofloxacin, fluconazole to about day 75, trimethoprim-sulfamethoxazole until day 180 or off immunosuppression, acyclovir for herpes simplex to day 30 and for zoster through a year, and ganciclovir for CMV risk through day 100. Despite that, fever is common and is managed from local epidemiology. After engraftment until about 3 months, gram-positive bacteria, Aspergillus, and CMV lead. CMV-negative pairs should receive CMV-safe blood. Otherwise use letermovir for 3 months or preemptive ganciclovir when PCR turns positive. Foscarnet is the alternative and wastes electrolytes. Pneumocystis, once seen in 5 to 10 percent, is prevented by trimethoprim-sulfamethoxazole. Community respiratory viruses, including RSV, influenza, parainfluenza, and metapneumovirus, can kill; keep sick visitors away, and use a neuraminidase inhibitor for influenza. Risk falls after 3 months unless chronic graft-versus-host disease continues. Vaccine titers wane. COVID-19 vaccination starts at 3 months and influenza at 6 months, or 3 to 4 months in season. Other nonlive vaccines are repeated from about 12 months. Live measles-mumps-rubella vaccine waits until 2 years. The same reimmunization logic applies after autologous transplantation.",
+        "points": [
+          "The infection clock follows neutrophils first, then impaired cellular immunity, then incomplete B-cell recovery.",
+          "Letermovir prevents CMV without the marrow toxicity of ganciclovir.",
+          "Do not give live vaccines early after either autologous or allogeneic transplantation.",
+          "Ribavirin is sometimes used for RSV, but exposure prevention matters more."
+        ]
+      },
+      {
+        "id": "indications",
+        "kicker": "Nonmalignant",
+        "title": "Immunodeficiency, aplasia, and hemoglobin",
+        "body": "Transplantation cures more than 90 percent of severe combined immunodeficiency when a suitable donor is used soon after birth, and it also cures Wiskott-Aldrich and Chediak-Higashi syndromes. Matched-sibling cyclophosphamide plus antithymocyte globulin cures more than 95 percent of patients under 40 with severe aplastic anemia, including disease tied to paroxysmal nocturnal hemoglobinuria. Results have improved enough that many centers now transplant older or unrelated-donor patients up front rather than only after immunosuppression fails. Fanconi anemia needs a lighter alkylator regimen. Busulfan plus cyclophosphamide cures 80 to 90 percent of thalassemia major. If chelation has been adequate and the liver has no enlargement or portal fibrosis, 5-year survival and disease-free survival are about 95 and 90 percent. Sickle cell disease from a matched sibling or cord blood has about 95 percent 2-year survival and 85 percent disease-free survival. It is a reasonable option for children and young adults after stroke, recurrent pain, sickle lung disease, or nephropathy. Gene therapy may change who is referred. Neutrophil disorders, Blackfan-Diamond anemia, and infantile osteopetrosis are curable because the broken cell is marrow-derived. Screen related donors so a silent carrier is not used. Storage diseases such as Gaucher, Hurler, Hunter, and metachromatic leukodystrophy do better before extra-marrow organs are destroyed. A randomized trial showed better event-free and overall survival for severe scleroderma treated with transplantation.",
+        "points": [
+          "Autologous transplantation has no defined role in AML or in ALL in first remission.",
+          "Screen family donors for the same inherited marrow-failure gene before using them.",
+          "Aplastic anemia no longer has to fail immunosuppression before every older patient is considered for transplant.",
+          "Pregnancy remains possible after transplantation, so counsel patients rather than assuming sterility is absolute."
+        ]
+      },
+      {
+        "id": "malignant",
+        "kicker": "Malignancy",
+        "title": "Leukemia, lymphoma, and relapse",
+        "body": "HLA-type every transplant candidate with AML at diagnosis. Disease that never remits is cured in about 30 percent. Second remission or first relapse cures 45 to 50 percent, and first remission 55 to 60 percent. Under age 60, matched related-donor transplantation beats chemotherapy in adverse and intermediate risk, not in favorable risk. Autologous transplantation has no defined AML role. Refractory adult ALL is cured in about 30 percent, second remission in 40 to 50 percent, and first remission in about 65 percent when molecular features are high risk. Use blinatumomab if needed so a second-remission transplant happens without residual disease. CML that has failed at least two tyrosine-kinase inhibitors is cured in about 70 percent while still in chronic phase. Myelodysplasia is cured in 40 to 65 percent, generally from IPSS intermediate-2 up. Myelofibrosis can exceed 65 percent 5-year progression-free survival, though fibrosis clears over months. Aggressive lymphoma in first relapse or second remission is cured in 50 to 60 percent, usually with autologous cells. Hodgkin lymphoma reaches 40 to 50 percent 3-year disease-free survival if it never remitted and up to 80 percent in second remission. Donor lymphocytes remit as many as 75 percent of CML relapses, 40 percent of myelodysplasia, 25 percent of AML, and 15 percent of myeloma. Lower, fractionated doses cause less graft-versus-host disease.",
+        "points": [
+          "Autologous transplantation has no defined role in AML or in ALL in first remission.",
+          "Hodgkin lymphoma has no transplant role in first remission; refractory testicular cancer is still cured in about half with autologous support.",
+          "CD19 CAR-T cells now compete with autologous transplant in some lymphomas; sequencing is not settled.",
+          "Fractionated, lower-dose donor lymphocyte infusions cause less graft-versus-host disease than a single large dose."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the conditioning has to accomplish",
+        "caption": "Match regimen intensity to whether the problem is immunodeficiency, empty marrow, or a tumor.",
+        "columns": [
+          "Setting",
+          "Goal",
+          "Typical approach"
+        ],
+        "rows": [
+          [
+            "Matched sibling for severe combined immunodeficiency",
+            "Replace the immune system only",
+            "No chemotherapy if the child cannot reject the graft"
+          ],
+          [
+            "Severe aplastic anemia",
+            "Immunosuppress enough for engraftment",
+            "Cyclophosphamide plus antithymocyte globulin; less intensity in Fanconi anemia"
+          ],
+          [
+            "Sickle cell disease or thalassemia",
+            "Erase host hematopoiesis",
+            "Busulfan added to cyclophosphamide"
+          ],
+          [
+            "Fit patient with measurable malignancy",
+            "Cytoreduce and open space",
+            "High-dose drugs with or without total-body irradiation"
+          ],
+          [
+            "Older or comorbid allogeneic candidate",
+            "Allow engraftment and graft-versus-tumor",
+            "Reduced-intensity or nonmyeloablative fludarabine-based regimen"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Assuming an unrelated donor search is fast; it averages 3 to 4 months, so type HLA early.",
+      "Using a family donor for an inherited marrow-failure syndrome without proving the donor is unaffected.",
+      "Treating grade I skin graft-versus-host disease with high-dose steroids, or watching grade II gut or liver disease.",
+      "Ignoring calcineurin and mTOR inhibitors as causes of transplant-associated thrombotic microangiopathy.",
+      "Giving live vaccines in the first 2 years, or forgetting that antibody titers fall after autologous as well as allogeneic grafts.",
+      "Offering autologous transplantation as consolidation for favorable-risk AML in remission."
+    ],
+    "questions": [
+      {
+        "q": "A 6-month-old with newly diagnosed severe combined immunodeficiency has an HLA-identical sister. Which conditioning plan is appropriate?",
+        "choices": [
+          "Myeloablative busulfan and cyclophosphamide",
+          "No preparative regimen, because there is no malignant clone and the child cannot reject the graft",
+          "Reduced-intensity fludarabine and melphalan in every case",
+          "Autologous backup stem cells in case of rejection"
+        ],
+        "answer": 1,
+        "why": "When transplantation for severe combined immunodeficiency uses a histocompatible sibling, no conditioning is required. Host cells do not need to be eradicated, and the patient is already too immunodeficient to reject the graft. Cure rates exceed 90 percent when the transplant is done soon after birth. High-dose busulfan regimens are for diseases with a malignant or hyperplastic marrow, not for this sibling-donor situation."
+      },
+      {
+        "q": "On day 16 after a myeloablative allograft, a patient has a tender enlarged liver, ascites, jaundice, and weight gain. Counts are just beginning to recover. What is the leading diagnosis?",
+        "choices": [
+          "Acute graft-versus-host disease, which always peaks on day 16",
+          "Sinusoidal obstruction syndrome",
+          "Chronic graft-versus-host disease",
+          "Hemorrhagic cystitis from cyclophosphamide"
+        ],
+        "answer": 1,
+        "why": "Sinusoidal obstruction syndrome, formerly veno-occlusive disease, comes from conditioning injury to hepatic endothelium, with fibrin and a local hypercoagulable state. It occurs in 3 to 10 percent, can appear any time in the first month, and peaks near day 16. Tender hepatomegaly, ascites, jaundice, and fluid retention are the syndrome. Defibrotide reduces mortality, which is otherwise about 30 percent. Acute graft-versus-host disease peaks later, near 4 weeks, and chronic disease is a problem after 3 months."
+      },
+      {
+        "q": "Which patient gains the clearest survival advantage from allogeneic transplantation in first remission?",
+        "choices": [
+          "Favorable-risk AML with no measurable residual disease",
+          "Adverse- or intermediate-risk AML under age 60 with a matched related donor",
+          "Hodgkin lymphoma in a confirmed first complete remission",
+          "Standard-risk ALL with no high-risk molecular features, as a mandatory step"
+        ],
+        "answer": 1,
+        "why": "Meta-analyses in adults under 60 show a survival advantage for matched related-donor transplantation in adverse- and intermediate-risk AML, not in favorable-risk disease. Some centers use residual disease to individualize that choice. Hodgkin lymphoma has no defined transplant role in first remission. ALL transplantation in first remission helps high-risk molecular disease; whether standard-risk adults should be transplanted before relapse is still debated, so it is not an automatic rule."
+      },
+      {
+        "q": "A patient relapses with chronic myeloid leukemia 8 months after an allogeneic transplant and has no active graft-versus-host disease. Which immune maneuver is most likely to restore remission?",
+        "choices": [
+          "Immediate second myeloablative transplant within 30 days",
+          "Infusion of unirradiated lymphocytes from the original donor",
+          "Live varicella vaccine to stimulate immunity",
+          "Stop all infection prophylaxis and observe"
+        ],
+        "answer": 1,
+        "why": "Donor lymphocyte infusion produces complete responses in as many as 75 percent of post-transplant CML relapses, higher than the roughly 40 percent in myelodysplasia, 25 percent in AML, and 15 percent in myeloma. The complications are cytopenias and graft-versus-host disease, which are less severe with lower, fractionated doses. A second high-dose regimen within 100 days is poorly tolerated, and this relapse is at 8 months anyway. Live vaccines are not a treatment for relapse."
+      }
+    ],
+    "diagrams": [
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "116",
+      "118",
+      "110"
+    ]
+  },
+  {
+    "id": "120",
+    "number": 120,
+    "title": "Disorders of Platelets and Vessel Wall",
+    "section": "hemostasis",
+    "author": "Barbara A. Konkle",
+    "minutes": 28,
+    "lede": "A low platelet count is either not real, not being made, hidden in the spleen, or being destroyed. The smear and the company the count keeps decide which.",
+    "bedside": "A 36-year-old woman has petechiae and a platelet count of 9,000 after a viral illness. Hemoglobin and leukocytes are normal, and the smear shows large platelets without schistocytes. She is not pregnant and takes no heparin. You do not transfuse platelets on the way to a marrow biopsy. HIV and hepatitis C serologies are sent, and you start outpatient glucocorticoid therapy because wet purpura is absent and the picture is immune thrombocytopenia until a secondary cause appears.",
+    "anchors": [
+      "The normal platelet count is 150,000 to 450,000 per microliter, the life span is 7 to 10 days, and about one third of platelets sit in the spleen.",
+      "Splenic pooling rarely drops the count below 40,000 per microliter.",
+      "About 5,000 to 10,000 platelets per microliter are needed for microvascular integrity. Wet purpura signals a higher risk of serious bleeding.",
+      "Classic drug-dependent thrombocytopenia begins after a median of 21 days and resolves 7 to 10 days after the drug is stopped. GPIIb/IIIa blockers can drop the count within 24 hours.",
+      "HIT nadirs are rarely under 20,000. The fall usually comes 5 to 14 days after heparin, or sooner if heparin was given in the prior 100 days. Up to half of HIT cases thrombose.",
+      "ITP with counts above 30,000 does not appear to raise mortality. Children usually remit; adult disease is often chronic.",
+      "Plasma exchange cut TTP mortality from 85 to 100 percent down to 10 to 30 percent. ADAMTS13 activity under 10 percent is diagnostic.",
+      "Symptomatic von Willebrand disease affects about 1 in 1,000 to 1 in 10,000 people. Type 1 is at least 80 percent of cases."
+    ],
+    "ideas": [
+      {
+        "term": "Pseudothrombocytopenia",
+        "gloss": "EDTA lets an antibody clump platelets in the tube. The smear shows clumps, and a citrate or heparin count is normal. It is not a bleeding disease."
+      },
+      {
+        "term": "4Ts",
+        "gloss": "Thrombocytopenia, timing, thrombosis or other sequelae, and no other cause. A low score is useful to exclude heparin-induced thrombocytopenia. A high score still needs the clinical context, especially in the ICU."
+      },
+      {
+        "term": "ADAMTS13",
+        "gloss": "This metalloproteinase cuts ultra-large von Willebrand multimers. Activity under 10 percent defines TTP. Congenital absence causes disease only in episodes, so a second hit is required."
+      },
+      {
+        "term": "Type 2B versus platelet type",
+        "gloss": "Type 2B von Willebrand disease is a gain-of-function protein that binds platelets, loses high-molecular-weight multimers, and often lowers the platelet count. Desmopressin can worsen the thrombocytopenia."
+      }
+    ],
+    "path": [
+      {
+        "id": "approach",
+        "kicker": "First look",
+        "title": "Production, pooling, or destruction",
+        "body": "Platelets leave megakaryocytes under sinusoidal flow. Thrombopoietin, made in the liver and increased by inflammation and interleukin-6, is cleared by binding its receptor on platelets and megakaryocytes, so a smaller mass raises the hormone and drives production. The normal count is 150,000 to 450,000 per microliter, the life span is 7 to 10 days, and about one third of the mass is splenic. A big spleen rarely pushes the count under 40,000. Thrombocytopenia is failed production, sequestration, or destruction. Production failure usually hits red or white cells too, but myelodysplasia can be an isolated low count, so examine the marrow after age 60 or if first treatment fails. Drugs, including herbals, are the most common cause. Always look at the smear before believing the number. EDTA-dependent antibodies clump platelets in the purple-top tube; repeat the count in citrate or heparin, or look at a finger-stick film. Schistocytes mean a microangiopathy. Large platelets suggest inherited macrothrombocytopenia or increased turnover. Infection is the most common noniatrogenic cause and may include DIC, especially with gram-negative sepsis or severe COVID-19. Early HIV and mononucleosis can be immune; late HIV is a production problem. Childhood immune thrombocytopenia often follows a virus and remits. Wet purpura warns of life-threatening bleeding. Bruising occurs with too few platelets or platelets that do not work.",
+        "points": [
+          "A healthy young adult has a much shorter differential than a medicated inpatient.",
+          "Retrieve old counts and the family history before calling isolated thrombocytopenia acquired.",
+          "Petechiae mean too few platelets; they are not the lesion of a pure function defect.",
+          "Inherited thrombocytopenia may carry a later risk of hematologic malignancy, especially some syndromic forms."
+        ]
+      },
+      {
+        "id": "hit",
+        "kicker": "Drugs and heparin",
+        "title": "The thrombocytopenia that clots",
+        "body": "Stop any suspect drug, including herbals. Quinine and sulfonamides are classic causes of isolated immune thrombocytopenia. Antibody binds only when drug is present, after a median of 21 days or on reexposure, and the count recovers in 7 to 10 days. GPIIb/IIIa blockers can drop the count within 24 hours because natural antibodies already see the drug on the platelet. Heparin is the thrombocytopenia that clots. The nadir is rarely under 20,000. IgG against platelet factor 4 bound to heparin activates platelets through Fc gamma RIIa. Many exposed people make antibody and stay well. A fraction develop HIT, and up to half of those thrombose, more often in veins than arteries. Unfractionated heparin does this more than low-molecular-weight heparin. The fall is on days 5 to 14, sooner if heparin was given within about 100 days, and rarely after heparin has already stopped. The 4Ts score is better at excluding HIT than at proving it, and it overcalls HIT in the ICU. Test only intermediate- or high-probability patients. Immunoassays are sensitive and nonspecific. The serotonin-release assay is more specific. Stop every heparin. Do not transfuse platelets or start warfarin alone. Argatroban is used in the acutely ill, especially with kidney failure. Treat at least until the count recovers, and for 3 to 6 months if clot occurred.",
+        "points": [
+          "Low-molecular-weight heparin cross-reacts with HIT antibodies. Fondaparinux, bivalirudin, or rivaroxaban are alternatives after the acute phase.",
+          "A subtherapeutic aPTT is not the issue; the diagnosis is clinical, and the assay only supports it.",
+          "Delayed-onset HIT can begin after heparin has been stopped, so recent exposure still counts.",
+          "Warfarin alone can cause venous gangrene in HIT by dropping protein C while thrombin generation is high.",
+          "VITT after adenovirus COVID-19 vaccine is a PF4 syndrome, fatal in about 20 percent, treated with intravenous immunoglobulin plus a nonheparin anticoagulant."
+        ]
+      },
+      {
+        "id": "itp",
+        "kicker": "Immune destruction",
+        "title": "When to treat immune thrombocytopenia",
+        "body": "ITP is immune destruction of platelets and sometimes suppression of their release. Children usually follow an infection and remit. Adults are more often chronic, although some remit within months. Secondary ITP accompanies lupus, HIV, hepatitis C, and, in some regions, Helicobacter pylori. The count is low, often very low, with mucocutaneous bleeding and an otherwise normal smear, sometimes with large platelets. Wet purpura and retinal hemorrhages herald dangerous bleeding. Examine marrow if other lines are down or treatment fails. Test HIV and hepatitis C, and look for Evans syndrome if anemia is present. Counts above 30,000 do not seem to add mortality. Outpatient single-agent therapy is reasonable without severe bleeding, a count under 5,000, or wet purpura or retinal hemorrhage. Prednisone 1 mg/kg or dexamethasone 40 mg daily for 4 days is traditional. Anti-D, 50 to 75 micrograms per kilogram, is only for Rh-positive patients and works by limited hemolysis that blocks Fc receptors; observe for 8 hours because intravascular hemolysis can be severe. IVIG, 1 to 2 g/kg, also blocks Fc receptors and works after splenectomy, when anti-D does not. Rituximab gives a durable remission in about 30 percent. Romiplostim, eltrombopag, and avatrombopag raise the chronic count, and many complete responders later stop the drug. Bleeding needs admission for a glucocorticoid plus IVIG or anti-D.",
+        "points": [
+          "Do not transfuse platelets as maintenance therapy; they are for life-threatening bleeding.",
+          "Anti-D is useless in Rh-negative or splenectomized patients and can cause severe hemolysis.",
+          "IVIG side effects include volume overload, aseptic meningitis, and kidney injury.",
+          "A sustained response off a thrombopoietin agonist is common after a complete response on it."
+        ]
+      },
+      {
+        "id": "tma",
+        "kicker": "Microangiopathy",
+        "title": "TTP is a protease problem; HUS is often complement",
+        "body": "Thrombotic microangiopathies combine microangiopathic hemolysis, thrombocytopenia, and microvascular thrombus. Hemolysis shows a high LDH, indirect bilirubin, and low haptoglobin, and the smear shows fragments. TTP and HUS keep the PT and aPTT normal. DIC consumes fibrinogen and clotting factors, so the PT and often the aPTT are long. Inherited and idiopathic TTP are deficiency of, or antibody to, ADAMTS13, so ultra-large von Willebrand multimers aggregate platelets. Activity under 10 percent is diagnostic, yet congenital deficiency causes attacks only in episodes. Start plasma exchange before the assay returns and continue until the count is normal and hemolysis has stopped for 2 days. Rituximab lowers relapse when an inhibitor is present. Caplacizumab is for activity under 10 percent or a high clinical probability. Early relapse occurs in 25 to 45 percent. Diarrhea-associated HUS, usually E. coli O157:H7, is supportive: about 40 percent of children need dialysis and mortality is under 5 percent. Atypical HUS is complement dysregulation, with mortality about 26 percent. Exchange does not change it except with anti-factor H antibody. Anticomplement therapy does. ADAMTS13 is usually normal, so exchange is only a bridge until TTP is excluded.",
+        "points": [
+          "Do not wait for the pentad. Thrombocytopenia plus fragments and a normal coagulation screen is enough to start exchange.",
+          "Persistently low ADAMTS13 after recovery marks a higher risk of stroke and relapse.",
+          "Drug endothelial injury is treated by stopping the drug; exchange is for immune TTP.",
+          "Atypical HUS is a diagnosis of exclusion once ADAMTS13 has returned."
+        ]
+      },
+      {
+        "id": "function",
+        "kicker": "Too many or too quiet",
+        "title": "Thrombocytosis and platelets that do not work",
+        "body": "A high count is iron deficiency, a reactive rise from inflammation, cancer, or infection, or a myeloproliferative neoplasm, rarely the 5q minus syndrome. Reactive thrombocytosis has not been clearly tied to thrombosis. Counts above 1.5 million, usually from a myeloproliferative disease, can bleed because platelets bind and clear large von Willebrand multimers. Inherited function defects are uncommon as severe diseases and under-recognized as mild ones. Glanzmann thrombasthenia lacks GPIIb/IIIa, and Bernard-Soulier syndrome lacks GPIb-IX-V. Both are autosomal recessive and bleed from childhood. Recombinant factor VIIa is approved for both when platelet transfusion would alloimmunize. Storage-pool disease, including Hermansky-Pudlak syndrome, and the more common secretion defects cause milder mucosal bleeding and often respond to desmopressin. Antifibrinolytics help mucosa. HLA-matched single-donor platelets limit alloimmunization when transfusion is unavoidable. Acquired dysfunction is usually a drug effect, including high-dose penicillins, or uremia. Uremic platelets fail to adhere and activate. Dialysis helps most. Raising the hematocrit to 27 to 32 percent, desmopressin 0.3 micrograms per kilogram, or conjugated estrogens also help. Bypass circuits injure platelets, and transfusion replaces them. Paraproteins and myeloproliferative or myelodysplastic marrow can impair function without a low count. MYH9-related disorders, including May-Hegglin, Sebastian, Epstein, and Fechtner syndromes, are autosomal dominant macrothrombocytopenias. The smear shows giant platelets. Ask about the family before labeling the patient immune thrombocytopenia.",
+        "points": [
+          "Do not treat reactive thrombocytosis with aspirin just because the number is high.",
+          "Extreme thrombocytosis with bleeding is a reason to test von Willebrand activity, not only the platelet count.",
+          "Desmopressin releases von Willebrand factor and factor VIII and may also affect the platelet directly.",
+          "Antifibrinolytics are avoided in upper urinary tract bleeding because clot can obstruct the ureter."
+        ]
+      },
+      {
+        "id": "vwd",
+        "kicker": "Adhesion",
+        "title": "Von Willebrand disease is usually a quantity problem",
+        "body": "Von Willebrand factor tethers platelets to exposed subendothelium and carries factor VIII, prolonging its half-life. Large multimers do the adhesive work; factor VIII binding does not require them. Symptomatic disease affects roughly 1 in 1,000 to 1 in 10,000 people. Bleeding is mucosal unless factor VIII is low enough to mimic hemophilia. Type 1, at least 80 percent, is a parallel decrease in antigen, activity, and factor VIII, with a normal multimer pattern. Type 1C clears the protein too fast. Blood group O has about half the antigen of group AB, so diagnose a mild deficiency only with bleeding or a family history. Type 2 is a qualitative defect. Type 2A loses large multimers, type 2B binds platelets and often lowers the count, type 2M is dysfunctional with normal multimers, and type 2N fails to carry factor VIII. Type 3 has almost no protein and factor VIII often under 10 percent. Desmopressin is first-line for responsive type 1 disease: 0.3 micrograms per kilogram, peaking in about 30 minutes intravenously. Restrict fluid for 24 hours because of hyponatremia. Major procedures and most type 2 and 3 disease need concentrate, not cryoprecipitate. Tranexamic acid treats mucosal bleeding, but not upper-tract urinary bleeding.",
+        "points": [
+          "A long aPTT and low factor VIII can be type 2N or type 3 disease, not hemophilia A. Multimers and the family pattern separate them.",
+          "Acquired von Willebrand syndrome occurs with MGUS, myeloma, Waldenstrom, and Heyde syndrome from aortic stenosis.",
+          "Valve replacement restores large multimers in Heyde syndrome because shear across the stenosis unfolds the protein.",
+          "Test the desmopressin response before relying on it for a procedure."
+        ]
+      },
+      {
+        "id": "vessel",
+        "kicker": "The wall",
+        "title": "Bleeding when coagulation tests are normal",
+        "body": "The endothelium is antithrombotic until it is injured, and several bleeding disorders live in the wall rather than in platelets or factors. Fever, immune complexes, and rickettsiae that grow in endothelium cause vascular purpura. SARS-CoV-2 infects endothelial cells and contributes to COVID-19 injury. Monoclonal proteins, more than polyclonal ones, and mixed cryoglobulins damage vessels and can produce a widespread maculopapular rash. Scurvy causes perifollicular bleeding because collagen lacks hydroxyproline. Steroids and sun-damaged skin bruise for the same structural reason. IgA vasculitis, formerly Henoch-Schonlein purpura, is a self-limited illness of children and young adults, often after a streptococcal sore throat or an allergen. IgA and complement sit in capillaries, mesangium, and small arterioles. The rash favors extensor arms and legs and comes with arthralgia, abdominal pain, and hematuria. Coagulation tests are normal. Steroids ease symptoms and do not change the course. Kidney impairment can occur. Inherited matrix diseases, Marfan syndrome, Ehlers-Danlos syndrome, and pseudoxanthoma elasticum, bruise easily. Hereditary hemorrhagic telangiectasia, from defects in TGF-beta/BMP signaling, causes mucocutaneous telangiectasias and arteriovenous malformations in lung, brain, and liver. Nosebleeds start at an average age of 12 and affect more than 95 percent by middle age. About 25 percent have gastrointestinal bleeding, usually after age 50. Seeing the spots on the lips and tongue is more useful than another coagulation panel.",
+        "points": [
+          "Normal PT, aPTT, platelet count, and platelet function push the search toward the vessel wall or mild von Willebrand disease.",
+          "Perifollicular purpura and corkscrew hairs are scurvy, not immune thrombocytopenia.",
+          "Do not anticoagulate or give platelets for IgA vasculitis; the tests are normal and the disease is inflammatory.",
+          "Screen HHT families for pulmonary arteriovenous malformations, not only for nosebleeds."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "ITP, TTP, and DIC are not the same emergency",
+        "caption": "Use the smear and the coagulation screen before choosing platelets, plasma exchange, or factor replacement.",
+        "columns": [
+          "Feature",
+          "ITP",
+          "TTP or HUS",
+          "DIC"
+        ],
+        "rows": [
+          [
+            "Smear",
+            "Large platelets, no fragments",
+            "Schistocytes and thrombocytopenia",
+            "Fragments plus a consumptive coagulopathy"
+          ],
+          [
+            "Coagulation times",
+            "Normal",
+            "PT and aPTT normal",
+            "PT prolonged, aPTT often prolonged, fibrinogen low"
+          ],
+          [
+            "Mechanism",
+            "Immune clearance, sometimes impaired release",
+            "ADAMTS13 under 10 percent in TTP; complement or Shiga toxin in HUS",
+            "Uncontrolled thrombin and secondary fibrinolysis"
+          ],
+          [
+            "First treatment",
+            "Steroid, IVIG, or anti-D if bleeding or severely low",
+            "Plasma exchange for TTP; support, and complement blockade for atypical HUS",
+            "Treat the cause; replace platelets and factors only if bleeding"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating EDTA clumping as ITP, or missing schistocytes and sending TTP home on prednisone.",
+      "Transfusing platelets for HIT or TTP as if the count were the danger.",
+      "Starting warfarin alone while HIT is active.",
+      "Using anti-D in an Rh-negative patient or failing to watch for hemolysis.",
+      "Diagnosing mild von Willebrand disease from a low antigen in blood group O without a bleeding history.",
+      "Giving desmopressin for type 2B disease or for severe hemophilia A, where there is nothing to release.",
+      "Calling senile purpura or steroid bruising a platelet disorder and ordering a long coagulation workup."
+    ],
+    "questions": [
+      {
+        "q": "A postoperative patient on unfractionated heparin for 8 days has a platelet fall from 220,000 to 60,000 and a new femoral deep-vein thrombosis. The 4T score is high. What is the correct next anticoagulant?",
+        "choices": [
+          "Platelet transfusion and continued heparin",
+          "Stop heparin and start low-molecular-weight heparin",
+          "Stop all heparin and start a nonheparin anticoagulant such as argatroban",
+          "Warfarin alone until the count recovers"
+        ],
+        "answer": 2,
+        "why": "The timing, the moderate nadir, and new thrombosis are HIT until proved otherwise. Heparin is stopped, platelets are not transfused, and a nonheparin anticoagulant is started because thrombosis continues after heparin is withdrawn. Low-molecular-weight heparin cross-reacts with the antibody. Warfarin alone can precipitate venous gangrene while protein C falls. Argatroban is the parenteral direct thrombin inhibitor used in acutely ill patients, including those with kidney failure."
+      },
+      {
+        "q": "A child has bloody diarrhea, then renal failure, a platelet count of 40,000, schistocytes, and normal PT and aPTT. ADAMTS13 activity is normal. What is the best initial plan?",
+        "choices": [
+          "Urgent plasma exchange for at least 2 days after the count normalizes",
+          "Supportive care, including dialysis if needed, for Shiga-toxin HUS",
+          "Caplacizumab and rituximab",
+          "Heparin for consumptive coagulopathy"
+        ],
+        "answer": 1,
+        "why": "Diarrhea-associated HUS, most often E. coli O157:H7, presents with renal failure, microangiopathic hemolysis, and thrombocytopenia, usually in children. Coagulation times stay normal, unlike DIC, and ADAMTS13 is generally normal, unlike TTP. About 40 percent need dialysis, but mortality is under 5 percent with support. Plasma exchange has not been shown to change the course of typical HUS. Caplacizumab and rituximab are TTP tools tied to severe ADAMTS13 deficiency."
+      },
+      {
+        "q": "A woman with blood group O has von Willebrand antigen at the low end of the laboratory reference range, no personal or family bleeding, and a normal activity-to-antigen ratio. How should this be interpreted?",
+        "choices": [
+          "Type 3 von Willebrand disease requiring concentrate before dental work",
+          "Do not diagnose von Willebrand disease on the level alone",
+          "Type 2N disease because group O lowers factor VIII binding",
+          "Start daily desmopressin indefinitely"
+        ],
+        "answer": 1,
+        "why": "Group O individuals have von Willebrand antigen levels about half those of group AB, and the reference range overlaps values once called diagnostic. Mild deficiency should be diagnosed only with bleeding or a family history. Type 3 disease has essentially no protein. Type 2N is a factor VIII-binding defect with a low factor VIII, not a borderline antigen in an asymptomatic person. Desmopressin is for proved, responsive disease around a procedure, not daily prevention."
+      },
+      {
+        "q": "Which finding separates TTP from DIC at the bedside laboratory?",
+        "choices": [
+          "Schistocytes are present only in DIC",
+          "The PT and aPTT are normal in TTP and prolonged in DIC, which also consumes fibrinogen",
+          "ADAMTS13 is low in both",
+          "Fever excludes TTP"
+        ],
+        "answer": 1,
+        "why": "Both TTP and DIC can show thrombocytopenia and red-cell fragments. DIC is a coagulopathy: clotting factors and fibrinogen are consumed, so the PT and often the aPTT rise. TTP and HUS keep those times normal because the primary problem is platelet-von Willebrand aggregates or complement, not factor consumption. ADAMTS13 activity under 10 percent supports TTP and is not the mechanism of DIC. Fever is part of the classic pentad and does not exclude TTP."
+      }
+    ],
+    "diagrams": [
+      "hit-timing"
+    ],
+    "seeAlso": [
+      "121",
+      "122",
+      "123"
+    ]
+  },
+  {
+    "id": "121",
+    "number": 121,
+    "title": "Coagulation Disorders",
+    "section": "hemostasis",
+    "author": "Jean M. Connors",
+    "minutes": 26,
+    "lede": "A long clotting time is either a missing factor or an inhibitor. Where the patient bleeds, and which test is long, names the protein.",
+    "bedside": "A man with severe hemophilia A twists his knee and says it feels warm before you can see swelling. He is reliable about this sensation. You do not wait for an ultrasound or give him aspirin for the ache. Factor VIII is given at once to a hemostatic level, and the joint is rested. The next morning the aPTT is still long because he is due for the next dose, not because an inhibitor has suddenly appeared. You still plan his annual inhibitor screen.",
+    "anchors": [
+      "Hemophilia A affects about 1 in 5,000 males and is about 80 percent of hemophilia; hemophilia B is about 1 in 30,000.",
+      "Severe disease is under 1 percent factor activity, moderate 1 to 5 percent, and mild 6 to 30 percent.",
+      "One unit of factor VIII per kilogram raises the level about 2 percent. Factor IX recovery is about half of predicted, so the dose per kilogram is doubled.",
+      "Factor VIII half-life is 8 to 12 hours; factor IX is about 24 hours.",
+      "Inhibitors occur in about 30 percent of severe hemophilia A, 10 percent of nonsevere hemophilia A, and 3 to 5 percent of hemophilia B.",
+      "The intron-22 inversion causes about 40 percent of severe hemophilia A. Family history is absent in about 30 percent of cases.",
+      "Life expectancy in severe hemophilia is now about 10 years shorter than for other men, and near normal in mild or moderate disease. No new HIV or hepatitis transmissions from concentrate have been reported since 1998.",
+      "Overt DIC is an ISTH score above 5. Platelets are replaced under 10,000 to 20,000, and fibrinogen is kept above 150 mg/dL when bleeding."
+    ],
+    "ideas": [
+      {
+        "term": "Mixing study",
+        "gloss": "Normal plasma corrects a long PT or aPTT if a factor is missing. Failure to correct means an inhibitor or an anticoagulant. The Bethesda assay then titers a factor inhibitor."
+      },
+      {
+        "term": "Bypass agent",
+        "gloss": "Activated prothrombin-complex concentrate or recombinant factor VIIa clots downstream of a blocked factor VIII or IX. They are for high-titer inhibitors, not for routine prophylaxis in responsive patients."
+      },
+      {
+        "term": "Emicizumab",
+        "gloss": "A bispecific antibody that pulls factor IXa and factor X together so X is activated without factor VIII. It prevents bleeds in severe hemophilia A with or without an inhibitor, but routine aPTT and VIII assays lie while it is present."
+      },
+      {
+        "term": "Rebalanced hemostasis",
+        "gloss": "Stable cirrhosis lowers both procoagulant and anticoagulant proteins. A long PT does not mean the patient will bleed spontaneously, and portal-vein thrombosis is common."
+      }
+    ],
+    "path": [
+      {
+        "id": "screen",
+        "kicker": "The tests",
+        "title": "Which limb of the cascade is broken",
+        "body": "Inherited factor deficiency causes lifelong bleeding into joints, muscle, and closed spaces. Phenotype follows the activity level. The common X-linked diseases are factor VIII and factor IX deficiency. The rare autosomal recessive deficiencies are prothrombin, V, VII, X, XI, XIII, and fibrinogen. Factor XII, high-molecular-weight kininogen, and prekallikrein prolong the aPTT and do not bleed, because thrombin can activate factor XI directly. An isolated long PT is factor VII. An isolated long aPTT is VIII, IX, or XI, or an inhibitor. Both tests long means a common-pathway problem: V, X, II, or fibrinogen. A mixing study is next. Correction means deficiency; no correction means an antibody or a drug. Specific factor assays follow. Acquired deficiency of several factors, from liver disease, DIC, or vitamin K lack, is more common than any single congenital deficiency and disturbs both platelets and coagulation. Alloantibody inhibitors arise in hemophilia and in factor XI deficiency after replacement. Autoantibodies hit people without a prior deficiency, often peripartum, with autoimmune disease, cancer, or no cause. Topical bovine thrombin can induce antibodies that cross-react with human factor V or thrombin. Four-factor prothrombin-complex concentrate contains II, VII, IX, X, and proteins C and S and is the usual warfarin-reversal product. Three-factor concentrates are low in VII and are no longer preferred.",
+        "points": [
+          "The thrombin time is sensitive to fibrinogen problems and to heparin or a direct thrombin inhibitor.",
+          "Minimum hemostatic levels are about 100 mg/dL for fibrinogen, 30 percent for VIII and IX, and only 2 to 5 percent for XIII.",
+          "Platelets contain factor V, so platelet transfusion can treat factor V deficiency when plasma is not enough.",
+          "Screen hemophilia patients for inhibitors yearly, and always after intensive replacement for surgery or major bleeding."
+        ]
+      },
+      {
+        "id": "hemophilia",
+        "kicker": "Hemophilia",
+        "title": "Joints, target joints, and the women who carry it",
+        "body": "Hemophilia A and B are clinically identical X-linked diseases. Men are affected. Women with one mutant allele are often asymptomatic, but lyonization produces factor levels from about 22 to 116 percent, so some carriers bleed. There is no family history in about 30 percent, and about 80 percent of those mothers still carry a new mutation. Severe disease, under 1 percent, and moderate disease, 1 to 5 percent, bleed into knees, elbows, ankles, shoulders, and hips after trivial injury or spontaneously. Mild disease, 6 to 30 percent, bleeds after trauma. Activity above 25 percent is often found only on a preoperative aPTT. Early bleeds follow circumcision or, rarely, are intracranial. The disease declares itself when the child crawls. A target joint is a vicious cycle of blood, synovitis, and further bleeding that can end in surgery. Muscle hematomas cause compartment syndrome. Oropharyngeal, central nervous system, and retroperitoneal bleeding are emergencies. Retroperitoneal blood can become a calcified pseudotumor and can injure the femoral nerve. Hematuria is common and often stops without factor. Factor VIII circulates only about 25 to 30 minutes unless von Willebrand factor extends the half-life to roughly 12 hours, so a low VIII with a long aPTT is not hemophilia until von Willebrand disease is excluded. During pregnancy, carrier factor VIII usually rises two- to threefold; factor IX rises less. The level falls quickly after delivery, so postpartum hemorrhage is prevented by holding 50 to 70 percent for 3 days after vaginal birth and up to 5 days after cesarean delivery.",
+        "points": [
+          "Treat a reliable patient's joint aura before swelling is obvious, and never add an antiplatelet drug.",
+          "Measure a carrier's factor level before surgery rather than assuming it is 50 percent.",
+          "Intracranial or retropharyngeal bleeding needs factor held at 50 to 100 percent for 7 to 10 days.",
+          "Hematuria is not treated with antifibrinolytics, because clot can obstruct the urinary tract."
+        ]
+      },
+      {
+        "id": "replace",
+        "kicker": "Replacement",
+        "title": "Prophylaxis, inhibitors, and emicizumab",
+        "body": "One unit of factor VIII per kilogram raises the plasma level about 2 percent, so a 70-kg patient with a level under 1 percent needs about 3500 units to reach 100 percent. Factor IX recovery is only about half of predicted, so the multiplier is 1 unit per kilogram per percent desired rather than 0.5. VIII is dosed about twice a day and IX once a day. An uncomplicated hemarthrosis needs an initial 30 to 50 percent. Deep muscle bleeding needs 50 percent or more. Surgery aims at 100 percent for 7 to 10 days. Primary prophylaxis keeps the trough around 1 percent or higher and lets boys reach puberty without joint damage, using VIII about 3 days a week or IX about 2 days a week. Extended-half-life products, fused to Fc, albumin, or polyethylene glycol, cut that burden. Cryoprecipitate, about 80 units of VIII per bag, is only for emergencies when concentrate is unavailable. Desmopressin, 0.3 micrograms per kilogram, raises VIII two- to threefold in mild or moderate hemophilia A and does nothing for IX or for severe VIII deficiency. Inhibitors are the main complication: about 30 percent in severe VIII deficiency, 10 percent in nonsevere A, and 3 to 5 percent in IX deficiency. They appear at a median age of 2 years, after about 10 exposure days, and also after intensive treatment at any age. One Bethesda unit neutralizes half the factor in normal plasma. Titers under 5 can respond to high-dose human factor. Titers above 5, or an anamnestic rise above 5, need a bypass agent. Immune tolerance with daily factor eradicates about 60 percent of inhibitors but often takes more than a year. Emicizumab bridges IXa and X, prevents spontaneous bleeds in severe hemophilia A with or without inhibitors, and is given subcutaneously, often monthly after a loading month. Do not combine it casually with activated prothrombin complex, because thrombosis and thrombotic microangiopathy have occurred. Standard aPTT and VIII assays are wrong on emicizumab; a bovine chromogenic assay is required. Gene therapy using an adeno-associated virus, including the high-activity FIX Padua variant, is approved for A and B, with transaminitis and loss of expression still being defined.",
+        "points": [
+          "People born after 1985 rarely have transfusion HIV or hepatitis, and life expectancy in severe disease is now near 65 years in that cleaner era.",
+          "Hepatocellular carcinoma is a leading cause of death in HIV-negative older patients; screen as you would anyone else.",
+          "Atherogenesis is not prevented by hemophilia, even though coronary thrombosis is less common.",
+          "Factor IX inhibitors often come with allergic or anaphylactic reactions, so bypass agents are safer than large IX doses."
+        ]
+      },
+      {
+        "id": "rare",
+        "kicker": "Rare deficiencies",
+        "title": "Factor XI and the proteins that travel together",
+        "body": "Factor XI deficiency, hemophilia C, is autosomal and about one in a million, but heterozygotes reach 6 percent and homozygotes 0.1 to 0.3 percent among Ashkenazi and Iraqi Jewish people. Spontaneous bleeding is rare. Mucosal and postoperative bleeding are not, especially in tissues rich in fibrinolytic activity, and the level does not reliably predict who will bleed. A negative surgical history does not clear the patient. In the United States the source is plasma, 15 to 20 mL/kg, raising the level 10 to 20 percent, repeated every other day because the half-life is 40 to 70 hours. A concentrate exists elsewhere. Inhibitors develop in about 10 percent of severe deficiency and make surgery dangerous; low-dose recombinant VIIa, 10 to 15 micrograms per kilogram, plus an antifibrinolytic can avoid plasma. Other rare deficiencies bleed from mucosa or the umbilical stump rather than joints. Factor VII deficiency is also enriched in Ashkenazi Jewish families and is treated with recombinant VIIa according to severity. Factor X and XIII deficiency can be life-threatening. XIII needs cryoprecipitate or concentrate; its half-life is 11 to 14 days. Combined factor V and VIII deficiency leaves about 5 percent of each and only mild bleeding. The cause is a chaperone defect, LMAN1 or its partner MCFD2, not two separate clotting-gene hits. Replace V with plasma or platelets and VIII with desmopressin or concentrate to 20 to 40 percent. Mutations in the vitamin K carboxylase or in VKORC1 lower all vitamin K-dependent factors, both procoagulant and anticoagulant, to 1 to 30 percent. Some patients respond to vitamin K1, 5 to 20 mg. Severe bleeding needs a prothrombin-complex concentrate.",
+        "points": [
+          "Factor XII deficiency explains a long aPTT with no bleeding history. Do not replace it.",
+          "Heterozygotes for most rare factor deficiencies are asymptomatic.",
+          "Antifibrinolytics help mucosal factor XI bleeding but are avoided in the urinary tract.",
+          "Dysfibrinogenemia may be silent; factor X deficiency is not."
+        ]
+      },
+      {
+        "id": "dic",
+        "kicker": "Consumption",
+        "title": "DIC is the cause, plus thrombin that will not stop",
+        "body": "DIC is intravascular coagulation that has lost its brakes and can damage the microcirculation enough to fail organs. Sepsis, especially bacterial, is the most common trigger. Trauma, amniotic embolism, abruption, dead fetus, mucin-producing adenocarcinoma, and acute promyelocytic leukemia are the other classics. Tissue factor, neutrophil traps, and polyphosphates generate thrombin. Endothelium stops being anticoagulant. Fibrin deposits in lung, kidney, liver, and brain. Platelets and factors are consumed, and late secondary fibrinolysis makes bleeding worse. Patients ooze from venipuncture sites and into gut, lung, or brain, and they also infarct the microcirculation. Shock and the underlying disease drive mortality from 30 percent to more than 80 percent. The ISTH score gives points for platelets, D-dimer, PT prolongation, and fibrinogen. Under 5 is low-grade and should be repeated in 1 to 2 days. Above 5 is overt DIC and is followed daily. Do not use the score in pregnancy; a separate obstetric tool exists. Chronic DIC, as in a giant hemangioma, metastatic cancer, or a retained dead fetus, may show only a high D-dimer, with normal or high fibrinogen and little change in the PT. Liver disease looks similar but does not swing as fast over 6 to 8 hours. TTP has fragments and organ failure with a normal PT and a low ADAMTS13. Treat the cause. Do not transfuse just to beautify mild numbers. If the patient is bleeding or needs a procedure, give platelets under 10,000 to 20,000, keep fibrinogen above 150 mg/dL, and do not leave the PT more than 3 seconds above the upper limit. Give vitamin K. Low-dose heparin, 5 to 10 units per kilogram per hour, is for low-grade DIC with solid tumor, acute promyelocytic leukemia, or obvious thrombosis, and for purpura fulminans. It can worsen acute hemorrhagic DIC and has no proven survival benefit in severe DIC. Antifibrinolytics are reserved for a primary hyperfibrinolytic state, sometimes with heparin, and for promyelocytic leukemia or Kasabach-Merritt phenomenon.",
+        "points": [
+          "Purpura fulminans in a neonate can be homozygous protein C deficiency, with or without large-vessel thrombosis.",
+          "A normal factor VIII with a low factor V favors liver failure over DIC, because VIII is not solely hepatic.",
+          "Normal factor V with a low factor VII suggests vitamin K deficiency rather than lost liver synthesis.",
+          "Activated protein C for septic shock was withdrawn; do not reach for it."
+        ]
+      },
+      {
+        "id": "vitk-liver",
+        "kicker": "Vitamin K and liver",
+        "title": "A long PT is not automatically a bleeding risk",
+        "body": "Vitamin K is the cofactor that carboxylates glutamate residues so factors II, VII, IX, and X and proteins C and S can bind calcium and phospholipid. Dietary deficiency is rare in adults. Antibiotics, biliary obstruction, pancreatic insufficiency, and small-bowel disease are the usual reasons the vitamin is not absorbed or recycled. The PT lengthens first because factor VII's half-life is short. Parenteral vitamin K, 10 mg, restores factors in 8 to 10 hours. Faster correction needs plasma or a prothrombin-complex concentrate, chosen by volume status. For warfarin, 1 mg of vitamin K is enough in an asymptomatic patient so anticoagulation is not overshot. Life-threatening bleeding or emergency surgery is reversed with four-factor concentrate. Neonatal hemorrhagic disease is prevented by routine vitamin K at birth. The liver also clears activated factors and makes most procoagulants and anticoagulants. Acute liver failure bleeds from missing factors plus fibrinolysis, the state hepatologists call accelerated intravascular coagulation and fibrinolysis. Chronic stable disease is rebalanced: low factors but also low protein C, protein S, and antithrombin, high factor VIII and von Willebrand factor, and low ADAMTS13. These patients do not bleed spontaneously and often need nothing before a minor procedure. Portal-vein thrombosis is common, and cirrhosis carries a 1.5- to 2-fold increase in venous thromboembolism. Prophylactic or even therapeutic heparin can be used carefully in compensated cirrhosis. Outpatient warfarin is avoided; low-molecular-weight heparin and direct oral anticoagulants have been used safely. If replacement is required, four-factor concentrate is preferred to plasma because the volume is smaller and portal pressure rises less. Platelets under 10,000 to 20,000, or under 50,000 before a procedure, and fibrinogen under 100 to 150 mg/dL, are the usual triggers. Cryoprecipitate is for fibrinogen, not for a long PT alone.",
+        "points": [
+          "Dysfibrinogenemia shows a long thrombin time with a normal fibrinogen antigen and D-dimer.",
+          "Thrombocytopenia in liver disease is thrombopoietin deficiency, splenic pooling, or immune destruction, especially in primary biliary cholangitis.",
+          "Do not correct a stable cirrhotic PT the night before a low-risk procedure.",
+          "Vitamin K still deserves a trial, because cholestasis can coexist with synthetic failure."
+        ]
+      },
+      {
+        "id": "acquired",
+        "kicker": "Autoantibodies",
+        "title": "Acquired hemophilia bleeds in soft tissue, not joints",
+        "body": "An acquired inhibitor is an autoantibody against one clotting factor. About half of patients have autoimmune disease, a lymphoproliferative disorder, cancer, or a recent pregnancy. Factor VIII is the usual target. The median age is about 60, with a second cluster in pregnant and postpartum women who never bled before. Bleeding is into skin, muscle, gut, and urinary tract. Hemarthrosis, the signature of congenital hemophilia, is rare. Retroperitoneal bleeding can kill. Untreated mortality is 8 to 22 percent, mostly in the first weeks. The aPTT is long, the PT and thrombin time are normal, and the mixing study does not correct. A Bethesda assay confirms the titer. Stop bleeding with an activated prothrombin complex or recombinant VIIa. Recombinant porcine VIII can work, and emicizumab is being studied. Unlike alloantibodies in congenital hemophilia, these autoantibodies usually yield to immunosuppression. Steroids plus cyclophosphamide work in about 70 percent. Intravenous immunoglobulin and rituximab are alternatives, not proved superior. Relapse occurs in up to 20 percent within 6 months of stopping immunosuppression, so follow the aPTT. Topical thrombin, bovine or human, can immunize against factor V or thrombin, sometimes decades after the operation in which the sealant was used. Both PT and aPTT are long and do not correct with plasma or vitamin K. Platelets can supply factor V. A lupus anticoagulant also fails to correct on mixing and can prolong several factor assays, but the dilute Russell viper venom time and hexagonal-phase phospholipid test are positive. A lupus anticoagulant usually clots; the rare bleeding lupus anticoagulant is an antiprothrombin antibody that actually lowers prothrombin. Acquired inhibitors are specific for one factor.",
+        "points": [
+          "Ask about sealant and prior surgery when both PT and aPTT are long and vitamin K fails.",
+          "Do not use factor VIII concentrate alone for a high-titer acquired VIII inhibitor.",
+          "Start immunosuppression early; bleeding control and antibody eradication are separate jobs.",
+          "A lupus anticoagulant that prolongs the PT by lowering prothrombin is the exception that bleeds."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "How the hemophilias differ",
+        "caption": "Use inheritance, the assay that is long, and the bleeding pattern to separate VIII, IX, and XI deficiency.",
+        "columns": [
+          "Disorder",
+          "Inheritance and lab",
+          "Bleeding",
+          "Replacement logic"
+        ],
+        "rows": [
+          [
+            "Hemophilia A",
+            "X-linked, long aPTT, low VIII; 1 in 5,000 males",
+            "Joints and muscle in severe disease",
+            "VIII raises 2 percent per unit per kilogram; emicizumab bypasses VIII"
+          ],
+          [
+            "Hemophilia B",
+            "X-linked, long aPTT, low IX; 1 in 30,000 males",
+            "Identical to hemophilia A",
+            "Give about twice the VIII-style dose; half-life about 24 hours; desmopressin does not work"
+          ],
+          [
+            "Factor XI deficiency",
+            "Autosomal, long aPTT; common in Ashkenazi Jewish families",
+            "Mucosal and surgical, poorly predicted by the level",
+            "Plasma in the United States; antifibrinolytic for minor sites"
+          ],
+          [
+            "Factor XII deficiency",
+            "Autosomal, long aPTT",
+            "None",
+            "Do not treat"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Waiting for a radiograph before treating a familiar hemarthrosis.",
+      "Diagnosing hemophilia A without excluding von Willebrand disease, especially type 2N or 3.",
+      "Trusting the aPTT or a one-stage VIII level in a patient on emicizumab.",
+      "Using high-dose factor IX in a patient with a IX inhibitor and a history of anaphylaxis.",
+      "Transfusing plasma to normalize the PT of a stable, nonbleeding patient with cirrhosis.",
+      "Missing acquired hemophilia because the patient is older and has never had a joint bleed.",
+      "Giving heparin to acute hemorrhagic DIC because the D-dimer is high."
+    ],
+    "questions": [
+      {
+        "q": "A 70-kg man with severe hemophilia A and a baseline factor level under 1 percent has a retroperitoneal bleed. Approximately how much factor VIII is required to reach 100 percent?",
+        "choices": [
+          "700 units",
+          "1750 units",
+          "3500 units",
+          "7000 units"
+        ],
+        "answer": 2,
+        "why": "Each unit of factor VIII per kilogram raises the level about 2 percent, which is the same as multiplying the desired rise by weight and by 0.5. A rise of 100 percent in a 70-kg patient is 100 times 70 times 0.5, or 3500 units. Factor IX uses a multiplier of 1 because recovery is only about half of predicted, so the same goal would need about 7000 units of IX. Retroperitoneal bleeding should then be held at 50 to 100 percent for 7 to 10 days, not treated with a single dose."
+      },
+      {
+        "q": "A patient with severe hemophilia A no longer responds to his usual factor dose. The inhibitor titer is 12 Bethesda units. What should control bleeding?",
+        "choices": [
+          "A modest extra dose of human factor VIII",
+          "Desmopressin",
+          "A bypass agent such as recombinant factor VIIa or activated prothrombin-complex concentrate",
+          "Cryoprecipitate alone"
+        ],
+        "answer": 2,
+        "why": "One Bethesda unit neutralizes half the factor in normal plasma. A titer above 5, or any anamnestic rise above 5, will not respond to human factor VIII. Low responders under 5 can still use high-dose VIII. Bypass agents act downstream of the inhibited factor. Desmopressin cannot release VIII that was never stored in severe disease. Immune tolerance may later eradicate the antibody, but it is not the acute hemostatic treatment."
+      },
+      {
+        "q": "A woman with sepsis has oozing IV sites, platelets of 40,000, fibrinogen of 0.8 g/L, PT 8 seconds above normal, and a markedly elevated D-dimer. The ISTH score is above 5. Which action is appropriate?",
+        "choices": [
+          "Platelets and fibrinogen because she is bleeding, plus treatment of the infection",
+          "Heparin infusion as the only therapy because the score is high",
+          "Plasma exchange until ADAMTS13 returns",
+          "Activated protein C"
+        ],
+        "answer": 0,
+        "why": "A score above 5 is overt DIC. Bleeding patients need platelets when the count is under 10,000 to 20,000 and fibrinogen held above 150 mg/dL, along with treatment of the cause. Vitamin K is reasonable. Heparin is for selected low-grade or thrombotic DIC, including purpura fulminans, and can worsen acute hemorrhagic DIC. A normal PT would suggest TTP and plasma exchange. Activated protein C was withdrawn and is not used."
+      },
+      {
+        "q": "A 64-year-old man with a new large thigh hematoma has a long aPTT that does not correct with normal plasma, a normal PT, and no prior bleeding history. What is the leading diagnosis?",
+        "choices": [
+          "Mild congenital hemophilia A presenting late",
+          "Acquired factor VIII inhibitor",
+          "Factor XII deficiency",
+          "Vitamin K deficiency"
+        ],
+        "answer": 1,
+        "why": "Acquired hemophilia presents in older adults or postpartum women with soft-tissue bleeding, not hemarthroses. The aPTT is long, the PT is normal, and the mixing study fails to correct. Factor XII deficiency prolongs the aPTT and does not bleed. Vitamin K deficiency prolongs the PT first. Congenital hemophilia severe enough to cause a thigh hematoma would have declared itself in childhood. Treat bleeding with a bypass agent and start immunosuppression."
+      }
+    ],
+    "diagrams": [
+      "coagulation"
+    ],
+    "seeAlso": [
+      "120",
+      "122",
+      "123"
+    ]
+  }
+]

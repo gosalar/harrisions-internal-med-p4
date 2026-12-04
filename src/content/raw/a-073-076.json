@@ -1,0 +1,775 @@
+[
+  {
+    "id": "073",
+    "number": 73,
+    "title": "Approach to the Patient with Cancer",
+    "section": "neoplastic",
+    "author": "Dan L. Longo",
+    "minutes": 22,
+    "lede": "Cancer is common, often curable, and still experienced as an invasion of the self. The work is to name the disease, stage it, and plan treatment the person can actually live through.",
+    "bedside": "A 67-year-old man is told he has a mass in the pancreas. He has not yet lost weight, and he still works. His daughter asks whether this is 'like a bad heart valve.' The median survival is similar to symptomatic aortic stenosis, about 8 months, but the comparison stops there. He now hears every ache as spread. The first visit is for tissue, extent, and what he can still do in a day, not for a speech about fighting.",
+    "anchors": [
+      "Current treatment cures nearly two of three people diagnosed with cancer.",
+      "In 2024, about 2.001 million new invasive cancers were diagnosed in the United States, and 611,720 people died of cancer.",
+      "Age is the dominant risk. Fifty-eight percent of cases are in people older than 65. Lifetime risk is about 40.5% in men and 38.9% in women.",
+      "From birth to 49, about 1 in 29 men and 1 in 19 women develop cancer. At 70 and older, about 1 in 3 men and 1 in 4 women do.",
+      "Cancer is the leading cause of death under age 85. Deaths began falling in 1990–1991. Five-year survival rose from 39% in white patients in 1960–1963 to 68% in 2010–2016, and was 63% in Black patients in that later interval.",
+      "Worldwide in 2022, about 20 million new cases and 9.7 million deaths were estimated. Lung cancer is the most common cancer and the most common cause of cancer death.",
+      "Stage uses T (primary size or invasion), N (regional nodes), and M (distant disease). A tissue diagnosis comes before a treatment plan."
+    ],
+    "ideas": [
+      {
+        "term": "Performance status",
+        "gloss": "What the person can still do. Treatment intensity follows functional capability, not the scan alone."
+      },
+      {
+        "term": "TNM",
+        "gloss": "A common language for extent. T is graded by the primary, N by regional nodes, M by distant spread. Higher numbers are more extensive."
+      },
+      {
+        "term": "Lead time",
+        "gloss": "Earlier diagnosis lengthens survival measured from the day of diagnosis even when life is not lengthened. Chapter 75 develops this bias."
+      },
+      {
+        "term": "Supportive care",
+        "gloss": "Symptom control, treatment of complications, and attention to late effects. It runs beside anticancer treatment, not after it fails."
+      }
+    ],
+    "path": [
+      {
+        "id": "person",
+        "kicker": "The person",
+        "title": "The diagnosis changes the self-image",
+        "body": "Surgery, radiation, chemotherapy, and biologic therapy now cure nearly two of three people with cancer. The statistic does not describe the week of the diagnosis. A person with pancreatic cancer and a person with newly symptomatic aortic stenosis can share a median survival of about 8 months. The person with heart disease can still think of themselves as intact, with one malfunctioning part. The person with cancer is told the disease could be anywhere. Ordinary pain becomes evidence. The first clinical task is to take that fear seriously and then replace it with a specific disease, a specific extent, and a specific plan.",
+        "points": [
+          "Prognosis and self-image are different problems.",
+          "Do not answer 'how long' with a median before you know the stage.",
+          "Name the cancer only after tissue, not after a scan."
+        ]
+      },
+      {
+        "id": "burden",
+        "kicker": "Burden",
+        "title": "Age drives incidence. Death rates have been falling.",
+        "body": "U.S. figures for 2024 were about 1,029,080 new cases in men and 927,060 in women, and about 322,800 deaths in men and 288,920 in women. Incidence rises as a power of age, the third, fourth, or fifth depending on the site. The share of cases over age 65 has fallen slightly, from 61% in 1995 to 58%, even as that age group grew. Heart-disease deaths have fallen 45% since 1950. Cancer is now the leading cause of death before 85. Mortality turned down in 1990–1991: by 2010, deaths had fallen 21% in men and 12.3% in women. Incidence has been roughly steady since 2013. Survival improved for both white and Black patients, and the gap narrowed, but it did not close. Six of the ten most common cancers have risen 1–3% in incidence in recent years.",
+        "points": [
+          "Ask age before you quote a lifetime risk.",
+          "A falling death rate can coexist with a rising incidence.",
+          "Racial differences in survival are smaller than they were and still present."
+        ]
+      },
+      {
+        "id": "world",
+        "kicker": "The world",
+        "title": "The same organ is not the same disease everywhere",
+        "body": "GLOBOCAN 2022 put nearly half of new cases in Asia, which holds 59.2% of the world's people, 26% in Europe, 13.1% in North America, 7.1% in Central and South America, 6% in Africa, and 1% in Australia and New Zealand. Lung, breast, prostate, and colorectal cancers are more common in higher-income regions, by about two- to threefold. Liver, cervical, and esophageal cancers are more common where income is lower. Lung-cancer rates swing from about 2 per 100,000 African women to about 61 per 100,000 North American men. Breast cancer is the second most common cancer worldwide. A risk factor that dominates a U.S. clinic may be the wrong first question on another continent.",
+        "points": [
+          "Lung cancer leads both incidence and mortality worldwide.",
+          "Cervical and liver cancer track infection and access to prevention.",
+          "Do not export one country's rank order of cancers without looking."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "Extent",
+        "title": "Tissue first, then T, N, and M",
+        "body": "A mass is not a diagnosis. Some cancers are named by a genetic lesion, such as the t(8;14) of Burkitt lymphoma, but most still need histology. Extent is then described by the primary (T1 through T4), regional nodes (often N0 or N1, with finer nodal grades at some sites), and distant disease (M0 or M1). Stage is what makes a treatment plan rational: local therapy for local disease, systemic therapy when the disease is already elsewhere, and both when the risk of occult spread is high. Screening can move the stage distribution. That shift is not, by itself, proof that lives were saved. Chapter 75 is the place to learn why.",
+        "points": [
+          "Do not start cytotoxic therapy on imaging alone.",
+          "Record T, N, and M in words the patient can repeat.",
+          "A genetic diagnosis still needs a statement of extent."
+        ]
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "title": "Fit the treatment to the disease and to the day the patient can manage",
+        "body": "The plan names the goal, cure or control, the modalities, and the complications you will cause. Performance is part of the plan. A regimen that is correct for the cancer is wrong for a person who cannot tolerate it. Separate problems caused by the cancer from problems caused by the treatment, because the remedies differ. Long-term follow-up is part of the same plan: cured patients still carry late organ damage, second cancers, and the habits of being a patient. Supportive care, developed in the next chapter, is not what you add when anticancer treatment stops. Symptom control during treatment is one reason people live longer.",
+        "points": [
+          "State whether the goal is cure.",
+          "Write down functional capability before the first dose.",
+          "Late effects are a reason to keep seeing cured patients."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "A first visit, in order",
+        "caption": "The sequence keeps the conversation from jumping to prognosis before the facts exist.",
+        "columns": [
+          "Step",
+          "What you are deciding"
+        ],
+        "rows": [
+          [
+            "Tissue",
+            "What cancer this is, including a defining genetic lesion when that is the diagnosis"
+          ],
+          [
+            "Extent",
+            "T, N, and M, and therefore whether the disease is local, regional, or distant"
+          ],
+          [
+            "Person",
+            "Age, other diseases, and what the patient can still do"
+          ],
+          [
+            "Goal",
+            "Cure, a long remission, or symptom control"
+          ],
+          [
+            "Support",
+            "Which symptoms to measure now, before treatment adds its own"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Quoting a median survival from the worst histology before the stage is known.",
+      "Treating a scan as a diagnosis.",
+      "Confusing a stage shift from screening with proof that screening saved lives.",
+      "Planning intensive therapy without recording performance.",
+      "Leaving symptom control until the anticancer plan has failed."
+    ],
+    "questions": [
+      {
+        "q": "A woman of 72 and a man of 48 are both told they have cancer. Which statement matches the chapter's epidemiology?",
+        "choices": [
+          "Most cancers occur before 50.",
+          "Age is the strongest overall risk, and more than half of cases are after 65.",
+          "Women have a higher lifetime risk than men.",
+          "Cancer deaths have been rising since 1990."
+        ],
+        "answer": 1,
+        "why": "Fifty-eight percent of cases are in people older than 65, and incidence rises as a power of age. Men have the higher lifetime risk, about 40.5% versus 38.9%. U.S. cancer deaths turned down in 1990–1991."
+      },
+      {
+        "q": "Why is the pancreatic-cancer comparison with symptomatic aortic stenosis only half right?",
+        "choices": [
+          "The survivals differ by years.",
+          "The median survivals are similar, about 8 months, but the cancer diagnosis changes self-image in a way valve disease usually does not.",
+          "Pancreatic cancer is more curable.",
+          "Heart failure is always more frightening to families."
+        ],
+        "answer": 1,
+        "why": "The chapter uses the shared median to show that prognosis is not the whole experience. The person with cancer feels invaded and reinterprets every pain."
+      },
+      {
+        "q": "A CT shows a pancreatic mass. The family wants chemotherapy to start tomorrow. What has to happen first?",
+        "choices": [
+          "A tissue diagnosis and a statement of extent.",
+          "A trial of supportive care only.",
+          "Whole-body radiation.",
+          "A second CT in three months."
+        ],
+        "answer": 0,
+        "why": "Treatment planning follows a named cancer and a stage. Imaging raises the question. It does not answer it."
+      },
+      {
+        "q": "Five-year survival is higher than it was in the 1960s. What else is true?",
+        "choices": [
+          "The gain was only in white patients.",
+          "Black patients also improved, to 63% in 2010–2016, and the gap has narrowed.",
+          "Survival is now identical by race.",
+          "Incidence has been falling sharply since 2013."
+        ],
+        "answer": 1,
+        "why": "White patients went from 39% to 68%. Black patients reached 63% in the same recent window. The difference is smaller and still there. Incidence has been steady since 2013, not sharply down."
+      }
+    ],
+    "diagrams": [
+      "age-power",
+      "tnm"
+    ],
+    "seeAlso": [
+      "074",
+      "075",
+      "076",
+      "078"
+    ]
+  },
+  {
+    "id": "074",
+    "number": 74,
+    "title": "Symptom Control in Patients with Cancer",
+    "section": "neoplastic",
+    "author": "Charles L. Loprinzi, Thomas J. Smith",
+    "minutes": 24,
+    "lede": "Asking about symptoms on a schedule, and treating the spikes, lengthens life in metastatic cancer. Waiting for the patient to volunteer the symptom misses most of them.",
+    "bedside": "A man with metastatic lung cancer says he is 'fine' when you ask how he feels. A 12-item list finds pain at 7, two loose stools a day, and fatigue that keeps him from the shop. A nurse calls when the pain score jumps. He is seen the same week, the opioid is adjusted, and a bowel plan is written on the same prescription. That is the intervention that improved survival in the monitoring trials, not a new cytotoxic drug.",
+    "anchors": [
+      "Weekly patient-reported symptom monitoring in 766 people with metastatic solid tumors gave a median survival of 31.2 months versus 26 months with usual care.",
+      "Patients volunteer a median of one symptom. A checklist finds a median of ten. Fatigue and pain lead.",
+      "At least 80% of people with cancer have pain. Structured exercise, such as 45 minutes of walking, helps fatigue. A short trial of methylphenidate 5 mg at 7 and 11 a.m. is reasonable.",
+      "Checkpoint inhibitors cause hypothyroidism in about 5–22% of patients, usually at 6–8 weeks, and can cause pneumonitis months after the drug has stopped.",
+      "Olanzapine 2.5 mg at bedtime increased weight by at least 5% in 60% of patients versus 9% on placebo. Mirtazapine did not work for anorexia. Feeding tubes and intravenous nutrition are not routine.",
+      "Every opioid prescription needs a constipation plan. Senna is first, then polyethylene glycol. Peripheral opioid antagonists are for refractory cases.",
+      "Dyspnea with advanced cancer is a prognosis measured in days to months. Oxygen is for saturation at or below 90% on room air."
+    ],
+    "ideas": [
+      {
+        "term": "Patient-reported outcome",
+        "gloss": "A symptom score the patient enters on a schedule. A nurse acts on a spike. The trials measured survival, not only comfort."
+      },
+      {
+        "term": "Cachexia",
+        "gloss": "Loss of muscle and fat with disordered metabolism. Calories alone do not reverse it. A loss of 5 or 10% of usual weight is a common definition."
+      },
+      {
+        "term": "Incident pain",
+        "gloss": "Pain that flares with movement, often from a bone metastasis. The baseline opioid dose does not cover it."
+      },
+      {
+        "term": "NK1 antagonist",
+        "gloss": "An antiemetic added to a 5-HT3 antagonist. It does not replace the 5-HT3 drug, because it does not cover the first 24 hours the way that class does."
+      }
+    ],
+    "path": [
+      {
+        "id": "ask",
+        "kicker": "Assessment",
+        "title": "A checklist finds the symptoms patients do not volunteer",
+        "body": "Several trials now show that prompt symptom assessment and treatment improve survival in metastatic cancer. In the Memorial Sloan Kettering trial, 766 patients were randomized to usual care or weekly reporting of 12 symptoms. Nurses answered spikes. Median survival was 31.2 versus 26 months, and about 6 more patients per 100 were alive at 5 years. A smaller stage III trial found 22.5 versus 13.5 months. A 48-item checklist in 200 referred patients raised the median number of symptoms from one volunteered to ten found. About half were moderate or severe. Fatigue and pain were the most common. Even with a nurse helping, a short tool took about two minutes. Ask what the symptom keeps the person from doing before you demand a 0-to-10 number.",
+        "points": [
+          "Survival was the surprising endpoint, not only quality of life.",
+          "Mild symptoms can still be distressing.",
+          "Do not wait for the patient to rank the problem."
+        ]
+      },
+      {
+        "id": "fatigue",
+        "kicker": "Fatigue",
+        "title": "Walk first. Stimulants are a short trial.",
+        "body": "Fatigue is present in a large majority of patients, often 80% or more. Checkpoint inhibitors add a specific cause: hypothyroidism in roughly 5–22%, on average about 6%, plus a further 1–2% with new adrenal failure. Most hypothyroidism appears at 6–8 weeks, but it can be later, so a normal early TSH does not close the question. Few drugs work quickly. A daily walk, on the order of 45 minutes, has better evidence than rest. Methylphenidate 5 mg at 7 a.m. and 11 a.m. for two days is a fair trial, continued only if it helps. Modafinil is an alternative. A small trial of bupropion was aimed at depression as much as fatigue. Morning dexamethasone, for example 8 mg, can be used when inflammation or liver metastases are the driver, with the usual steroid costs.",
+        "points": [
+          "Check TSH before you call fatigue expected.",
+          "Rest is not the treatment.",
+          "Stop a stimulant that does nothing after two days."
+        ]
+      },
+      {
+        "id": "pain",
+        "kicker": "Pain",
+        "title": "Name the kind of pain, then give the opioid a bowel plan",
+        "body": "At least 80% of patients have pain at some point. Separate somatic, visceral, and neuropathic pain, and ask for best, worst, and average scores. Incident pain from a bone metastasis breaks through when the patient moves. Nonopioid adjuvants for neuropathic pain have a number needed to treat of about 3 to 10, so a failed drug deserves a 3- to 4-week trial of another, not a declaration that nerve pain cannot be treated. Pain relief, when an adjuvant works, is often there in 4–8 days. A small added dose of gabapentin, 100–200 mg three times a day, can be combined with an opioid. Modern treatments still leave neuropathy in 40–70% of exposed patients. Duloxetine can lower established neuropathic scores by about 0.6 to 1 point. Oral mucositis occurs in 30–40% with some drugs and, across series, half to four-fifths of patients have some mucosal injury. Viscous lidocaine 2% is for pain. High-potency topical steroid is for ulcers. Octreotide, up to 300 mg a day, is reserved for severe secretory diarrhea.",
+        "points": [
+          "Movement-triggered bone pain needs its own dose.",
+          "Do not add a second neuropathic drug on day two.",
+          "Mucositis can denude bowel that normally reabsorbs about 25 L a day."
+        ]
+      },
+      {
+        "id": "nausea",
+        "kicker": "Nausea",
+        "title": "The antiemetic classes were added, not swapped",
+        "body": "Dopamine antagonists were the useful class of the 1970s. 5-HT3 antagonists became standard in the 1990s. NK1 antagonists arrived in the 2000s and were added to the 5-HT3 drug, because they do not prevent the first 24 hours as well. Olanzapine joined the combination in the 2010s and reduces nausea as well as vomiting. Nausea unrelated to fresh chemotherapy still affects 40–70% of people with advanced cancer. A low dose of olanzapine, 5 mg a day, reduced that problem in a placebo-controlled trial. Do not assume that a patient who is not on cisplatin has no nausea to treat.",
+        "points": [
+          "NK1 antagonists are an addition, not a substitute.",
+          "Olanzapine covers nausea, which the older drugs often missed.",
+          "Advanced cancer causes nausea without any recent dose."
+        ]
+      },
+      {
+        "id": "cachexia",
+        "kicker": "Eating and breathing",
+        "title": "Calories do not fix cachexia. A fan can help dyspnea.",
+        "body": "Cachexia is tied to as many as 20% of cancer deaths. It is loss of muscle and fat with a metabolic drive, not a simple lack of food. Definitions use a 5 or 10% loss of usual weight, sometimes with a high CRP, a BMI under 20, or sarcopenia on CT. Tubes and intravenous nutrition are not recommended as routine. Dietary counseling can be offered. The modest gain is real and small. Olanzapine 2.5 mg at night is the first-line drug with a clean trial: 60% gained at least 5% of weight, against 9% on placebo. Mirtazapine failed a large trial. Megestrol and steroids increase appetite and some weight, with harms, and do not improve survival. Ponsegromab, against GDF-15, improved appetite and activity in a phase 2 trial and is not approved. Constipation hits 20–90% of patients. Opioids, ondansetron, inactivity, hypercalcemia, and checkpoint-inhibitor hypothyroidism all cause it. If the last stool was three or more days ago, treat. Senna starts at one or two tablets and can go to eight. Polyethylene glycol is next. Peripheral opioid antagonists are for failure of those steps. Dyspnea is reported by 10–70%, especially near the end of life, and survival is then days to months. Look for a reversible cause, including pneumonitis a median of 52 days into immunotherapy, or months after it stops. Opioids and a fan help air hunger. Oxygen is for saturation at or below 90%.",
+        "points": [
+          "Do not place a feeding tube to treat cachexia.",
+          "Write the bowel regimen on the opioid prescription.",
+          "Dyspnea is a reason for an honest prognosis conversation."
+        ]
+      },
+      {
+        "id": "flashes",
+        "kicker": "Other symptoms",
+        "title": "Hot flashes and a sore nose are treatment effects",
+        "body": "About two-thirds of postmenopausal women treated for breast cancer have hot flashes, and almost half have night sweats. Three-quarters of men on androgen deprivation have them, and they can last decades. In women, citalopram 20 mg daily is the antidepressant the authors prefer. Gabapentin and oxybutynin also work. Oxybutynin needs caution in older women because of cognition. Megestrol 20–40 mg a day, or one injection of medroxyprogesterone 400–500 mg, helps refractory flashes. Fezolinetant, an NK3 antagonist, works about as well and did so whether or not the woman was on tamoxifen. In men, a randomized trial did not confirm venlafaxine. Gabapentin 900 mg a day did work, as did progesterone analogues and oxybutynin. Nasal vestibulitis, with pain, bleeding, or crusting, occurs in more than 70% of patients on a taxane and more than 80% on bevacizumab. It heals in 7–10 days and can be a portal for infection. Rose geranium in sesame oil outperformed saline in the available comparison.",
+        "points": [
+          "Ask men on androgen deprivation about flashes.",
+          "Venlafaxine's benefit in men did not survive a randomized trial.",
+          "A crusted nose on paclitaxel is a drug effect, not allergies."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Symptom, first move",
+        "caption": "Doses are the ones used in the chapter's trials, not a complete order set.",
+        "columns": [
+          "Symptom",
+          "First move that has evidence here"
+        ],
+        "rows": [
+          [
+            "Unreported symptoms",
+            "A scheduled checklist, with a nurse acting on spikes"
+          ],
+          [
+            "Fatigue",
+            "Daily walking. Rule out hypothyroidism. A two-day stimulant trial if needed"
+          ],
+          [
+            "Neuropathic pain",
+            "A 3- to 4-week trial of one adjuvant, then another"
+          ],
+          [
+            "Anorexia",
+            "Olanzapine 2.5 mg at night. Not mirtazapine. Not routine tube feeding"
+          ],
+          [
+            "Opioid constipation",
+            "Senna, then polyethylene glycol"
+          ],
+          [
+            "Hot flashes, woman",
+            "Citalopram 20 mg, gabapentin, or oxybutynin"
+          ],
+          [
+            "Hot flashes, man",
+            "Gabapentin 900 mg a day"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Trusting 'I'm fine' when a checklist would find ten symptoms.",
+      "Starting a feeding tube for cachexia.",
+      "Using mirtazapine for anorexia after a negative large trial.",
+      "Prescribing an opioid with no bowel plan.",
+      "Giving oxygen for dyspnea when the saturation is normal.",
+      "Assuming venlafaxine treats hot flashes in men because a pilot study looked positive.",
+      "Forgetting hypothyroidism as a cause of fatigue or constipation on a checkpoint inhibitor."
+    ],
+    "questions": [
+      {
+        "q": "Weekly symptom reporting in metastatic solid tumors did what, compared with usual care?",
+        "choices": [
+          "Improved quality of life only.",
+          "Lengthened median survival from 26 to 31.2 months.",
+          "Reduced chemotherapy dose intensity.",
+          "Had no effect after the first month."
+        ],
+        "answer": 1,
+        "why": "The Memorial trial of 766 patients found both better quality of life and a 5-month median survival difference. About 6 more patients per 100 were alive at 5 years."
+      },
+      {
+        "q": "A patient on morphine has not stooled in four days. What is the first drug plan in this chapter?",
+        "choices": [
+          "Lactulose as the preferred starter.",
+          "Senna, titrated, with polyethylene glycol if needed.",
+          "An opioid antagonist immediately.",
+          "Stop the opioid and do not replace it."
+        ],
+        "answer": 1,
+        "why": "Senna is first, from one or two tablets up to eight. Polyethylene glycol is next. Peripheral antagonists are for patients who fail those steps, and cost limits their use."
+      },
+      {
+        "q": "Which anorexia treatment matched a positive randomized trial?",
+        "choices": [
+          "Mirtazapine.",
+          "Routine parenteral nutrition.",
+          "Olanzapine 2.5 mg at bedtime.",
+          "A high-calorie supplement alone, which reverses cachexia."
+        ],
+        "answer": 2,
+        "why": "Sixty percent of patients on olanzapine gained at least 5% of body weight, versus 9% on placebo. Mirtazapine failed. Tubes and intravenous feeding are not routine, and calories do not reverse the metabolic driver."
+      },
+      {
+        "q": "A man on androgen deprivation has drenching sweats. A randomized trial supports which drug?",
+        "choices": [
+          "Venlafaxine.",
+          "Gabapentin 900 mg a day.",
+          "A 5-HT3 antagonist.",
+          "Finasteride."
+        ],
+        "answer": 1,
+        "why": "Pilot studies of venlafaxine looked helpful, but a randomized trial did not show a significant benefit in men. Gabapentin at 900 mg a day did, as did progesterone analogues."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "073",
+      "078",
+      "080",
+      "100"
+    ]
+  },
+  {
+    "id": "075",
+    "number": 75,
+    "title": "Prevention and Early Detection of Cancer",
+    "section": "neoplastic",
+    "author": "Jennifer M. Croswell, Otis W. Brawley, Barnett S. Kramer",
+    "minutes": 26,
+    "lede": "Prevention is not a list of healthy habits. Some of those habits fail in trials. Screening is not early diagnosis. Only a drop in cause-specific deaths shows that a test helped.",
+    "bedside": "A 48-year-old woman wants 'all the cancer blood tests' and a full-body CT. She has never smoked. Her mother had breast cancer at 70. You tell her which tests have reduced deaths, which ages they apply to, and why finding a cancer earlier can make survival look better without adding a day of life. You also tell her that ovarian ultrasound and CA-125 are not that test.",
+    "anchors": [
+      "Smokers have about a 1 in 3 lifetime chance of a smoking-related death. Quitting cuts the 10-year lung-cancer risk by 30–50%. More than 80% of adult U.S. smokers started before 18.",
+      "High-school senior cigarette use fell from 19% to 7% in boys and from 7% to 2% in girls between 2012 and 2019. About 20% of high-school students used e-cigarettes in 2020.",
+      "Each 5 kg/m2 of BMI above 25 tracks with a linear rise in several cancers. Low-fat diet trials did not reduce polyps or, over 8 years in the Women's Health Initiative, the cancers they targeted.",
+      "Beta-carotene increased lung cancer in heavy smokers. In CARET the rate was 6 per 1000 per year on the vitamin versus 5 on placebo.",
+      "Tamoxifen cut breast-cancer risk by 49% in high-risk women. Exemestane cut invasive cancers from 5.5 to 1.9 per 1000. Finasteride cut prostate-cancer incidence from 24.4% to 18.4%, with more Gleason 7 or higher tumors, and no mortality harm at 10–15 years.",
+      "Mammography, cervical screening, colorectal screening, and low-dose CT in defined smokers reduce deaths from those cancers. They have not been shown to reduce all-cause mortality.",
+      "USPSTF: mammography every 2 years from 40 to 74. Cervical cytology from 21 to 65, with HPV options from 30. Colorectal screening from 45, strongest from 50 to 75. Annual low-dose CT from 50 to 80 with at least 20 pack-years, still smoking or quit within 15 years."
+    ],
+    "ideas": [
+      {
+        "term": "Lead-time bias",
+        "gloss": "The clock starts at diagnosis. An earlier diagnosis lengthens measured survival even if the date of death does not move."
+      },
+      {
+        "term": "Length bias and overdiagnosis",
+        "gloss": "Screening finds slow cancers more easily than fast ones. Some of those slow cancers would never have caused symptoms. Treating them is overtreatment."
+      },
+      {
+        "term": "Cause-specific mortality",
+        "gloss": "Deaths from the target cancer in the whole screened population. Stage shift and survival after diagnosis are weaker, and sometimes misleading, endpoints."
+      },
+      {
+        "term": "Chemoprevention",
+        "gloss": "A drug given to lower the chance of a first cancer. Benefit and harm are both counted, as with tamoxifen's clots and finasteride's grade shift."
+      }
+    ],
+    "path": [
+      {
+        "id": "habits",
+        "kicker": "Habits",
+        "title": "Smoking is the habit that pays. Diet trials mostly did not.",
+        "body": "Carcinogenesis takes years. Prevention tries to interrupt it. Tobacco is the clearest lever. Smokers face about a 1 in 3 chance of dying of a smoking-related disease. Stopping lowers 10-year lung-cancer risk by 30–50%. More than 80% of adult American smokers began before 18, so prevention is a pediatric problem. Cigarette smoking in high-school seniors fell sharply from 2012 to 2019. E-cigarettes moved the other way, used by about 20% of high-school students in 2020. Nicotine is addicting, and the person who is quitting needs that treated as addiction. Body mass matters more modestly: relative risks for several cancers sit between 1 and 2 as BMI rises past 25, and each extra 5 kg/m2 was linear in a U.K. cohort of more than 5 million adults. Diet is less obedient. The Polyp Prevention Trial found no polyp difference after 4 years of a low-fat, high-fiber diet. The Women's Health Initiative, more than 100,000 women in 22 intervention groups, did not reduce the targeted cancers over 8 years of a low-fat pattern. Do not promise a patient that a supplement or a fat target replaces stopping cigarettes.",
+        "points": [
+          "Ask when smoking started, not only whether it continues.",
+          "E-cigarettes are the new exposure in adolescents.",
+          "A negative diet trial is a result, not a failure to eat well enough."
+        ]
+      },
+      {
+        "id": "chemo",
+        "kicker": "Drugs and surgery",
+        "title": "Some preventive drugs help. Beta-carotene hurt smokers.",
+        "body": "People cured of one squamous cancer of the lung, esophagus, or mouth can develop another at a rate as high as 5% a year. High-dose isotretinoin regresses oral leukoplakia. Tolerable doses did not prevent second aerodigestive cancers. Beta-carotene was harmful in smokers. The ATBC trial in Finnish men aged 50–69 with long smoking histories, and CARET in about 17,000 people, both showed more lung cancer on the vitamin. HPV-16 raises oropharyngeal cancer risk even without smoking. For the colon, a review found no link between low-dose aspirin and incidence out to 10 years. COX-2 inhibitors reduced polyps and raised cardiovascular events, so they are not used for prevention. Estrogen plus progestin lowered colorectal cancer risk by 44% in the Women's Health Initiative, 43 versus 72 cases, and that is not a reason to start hormones for prevention. Tamoxifen, in more than 13,000 high-risk women, cut breast cancers by 49%, from 43.4 to 22 per 1000, over about 6 years. Raloxifene is an alternative in postmenopausal women. Exemestane cut invasive cancers by 65% relative, from 5.5 to 1.9 per 1000, with arthralgias and flashes. Finasteride for 7 years cut prostate-cancer incidence from 24.4% to 18.4% in men 55 and older, at the price of more Gleason 7 and higher tumors (6.4% versus 5.1%). Follow-up to 10–15 years did not show a mortality penalty. Dutasteride, 0.5 mg, cut risk 23% at 4 years in men with an elevated PSA and a negative biopsy. HPV vaccines prevent the infections that start cervical and several other anogenital and oropharyngeal cancers. Removing a high-risk organ, as in familial syndromes, is prevention when the lifetime risk justifies it.",
+        "points": [
+          "Do not give beta-carotene to a smoker.",
+          "Tamoxifen's benefit is in women already at high risk, about 1.66% at 5 years on the model used.",
+          "A higher Gleason score on finasteride did not become a mortality increase on long follow-up."
+        ]
+      },
+      {
+        "id": "bias",
+        "kicker": "Screening logic",
+        "title": "Survival after diagnosis is the wrong scoreboard",
+        "body": "Screening looks for disease in people who feel well. Cervical, colorectal, lung, and breast screening have reduced deaths from those cancers. Early detection by itself is not a benefit. Sensitivity is the share of diseased people who test positive. Specificity is the share of healthy people who test negative. Predictive value depends on how common the disease is, which is why a test that works in a high-risk clinic floods a healthy population with false positives. Lead time starts the survival clock earlier. Length bias fills the screen-detected group with slow cancers. Overdiagnosis is the extreme, a histologic cancer that would never have mattered, and treating it is harm. Volunteers for screening are healthier than the people you will apply the test to. A randomized trial with cause-specific mortality as the endpoint is the evidence that counts. A stage shift, or a longer survival after diagnosis, is an early hint and can be actively misleading. Even a test that cuts cause-specific deaths by 15–30% still leaves most people who develop that cancer to die of it. Meta-analyses have not shown that these programs reduce all-cause mortality.",
+        "points": [
+          "Specificity matters as much as sensitivity once the disease is uncommon.",
+          "Ask whether deaths fell, not whether more early cancers were found.",
+          "Report overall mortality too, because screening and treatment can harm other organs."
+        ]
+      },
+      {
+        "id": "offer",
+        "kicker": "What to offer",
+        "title": "Four cancers have a case. Ovary does not, in average-risk women.",
+        "body": "The chapter prints USPSTF and ACS side by side, and they do not match line for line. For average-risk women, USPSTF gives mammography every two years from 40 through 74 a B recommendation, and an I for 75 and older. ACS offers annual mammography from 45 to 54 and a choice of annual or biennial after 55, continued while life expectancy is about 10 years. Trials in women over 50 show about a 15–30% drop in breast-cancer mortality. Under 50 the signal is smaller, about an 8% relative reduction that was not statistically certain, equal to roughly 3 deaths prevented per 10,000 women over 10 years, while nearly half of women 40–49 screened yearly have a false positive. Breast self-examination did not reduce deaths in a Chinese trial of about 266,000 women and did increase biopsies. MRI is for women whose lifetime risk exceeds 20%, not for average risk. Cervical cytology starts at 21, not before. From 21 to 29, cytology every 3 years. From 30 to 65, cytology every 3 years, HPV every 5 years, or both every 5 years. Stop after 65 if prior tests were adequate and normal, and after a hysterectomy for benign disease. Colorectal screening is an A from 50 to 75 and a B from 45 to 49. Options include yearly FIT or fecal occult blood, colonoscopy every 10 years, sigmoidoscopy or CT colonography every 5 years, and fecal DNA at least every 3 years. From 76 to 85, offer it selectively. Discourage it after 85. Lung screening is annual low-dose CT for adults 50–80 with at least 20 pack-years who still smoke or quit within 15 years, and it stops when 15 smoke-free years have passed or when the person could not have curative surgery. Ovarian screening with CA-125 and ultrasound is a D. There is no reliable early-detection test for average-risk women.",
+        "points": [
+          "Do not start cervical screening before 21, and do not use HPV testing before 30.",
+          "Lung screening includes a cessation conversation. It is not a scan instead of quitting.",
+          "A woman at average risk does not need a CA-125."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Average-risk screening that this chapter supports",
+        "caption": "USPSTF grades are the ones printed beside the ACS rows. High-risk syndromes use a different plan.",
+        "columns": [
+          "Cancer",
+          "Who",
+          "Test"
+        ],
+        "rows": [
+          [
+            "Breast",
+            "Women 40–74",
+            "Mammography every 2 years. MRI if lifetime risk is over 20%"
+          ],
+          [
+            "Cervix",
+            "Women 21–65",
+            "Cytology every 3 years. From 30, HPV every 5 years is an option"
+          ],
+          [
+            "Colon and rectum",
+            "Adults 45–75, strongest at 50–75",
+            "FIT yearly, colonoscopy every 10 years, or the other listed tests"
+          ],
+          [
+            "Lung",
+            "Age 50–80, at least 20 pack-years, quit under 15 years ago",
+            "Annual low-dose CT"
+          ],
+          [
+            "Ovary",
+            "Average risk",
+            "Do not use CA-125 or transvaginal ultrasound"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Celebrating a stage shift as proof of benefit.",
+      "Ordering beta-carotene for a heavy smoker.",
+      "Screening the cervix before 21 or with HPV before 30.",
+      "Offering ovarian ultrasound as reassurance.",
+      "Continuing lung CT in someone who quit 15 years ago and is otherwise average risk.",
+      "Forgetting that a 15–30% drop in breast-cancer deaths still means most women who develop the cancer die of it."
+    ],
+    "questions": [
+      {
+        "q": "A 62-year-old man smoked a pack a day from age 20 to age 50 and quit 12 years ago. What does the chapter support?",
+        "choices": [
+          "No lung screening, because he quit.",
+          "Annual low-dose CT. He is 50–80, has more than 20 pack-years, and quit within 15 years.",
+          "Yearly chest radiographs.",
+          "Beta-carotene to lower his residual risk."
+        ],
+        "answer": 1,
+        "why": "The USPSTF B recommendation is annual low-dose CT through age 80 while the 20-pack-year history and the 15-year quit window both hold. Beta-carotene increased lung cancer in smokers. Chest radiographs are not the test."
+      },
+      {
+        "q": "Mammography trials in women over 50 reduced breast-cancer mortality by about 15–30%. Why is that not the same as 'screening saves most of these lives'?",
+        "choices": [
+          "The trials were negative.",
+          "Most women who develop the cancer still die of it. A relative drop of 15–30% leaves 70–85% of those deaths in place.",
+          "Mammography only works under 40.",
+          "All-cause mortality fell by the same amount."
+        ],
+        "answer": 1,
+        "why": "The chapter makes this arithmetic explicit. Cause-specific benefit is real. It is not a rescue of every woman who will get breast cancer, and all-cause mortality has not been shown to fall."
+      },
+      {
+        "q": "Which prevention trial result is correctly paired?",
+        "choices": [
+          "Beta-carotene prevented lung cancer in smokers.",
+          "The low-fat polyp trial cut adenomas in half.",
+          "Tamoxifen reduced breast cancers by about half in high-risk women.",
+          "CA-125 screening is graded A."
+        ],
+        "answer": 2,
+        "why": "Tamoxifen took the rate from 43.4 to 22 per 1000. Beta-carotene increased lung cancer. The polyp diet trial was null. Ovarian screening is a D."
+      },
+      {
+        "q": "A screening program finds many more stage I cancers and survival from diagnosis rises. No cause-specific mortality data exist. What do you tell the patient?",
+        "choices": [
+          "The test has proved it saves lives.",
+          "Lead time and length bias can produce exactly this picture. Mortality is the endpoint that counts.",
+          "Overdiagnosis is impossible if the histology is real cancer.",
+          "Specificity does not matter if sensitivity is high."
+        ],
+        "answer": 1,
+        "why": "Earlier clocks and a preference for slow tumors inflate survival and early-stage counts. Overdiagnosis is histologic cancer that never matters. Predictive value collapses when prevalence is low, so specificity is not optional."
+      }
+    ],
+    "diagrams": [
+      "age-power"
+    ],
+    "seeAlso": [
+      "073",
+      "076",
+      "081",
+      "083",
+      "084",
+      "086"
+    ]
+  },
+  {
+    "id": "076",
+    "number": 76,
+    "title": "Cancer Genetics",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 24,
+    "lede": "A cancer is a clone that has collected a few driver mutations. Most of the mutations in the tumor do nothing. Inherited syndromes are the rare case in which one of those hits is already in the germline.",
+    "bedside": "A 42-year-old woman has a new colon cancer. Her father and his sister had colon cancers in their mid-40s, and there is endometrial cancer in the same generation. You do not order a panel because she is anxious. You order it because the pedigree is Lynch syndrome until proved otherwise, and you counsel her before the tube of blood is drawn. A variant of unknown significance will not be allowed to rewrite her risk.",
+    "anchors": [
+      "The first human oncogenes were found in the late 1970s. Proto-oncogenes are normal growth genes. One activated copy can help drive a clone.",
+      "KRAS is mutated in more than 95% of pancreatic cancers and about 40% of colon cancers. The activating changes cluster at codons 12, 13, and 61.",
+      "TMPRSS2-ERG fusions, a tandem rearrangement on chromosome 21, are in more than one-third of prostate cancers.",
+      "The Philadelphia chromosome fuses ABL on chromosome 9 to BCR on chromosome 22.",
+      "About 100 familial cancer syndromes are known. Most are inactivated tumor suppressors. MEN2 is an exception, an activated RET oncogene in the germline.",
+      "FAP needs a second APC hit. Mutation hotspots at amino acids 1061 and 1309 account for about one-third of APC mutations. Lynch syndrome is usually MSH2 or MLH1, together more than 90% of cases.",
+      "Common solid tumors carry about 30–70 nonsynonymous mutations. Leukemias and pediatric tumors usually have fewer than 20. Most are passengers.",
+      "HPV E6 inactivates p53 and E7 inactivates Rb. One infection therefore supplies two of the hits a cancer needs."
+    ],
+    "ideas": [
+      {
+        "term": "Driver and passenger",
+        "gloss": "A driver mutation gives the cell a growth advantage. A passenger came along in the same cell and does not. Genome counts are mostly passengers."
+      },
+      {
+        "term": "Gatekeeper",
+        "gloss": "APC is required before a colorectal adenoma can start. Without losing it, the tumor does not begin. Mismatch repair is different: it accelerates progression once a tumor has started."
+      },
+      {
+        "term": "Two-hit suppressor",
+        "gloss": "One inherited inactive copy is tolerated. The tumor appears when the remaining wild-type allele is lost or mutated, as in RB1 and APC."
+      },
+      {
+        "term": "Variant of unknown significance",
+        "gloss": "A sequence difference from the reference that has no known effect on cancer risk. It cannot be used to counsel, and it is why panels are a poor idea in people with no family history."
+      }
+    ],
+    "path": [
+      {
+        "id": "clone",
+        "kicker": "The clone",
+        "title": "Cancer is genetic, usually without being inherited",
+        "body": "Before the microscope, cancer was thought of as a disease of the whole tissue. It is a clone. One cell collects mutations and expands. The imbalance between cell birth and cell death that lets it do so can be smaller than 1%, which is why a tumor can take decades. Epidemiologists inferred multiple hits from the way incidence rises with age, long before the genes were named. The first human oncogenes were identified in the late 1970s. A normal proto-oncogene promotes proliferation or survival. Cancer activates it by point mutation, amplification, or rearrangement. A tumor suppressor does the opposite job and is inactivated, usually on both alleles. The same cell of origin, with a different small set of hits, becomes a different disease. That is why two lung cancers can need two different drugs.",
+        "points": [
+          "Inherited predisposition is the exception. The mutations are still genetic.",
+          "A tiny growth advantage compounds.",
+          "Do not tell a patient that a somatic KRAS mutation is something their children inherited."
+        ]
+      },
+      {
+        "id": "oncogenes",
+        "kicker": "Oncogenes",
+        "title": "One activated copy is enough to help",
+        "body": "Oncogene products sit on signaling pathways that chapter 77 draws in more detail. Point mutation is the common trick for RAS. More than 95% of pancreatic cancers and about 40% of colon cancers have an activating KRAS mutation, usually at codon 12, 13, or 61, which leaves the protein switched on. Amplification raises the dose of a gene such as ERBB2/HER2, and that dose often marks a worse prognosis. Several genes at 12q13–15, including MDM2, GLI1, and CDK4, are co-amplified in some sarcomas. Rearrangement can create a new protein. BCR-ABL, from the 9;22 translocation, is a tyrosine kinase that no longer takes orders. TMPRSS2-ERG fusions on chromosome 21 drive more than a third of prostate cancers. Other recurrent fusions include PAX3-FOXO1, PAX8-PPARG, and the immunoglobulin partners of MYC and BCL2. The drug implication is straightforward. If the tumor depends on the activated protein, blocking that protein can shrink it. If the mutation is a passenger, the same drug does nothing.",
+        "points": [
+          "Codon 12 is the question in a pancreatic biopsy.",
+          "HER2 amplification is both a prognosis and a target.",
+          "A fusion can be the disease, as in CML."
+        ]
+      },
+      {
+        "id": "suppressors",
+        "kicker": "Suppressors",
+        "title": "Both copies go. The germline can lose the first one.",
+        "body": "Tumor suppressors restrain the cycle, repair DNA, or keep a tissue's architecture. p53 is the checkpoint example. Rb is another, and HPV shows how a virus can remove both at once. Inherited loss of one copy of RB1, WT1, VHL, APC, or BRCA1 predisposes to retinoblastoma, Wilms tumor, clear-cell kidney cancer and the VHL spectrum, polyposis, and breast and ovarian cancer. The tumor still has to inactivate the remaining allele. Roughly 100 familial syndromes are catalogued, and nearly all are suppressor diseases. MEN2 is the instructive exception: the germline mutation activates the RET oncogene, so one hit is enough to start medullary thyroid cancer. FAP and Lynch syndrome both produce colon cancer in the mid-40s and teach opposite biology. In FAP, hundreds to thousands of adenomas follow germline APC mutation. APC is a gatekeeper. Without losing it, a colorectal tumor does not start. Somatic APC mutations cluster, and the hotspots at amino acids 1061 and 1309 account for about a third. The second hit is often loss of the long arm of chromosome 5. Lynch syndrome, or HNPCC, is a disease of progression. Germline mutation in a mismatch-repair gene, MSH2 or MLH1 in more than 90% and MSH6 or PMS2 in the rest, lets replication errors accumulate once the wild-type allele is lost. The tumors show microsatellite instability. Other cancers rarely do.",
+        "points": [
+          "A parent with FAP transmits the risk. Each adenoma still needs a second hit.",
+          "Lynch cancers are fewer and faster, and the extracolonic list includes endometrium.",
+          "MEN2 counseling is about an oncogene, not a suppressor."
+        ]
+      },
+      {
+        "id": "testing",
+        "kicker": "Testing",
+        "title": "Sequence the family that already looks inherited",
+        "body": "Once a pathogenic mutation is known in a family, testing a healthy relative is useful. A true negative returns that person's risk to the population risk and can stop years of extra screening. A true positive can justify earlier screening or, when the risk and the organ allow it, prophylactic surgery. GINA bars the use of predictive genetic information to discriminate in health insurance or employment. It does not remove the distress of a positive result, so counseling comes before the test and again when the result is given. Whole coding-sequence tests find many variants. A truncation, or a change already tied to cancer in other people, can be interpreted. A variant of unknown significance cannot be used to estimate risk, and it still frightens people. That is why sequencing is generally the wrong cancer-risk test in a person with no family history. Ethnicity can be an exception. BRCA1 185delAG and 5382insC are common enough in people of Ashkenazi Jewish ancestry that testing can be discussed without a striking pedigree. Results go through a counselor, not a portal message.",
+        "points": [
+          "Do not start a panel to reassure someone with no family history.",
+          "A VUS is not a mutated gene in the clinical sense.",
+          "A negative test helps only when the familial mutation is already known."
+        ]
+      },
+      {
+        "id": "genomes",
+        "kicker": "Genomes and viruses",
+        "title": "Thirty to seventy mutations, and only a handful matter",
+        "body": "Most cancers do not have a mutator phenotype, so even an advanced solid tumor carries a modest number of nonsynonymous mutations, about 30–70. Leukemias and childhood tumors usually have fewer than 20. Nearly all of those changes are passengers, mutations that happened to be present in the cell that later won. Drivers are the few that confer an advantage, and they cluster in a short list of pathways: RB and apoptosis, RAS, PI3K, JAK/STAT, MAPK, TGF-beta, Notch, Hedgehog, WNT, chromatin, transcription factors, and DNA repair. The same pathway can be hit at different genes in different patients, which is why a landscape plot shows a few mountains and many hills. Viruses start some of this work from outside. EBV is tied to Burkitt lymphoma, hepatitis viruses to hepatocellular carcinoma, HPV to cervical and other anogenital and oropharyngeal cancers, and retroviruses to adult T-cell leukemia. HPV is unusually efficient because E6 removes p53 and E7 removes Rb. The infected cell already has two hits. Heterogeneity follows. Branches of the clone carry different extra mutations, so a drug aimed at one branch can leave another.",
+        "points": [
+          "A high mutation count is not the same as many drivers.",
+          "Pediatric tumors are genetically quiet.",
+          "HPV vaccination is genetics practiced as public health."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Two inherited colon-cancer syndromes",
+        "caption": "Both present in the mid-40s. The biology, the polyp count, and the test are different.",
+        "columns": [
+          "",
+          "FAP",
+          "Lynch"
+        ],
+        "rows": [
+          [
+            "Gene",
+            "APC, a gatekeeper suppressor",
+            "MSH2 or MLH1 in more than 90%; MSH6 or PMS2 in the rest"
+          ],
+          [
+            "What you see",
+            "Hundreds to thousands of adenomas",
+            "Few adenomas, faster progression, microsatellite instability"
+          ],
+          [
+            "Second hit",
+            "Required before an adenoma starts",
+            "Loss of the remaining repair allele speeds a tumor that has begun"
+          ],
+          [
+            "Also ask about",
+            "Duodenum, desmoids, thyroid",
+            "Endometrium and other Lynch sites"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Telling a patient that a tumor KRAS mutation is hereditary.",
+      "Using a variant of unknown significance to recommend surgery.",
+      "Ordering a cancer-risk panel on a person with no family history and no high-risk ancestry.",
+      "Forgetting that MEN2 is an oncogene and will not follow two-hit logic.",
+      "Equating a high tumor mutation burden with a high number of useful drug targets."
+    ],
+    "questions": [
+      {
+        "q": "A pancreatic cancer is sequenced. Which finding does this chapter lead you to expect?",
+        "choices": [
+          "A germline APC mutation in most cases.",
+          "An activating KRAS mutation in more than 95%.",
+          "Microsatellite instability in more than 90%.",
+          "Fewer than five mutations in the whole tumor."
+        ],
+        "answer": 1,
+        "why": "KRAS is mutated in more than 95% of pancreatic cancers, usually at codons 12, 13, or 61. MSI is the Lynch signature, not the pancreatic default. Solid tumors commonly carry 30–70 nonsynonymous mutations, mostly passengers."
+      },
+      {
+        "q": "A healthy woman wants DNA sequencing because she is worried about cancer. There is no family history. What is the chapter's position?",
+        "choices": [
+          "Sequence, because a negative test is reassuring.",
+          "Do not use sequencing to assess risk without a family history, aside from specific high-prevalence ancestry such as BRCA1 founder mutations in Ashkenazi Jews.",
+          "Sequence and treat every variant as pathogenic.",
+          "Testing is illegal under GINA."
+        ],
+        "answer": 1,
+        "why": "Informative mutations are uncommon without a pedigree, and variants of unknown significance are common. GINA restricts insurance and employment discrimination. It does not forbid testing. Counseling precedes any test that is actually indicated."
+      },
+      {
+        "q": "Why does HPV infection move a cell so far toward cancer?",
+        "choices": [
+          "It inserts a RAS mutation.",
+          "E6 inactivates p53 and E7 inactivates Rb, two hits at once.",
+          "It amplifies HER2.",
+          "It only matters in people who already have Lynch syndrome."
+        ],
+        "answer": 1,
+        "why": "The chapter's point is efficiency. One virus removes two tumor suppressors, so only one further mutant driver is needed for progression."
+      },
+      {
+        "q": "FAP and Lynch syndrome both cause colon cancer around the mid-40s. What separates them?",
+        "choices": [
+          "FAP is a mismatch-repair disease with few polyps.",
+          "FAP is an APC gatekeeper disease with hundreds of adenomas. Lynch is a repair defect whose tumors show microsatellite instability.",
+          "Both are caused by RET.",
+          "Lynch syndrome does not involve the germline."
+        ],
+        "answer": 1,
+        "why": "APC has to be lost before a colorectal tumor can start, so FAP produces a carpet of adenomas. Lynch syndrome accelerates progression after a tumor begins, through loss of the remaining mismatch-repair allele."
+      }
+    ],
+    "diagrams": [
+      "cancer-steps",
+      "philadelphia"
+    ],
+    "seeAlso": [
+      "077",
+      "078",
+      "086",
+      "110"
+    ]
+  }
+]

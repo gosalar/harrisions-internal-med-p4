@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "083",
+    "number": 83,
+    "title": "Neoplasms of the Lung",
+    "section": "neoplastic",
+    "author": "Eric K. Singhi, Christine M. Lovly",
+    "minutes": 40,
+    "lede": "Stage, fitness, and tumor biology decide whether lung cancer is treated for cure or for control. Histology and drivers now split non-small-cell disease into different first treatments.",
+    "bedside": "A 63-year-old man who quit a 35-pack-year habit nine years ago is sent after a screening scan shows a 1.6-cm spiculated right-upper-lobe nodule and a 1.2-cm station 4R node. He still coughs each morning and calls it bronchitis. You arrange a core sample that can support histology, PD-L1 scoring, and a broad sequencing panel, and you hold the lobectomy discussion until mediastinal status and lung reserve are known. His FEV1 is 1.6 L. The useful question is not only what cell type this is, but which combination of stage, operability, and a targetable alteration is actually in front of you.",
+    "anchors": [
+      "2020: over 2.2 million diagnoses and about 1.8 million deaths worldwide.",
+      "United States 2024: about 235,000 diagnoses and more than 125,000 deaths.",
+      "Smoking confers at least a 10-fold risk and about two-thirds of global deaths.",
+      "About 65 percent of new United States cases are in former or never smokers.",
+      "USPSTF 2021 LDCT: ages 50–80, at least 20 pack-years, current smoker or quit within 15 years.",
+      "NLST: LDCT cut lung-cancer mortality about 20 percent versus chest radiography; number needed to screen 320.",
+      "Eighth-edition TNM is used for NSCLC; SCLC also keeps the limited versus extensive split.",
+      "Nearly 90 percent of SCLC tumors carry TP53 and RB1 mutations.",
+      "EGFR and ALK-driven metastatic disease is treated with a kinase inhibitor even when PD-L1 is high."
+    ],
+    "ideas": [
+      {
+        "term": "Driver oncogene",
+        "gloss": "A gain-of-function mutation or rearrangement that both starts and maintains the tumor. In nonsquamous lung cancer it is often a better first target than chemotherapy or immunotherapy."
+      },
+      {
+        "term": "Limited-stage SCLC",
+        "gloss": "Disease confined to one hemithorax and coverable by a tolerable radiation port. Contralateral supraclavicular nodes, recurrent laryngeal nerve involvement, and superior vena cava obstruction can still be limited stage."
+      },
+      {
+        "term": "Extensive-stage SCLC",
+        "gloss": "Overt metastases, or intrathoracic disease such as tamponade, a malignant effusion, or bilateral lung involvement that cannot sit safely in one radiation port."
+      },
+      {
+        "term": "Tumor proportion score",
+        "gloss": "The share of tumor cells staining for PD-L1. In metastatic NSCLC a score of at least 50 percent can support immunotherapy alone when no driver is present."
+      },
+      {
+        "term": "Ground-glass opacity",
+        "gloss": "A hazy nodule that may represent atypical adenomatous hyperplasia, adenocarcinoma in situ, or minimally invasive adenocarcinoma rather than a solid invasive cancer."
+      },
+      {
+        "term": "Sensitive versus resistant relapse",
+        "gloss": "In SCLC, relapse more than 3 months after first therapy is called sensitive. Relapse inside 3 months is resistant and has a worse outlook."
+      },
+      {
+        "term": "Masaoka stage",
+        "gloss": "A surgical-pathologic system for thymic tumors based on capsule invasion and spread to pleura, pericardium, or distant sites, used alongside the WHO histologic types."
+      }
+    ],
+    "path": [
+      {
+        "id": "risk",
+        "kicker": "Risk",
+        "title": "Who develops lung cancer",
+        "body": "Lung cancer remains the leading cancer death in American men and women. In 2020 more than 2.2 million people were diagnosed worldwide and about 1.8 million died. Lifetime risk is about 1 in 16 for men and 1 in 17 for women. Disease is uncommon before 40 and rises until about 80. Since 2006 incidence has fallen faster in men than in women, yet African Americans have the highest age-adjusted rates. Below age 50, mortality is more than 25 percent higher in African-American women than in white women, and African-American patients are less likely to receive definitive surgery or to survive 5 years. Smoking raises risk at least tenfold and still explains about two-thirds of deaths worldwide, but about 65 percent of new United States cases are in former smokers or people who smoked fewer than 100 cigarettes. One in five diagnosed women and one in 12 diagnosed men never smoked. Quitting before middle age avoids more than 90 percent of the tobacco-related risk. Stopping after diagnosis still improves survival and tolerance, although about 30 percent keep smoking. Bupropion and varenicline are the first-line cessation drugs discussed; clonidine and nortriptyline are second-line. Asbestos, arsenic, selected metals, mustard gas, radon, and prior chronic bronchitis, emphysema, or tuberculosis also raise risk.",
+        "points": [
+          "First-degree relatives of a person with lung cancer have a two- to threefold excess risk.",
+          "Inherited RB or TP53 mutations, loci at 5p15, 6p21, and 15q25, and rare germline EGFR T790M are susceptibility clues.",
+          "In one series of 7700 primary lung cancers, 14.9 percent carried a clinically significant germline variant, mostly in DNA-repair genes.",
+          "No molecular test yet selects people for more intense screening or for chemoprevention.",
+          "Environmental tobacco smoke raises risk about 20 to 30 percent, far less than the roughly 20-fold rise in continuing smokers."
+        ]
+      },
+      {
+        "id": "pathology",
+        "kicker": "Pathology",
+        "title": "Four epithelial types, and why squamous versus nonsquamous matters",
+        "body": "Primary lung cancers arise from bronchi, bronchioles, or alveoli. The major epithelial types are small-cell carcinoma, adenocarcinoma, squamous cell carcinoma, and large-cell carcinoma. The last three are grouped as non-small-cell lung cancer and, with small-cell carcinoma, account for about 90 percent of epithelial lung cancers. Large-cell tumors are under 10 percent. Small-cell carcinoma has scant cytoplasm, finely granular chromatin, inconspicuous nucleoli, and a high mitotic rate, and it expresses neuroendocrine markers such as CD56, synaptophysin, chromogranin, and INSM1. Adenocarcinoma shows glands or mucin and may be acinar, papillary, lepidic, solid, or micropapillary. Squamous tumors show keratin or intercellular bridges and cannot be separated from extrapulmonary squamous cancers by immunohistochemistry alone. Adenocarcinoma is now the most common United States subtype, especially in never smokers, former light smokers, women, and adults under 60. Squamous and small-cell carcinomas track more closely with tobacco. A diagnosis of non-small-cell carcinoma, not otherwise specified, is no longer acceptable when treatment depends on the split. One adenocarcinoma marker, TTF-1 or napsin-A, plus a squamous marker, p40 or p63, usually settles it if morphology is unclear. Solitary adenocarcinomas 3 cm or smaller with pure lepidic growth, or lepidic growth and invasion of 5 mm or less, are adenocarcinoma in situ or minimally invasive adenocarcinoma and have essentially 100 percent 5-year disease-free survival after complete resection.",
+        "points": [
+          "TTF-1 is positive in more than 70 percent of pulmonary adenocarcinomas but does not exclude a thyroid primary.",
+          "Napsin-A is reported in more than 90 percent of primary lung adenocarcinomas.",
+          "Typical profiles: adenocarcinoma TTF-1 and napsin-A positive; squamous both negative; small-cell TTF-1 positive and napsin-A negative.",
+          "Nonsquamous NSCLC, SCLC, and mesothelioma are often CK7 positive and CK20 negative; squamous tumors are often negative for both.",
+          "Mesothelioma markers include CK5/6, calretinin, and WT-1.",
+          "Lepidic-predominant invasive adenocarcinoma has a better outlook than solid or micropapillary patterns."
+        ]
+      },
+      {
+        "id": "drivers",
+        "kicker": "Biology",
+        "title": "Driver alterations that change the drug",
+        "body": "Adenocarcinoma has the richest catalogue of driver alterations: activating changes in EGFR, ERBB2/HER2, MET, KRAS, and BRAF, and rearrangements that turn on ALK, ROS1, RET, and NTRK. Most of these drivers sit in nonsquamous tumors. In North American series, EGFR mutations occur in about 10 to 15 percent of NSCLC, enriched in younger patients, light or never smokers, and adenocarcinoma. About 90 percent are exon 19 deletions or L858R. The chapter frequency table gives wider ranges: EGFR 10 to 35 percent, ALK rearrangements 3 to 7 percent, KRAS 15 to 25 percent, BRAF 1 to 3 percent, HER2 mutations 2 to 4 percent, MET amplification 2 to 4 percent, and RET, ROS1, and NTRK rearrangements about 1 to 2 percent each. Within adenocarcinomas, KRAS is mutated in about 25 percent and KRAS G12C in about 14 percent. MET exon 14 skipping, about 3 to 5 percent, and BRAF mutations, about 2 percent, occur in smokers and in both squamous and nonsquamous tumors. BRAF is most actionable at V600. Squamous cancers more often show FGFR1 amplification, DDR2 mutation, or PIK3CA mutation with PTEN loss. Nearly 90 percent of SCLC tumors have both TP53 and RB1 mutations. Allelic loss on 3p appears very early, including in histologically normal smoke-damaged epithelium.",
+        "points": [
+          "A driver is useful only if a matched drug exists; unknown alterations on a pie chart are not targets.",
+          "Test advanced NSCLC with a broad panel, not one gene at a time, and keep tissue for PD-L1.",
+          "Circulating tumor DNA can fill gaps when a biopsy is too small or unsafe.",
+          "Cancer stem cells are a hypothesis for relapse after a complete response; a precise human lung-cancer stem cell is not yet identified.",
+          "Germline pathogenic variants cluster in DNA-repair genes and do not yet change screening rules."
+        ]
+      },
+      {
+        "id": "screening",
+        "kicker": "Screening",
+        "title": "Low-dose CT, not a chest radiograph",
+        "body": "Outcome tracks stage, but a screening test helps only if treating the cancers it finds reduces deaths. Older trials of chest radiography, with or without sputum cytology, did not cut lung-cancer mortality. Low-dose CT did. In the National Lung Screening Trial, adults aged 55 to 74 with at least 30 pack-years, still smoking or quit within 15 years, had three annual screens. A noncalcified nodule of at least 4 mm was positive. Of 53,454 participants, 39.1 percent in the CT arm and 16 percent in the radiograph arm had a positive screen, and more than 94 percent of positives were false. CT found more cancers and nearly twice the share of stage IA disease. Lung-cancer deaths fell from 309 to 247 per 100,000, about 20 percent, and all-cause mortality fell 6.7 percent. The number needed to screen was 320. NELSON, comparing CT with no screening in adults 50 to 75, reported a 10-year lung-cancer mortality hazard ratio of 0.74 in men. The 2021 preventive-services criteria are ages 50 to 80, at least 20 pack-years, and current smoking or cessation within 15 years. Use absolute numbers: about 4 fewer lung-cancer deaths and 5 fewer deaths from any cause per 1000, against 223 extra false alarms per 1000.",
+        "points": [
+          "Lead-time bias, length-time bias, and overdiagnosis can make screening look helpful when it is not.",
+          "False positives lead to serial CT, needle biopsy, or resection, plus anxiety and cost.",
+          "A scan is estimated near 300 dollars before any downstream testing.",
+          "Nodules stable for more than 2 years, and dense central, popcorn, or bull's-eye calcification, favor a benign lesion.",
+          "Do not call a nodule cancer on PET alone. SUV above 2.5 is suspicious, but infection and granulomas are positive, and lesions under 8 mm, diabetes, and slow tumors can be negative."
+        ]
+      },
+      {
+        "id": "presentation",
+        "kicker": "Presentation",
+        "title": "Local growth, metastases, and paraneoplastic traps",
+        "body": "More than half of patients already have locally advanced or metastatic disease. Chronic cough, hemoptysis, or a nonresolving pneumonia in a smoker or former smoker aged 40 or older needs workup even if the chest radiograph is normal. Central tumors cause cough, bleeding, wheeze, stridor, or postobstructive infection. Peripheral tumors cause pain, restriction, or cavitation. Regional growth can paralyze a vocal cord or hemidiaphragm, compress the esophagus, or produce Horner syndrome. A Pancoast tumor involves C8 and T1–T2, with ulnar arm pain and often destruction of the first or second rib. Superior vena cava obstruction, tamponade, and lymphangitic spread are other thoracic patterns. At autopsy, extrathoracic metastases are found in more than half of squamous cancers, about 80 percent of adenocarcinomas and large-cell cancers, and more than 95 percent of SCLC. About one-third of patients present from distant disease. Adrenal deposits rarely cause insufficiency unless large. Paraneoplastic syndromes can mimic metastases and steer a curable patient toward palliation. Weight loss above 10 percent of body weight is a poor sign. Hypercalcemia from parathyroid hormone–related peptide is the common life-threatening metabolic complication and clusters with squamous histology. SIADH is treated first with fluid restriction, aiming to hold sodium above 128 mEq/L, and usually settles within 1 to 4 weeks of chemotherapy.",
+        "points": [
+          "If sodium does not improve after 3 to 4 days of real fluid restriction, measure atrial natriuretic peptide.",
+          "Tolvaptan can injure the liver and correct sodium too fast.",
+          "Ectopic ACTH from SCLC or a carcinoid causes hypokalemia more than cushingoid habitus; treat the tumor.",
+          "Clubbing occurs in about 30 percent, usually NSCLC. Hypertrophic osteoarthropathy occurs in 1 to 10 percent, usually adenocarcinoma.",
+          "Eaton-Lambert syndrome causes proximal weakness that improves with repetition; chemotherapy is first treatment.",
+          "Suggestive metastatic clues include nodes larger than 1 cm, liver span over 13 cm, and hematocrit under 40 percent in men or 35 percent in women."
+        ]
+      },
+      {
+        "id": "staging",
+        "kicker": "Staging",
+        "title": "TNM for NSCLC and two systems for SCLC",
+        "body": "Staging asks where the tumor is and whether the patient can tolerate treatment. NSCLC uses the eighth-edition TNM system, in use since 2018. T1 is 3 cm or smaller, split at 1 and 2 cm. T2 runs from just over 3 cm to 5 cm, or involves the main bronchus, visceral pleura, or partial atelectasis. T3 is larger than 5 cm up to 7 cm, invades chest wall, pericardium, or phrenic nerve, or has a same-lobe satellite. T4 is larger than 7 cm or invades mediastinum, heart, great vessels, airway, esophagus, or spine, or has a nodule in another ipsilateral lobe. N1 is ipsilateral hilar or intrapulmonary, N2 is ipsilateral mediastinal or subcarinal, and N3 is contralateral mediastinal or hilar, or any scalene or supraclavicular node. M1a covers a malignant pleural or pericardial effusion, pleural nodules, or a contralateral lung nodule. M1b is a single extrathoracic metastasis and M1c is more than one. About 15 percent of patients have localized disease, about a quarter have regional disease, and half present with metastases. SCLC is staged both with TNM and with the limited-versus-extensive Veterans Administration system. Sixty to 70 percent already have extensive disease. PET-CT and brain MRI are recommended; MRI finds brain metastases in about 10 percent of patients who have no neurologic symptoms.",
+        "points": [
+          "T1N0 is stage IA, but T1N1 is IIB. T2bN0 is IIA. T3N0 is IIB. Any M1a or M1b is IVA, and M1c is IVB.",
+          "PET-CT improves staging but never replaces biopsy. False negatives include lesions under 8 mm and carcinoid or slow adenocarcinoma.",
+          "One-quarter to one-half of NSCLC already has mediastinal nodal disease. Sample enlarged or PET-positive nodes and central or large tumors.",
+          "A core from the most distant suspected site both proves cancer and sets the stage.",
+          "Pneumonectomy generally needs FEV1 above 2 L or 80 percent predicted; lobectomy needs FEV1 above 1.5 L. VO2max below 15 mL/kg/min raises postoperative risk.",
+          "Infarction within 3 months contraindicates thoracic surgery. FEV1 under 1 L, resting PCO2 above 45 mmHg, DLCO under 40 percent, and severe pulmonary hypertension are other major barriers."
+        ]
+      },
+      {
+        "id": "early-nsclc",
+        "kicker": "Early NSCLC",
+        "title": "Resect stages I and II, then add systemic therapy selectively",
+        "body": "Cancer found only in sputum or washings, with a normal chest image, has to be localized. Careful bronchoscopy finds more than 90 percent, and resection beats no treatment. A later second primary occurs at about 5 percent per patient per year. A solitary nodule is a circumscribed density, usually 1 to 6 cm, inside aerated lung. Risk rises with size, age, heavier smoking, recent cessation, and a spiculated edge. Stability beyond 2 years and a few calcification patterns are the radiographic signs of a benign lesion. Low-probability nodules are followed with serial CT. Hazy ground-glass lesions may be atypical adenomatous hyperplasia, adenocarcinoma in situ, or minimally invasive adenocarcinoma. Fit patients with clinical stage I or II NSCLC should have an anatomic resection by a thoracic surgeon. Lobectomy controls stage I disease better than a wedge. A wedge or segment is reasonable for a small peripheral tumor when reserve is poor. Pneumonectomy is reserved for central tumors and excellent reserve. Sample mediastinal stations 2R, 4R, 7, 10R, and 11R on the right, and 5, 6, 7, 10L, and 11L on the left. Postoperative radiation has no role after a margin-negative stage I or II resection. Patients who cannot have surgery may receive stereotactic radiation for a nodule up to 5 cm, with local control above 90 percent in uncontrolled series.",
+        "points": [
+          "The LACE meta-analysis found a 5.4 percent gain in 5-year survival with cisplatin-based adjuvant chemotherapy, concentrated in stage II and III.",
+          "Adjuvant chemotherapy worsened survival in stage IA and in patients with performance status 2. Stage IB benefit is modest and most plausible at 4 cm or larger.",
+          "Start adjuvant chemotherapy 6 to 12 weeks after recovery and stop at four cycles. Carboplatin can replace cisplatin for poor renal function, neuropathy, or hearing loss.",
+          "Osimertinib for 3 years is approved after resection of stage IB–IIIA disease with an exon 19 deletion or L858R. Alectinib for 2 years improved disease-free survival in ALK-positive IB–IIIA disease.",
+          "After chemotherapy, about a year of atezolizumab or pembrolizumab is an adjuvant option. Neoadjuvant nivolumab plus chemotherapy, and perioperative pembrolizumab, are options in resectable IB–IIIB disease.",
+          "After resection, chest CT is recommended every 3 to 6 months for 3 years, then every 6 months for 2 years, then yearly. Most recurrences and second primaries appear within 18 to 24 months."
+        ]
+      },
+      {
+        "id": "stage-iii",
+        "kicker": "Stage III",
+        "title": "Separate resectable N2 disease from bulky unresectable disease",
+        "body": "Stage III is too mixed for one plan. The split is whether mediastinal nodes are absent, nonbulky, or bulky, and whether a complete resection is realistic. Bulky N2 usually means a node larger than 2 to 3 cm in short axis, a cluster of nodes, extracapsular spread, or more than two stations. Microscopic N2 found only after a resection planned as stage I or II is treated with adjuvant chemotherapy; radiation is added for a close or positive margin. Selected T3 or T4 tumors without N2 disease can still be resected if a complete clearance is likely. Surgery is contraindicated for T4N2 disease or when an incomplete resection is inevitable. Those patients, and patients with bulky unresectable nodes, receive concurrent chemoradiation and then a year of durvalumab. Concurrent treatment survives better than sequential treatment but causes more esophagitis and neutropenia. An intergroup trial found no survival gain from adding surgery after chemoradiation, and pneumonectomy looked harmful. Lobectomy can still be reasonable for carefully chosen nonbulky N2 disease. Routine postoperative radiation after a complete stage III resection did not improve disease-free survival and added heart and lung toxicity. A Pancoast tumor without N2 disease is treated with preoperative chemotherapy or chemoradiation and resection. An R0 resection has been linked to 5-year survival above 50 percent.",
+        "points": [
+          "Relative barriers to curative resection include extrathoracic metastases, malignant effusion, tamponade, contralateral lung nodules, supraclavicular or contralateral mediastinal nodes, and involvement of the main pulmonary artery.",
+          "Vocal-cord paralysis and, usually, phrenic paralysis also argue against resection. Superior vena cava obstruction and a tumor within 2 cm of the carina may still be treated with chemoradiation.",
+          "Confirm abnormal scans with tissue before declaring a patient unresectable.",
+          "NADIM II, enriched for N2 disease, reported pathologic complete response in roughly 36 to 42 percent with chemoimmunotherapy versus 0 to 10 percent with chemotherapy.",
+          "Stage III choices depend on T, N, the chance of an R0 resection, and fitness. There is no single standard for every IIIA tumor."
+        ]
+      },
+      {
+        "id": "metastatic-nsclc",
+        "kicker": "Metastatic NSCLC",
+        "title": "Match the driver first, then PD-L1 and histology",
+        "body": "About 40 percent of NSCLC is metastatic at diagnosis. Relapse after earlier-stage disease has a better outlook than metastases present from the start. Systemic therapy improves symptoms and survival when performance status allows, and early palliative care added a survival gain as well as better quality of life. Advanced disease needs broad molecular testing and a PD-L1 score. A matched driver is treated with a kinase inhibitor even if PD-L1 is high. Osimertinib is preferred for exon 19 deletions and L858R. Exon 20 insertions are treated with platinum chemotherapy plus amivantamab, not those older EGFR inhibitors. HER2 mutations, often exon 20 insertions, can be treated later with trastuzumab deruxtecan. ALK fusions are treated first with alectinib, brigatinib, or lorlatinib rather than crizotinib. ROS1 fusions can receive crizotinib, entrectinib, or repotrectinib. RET fusions respond to selpercatinib or pralsetinib, and rare NTRK fusions to entrectinib or larotrectinib. Sotorasib and adagrasib are later-line options for KRAS G12C. BRAF V600 disease gets combined BRAF and MEK inhibition. MET exon 14 skipping responds to capmatinib or tepotinib, often with edema. Without a driver, PD-L1 of at least 50 percent can be treated with pembrolizumab or atezolizumab alone. Below that, add histology-selected chemotherapy. Pemetrexed fits nonsquamous tumors; gemcitabine was the better platinum partner for squamous cancers.",
+        "points": [
+          "In KEYNOTE-024, pembrolizumab for PD-L1 of at least 50 percent gave median overall survival of 30.0 months versus 14.2 months with platinum chemotherapy.",
+          "Docetaxel is the traditional second cytotoxic line. Adding ramucirumab improved survival and, unlike bevacizumab, was usable in both squamous and nonsquamous disease.",
+          "Squamous cancers express more thymidylate synthase, which helps explain poor pemetrexed activity.",
+          "Lorlatinib can cause hyperlipidemia, weight gain, and cognitive effects. Entrectinib and repotrectinib penetrate the CNS better than older ROS1 drugs.",
+          "Response rates near 37 to 42 percent for the KRAS G12C inhibitors are not the same as the durable control seen with some fusion inhibitors."
+        ]
+      },
+      {
+        "id": "sclc",
+        "kicker": "SCLC",
+        "title": "Chemotherapy, radiation ports, and a narrow role for surgery",
+        "body": "Small-cell lung cancer disseminates early, responds to first chemotherapy, and usually relapses. Surgery is not routine because limited-stage disease still hides micrometastases. The exception is clinical stage I after a negative distant workup and invasive mediastinal staging: resect, then give platinum-based chemotherapy. Limited-stage disease gets four cycles of concurrent cisplatin and etoposide plus thoracic radiation, ideally by the second cycle. Concurrent treatment beats sequential treatment but causes more esophagitis and marrow toxicity. Twice-daily 1.5-Gy fractions improved survival with more grade 3 esophagitis and lung injury. Radiation adds about 5 percent to 3-year survival, but 5-year survival is still only about 29 to 34 percent. Extensive-stage disease is treated with platinum and etoposide plus atezolizumab or durvalumab. Response rates reach about 80 percent, yet median survival is 12 to 20 months for limited disease and about 12 months for extensive disease. Relapse inside 3 months is resistant; later relapse is sensitive and more likely to benefit from another drug. Topotecan and lurbinectedin are approved second-line agents. Lurbinectedin gave a 35 percent response rate and 3.5-month median progression-free survival. Tarlatamab, a DLL3 and CD3 engager, produced a 40 percent response rate in previously treated patients. Prophylactic cranial irradiation helped survival in older limited-stage trials done before routine MRI. In extensive disease it cut brain metastases without an overall-survival gain.",
+        "points": [
+          "SCLC found only after a resection still receives standard platinum-based chemotherapy.",
+          "Malignant effusion, tamponade, and bilateral lung involvement are usually extensive because one safe port cannot cover them.",
+          "Consolidation thoracic radiation showed a survival benefit in extensive disease before immunotherapy and is hard to apply unchanged today.",
+          "Spinal cord compression needs urgent imaging and either surgical or radiation palliation.",
+          "Leptomeningeal disease requires MRI of the whole neuraxis and cerebrospinal fluid sampling, repeated if the first tap is negative. No therapy is approved specifically for it.",
+          "Other low-activity second-line drugs include irinotecan, taxanes, vinorelbine, oral etoposide, and gemcitabine."
+        ]
+      },
+      {
+        "id": "thymus",
+        "kicker": "Thymus",
+        "title": "Thymoma and thymic carcinoma",
+        "body": "Thymic tumors are 0.5 to 1.5 percent of United States malignancies, more common in Asia, and peak in the fifth decade, without a sex difference or a known risk factor. Most lie in the anterior mediastinum, and about 40 percent are incidental. Pain, dyspnea, cough, or superior vena cava syndrome reflects local compression. Myasthenia gravis, pure red-cell aplasia, and hypogammaglobulinemia are the classic paraneoplastic syndromes. Beta-HCG and alpha-fetoprotein help exclude a germ-cell tumor. CT judges resectability, MRI clarifies invasion, and PET is more useful for carcinoma than for thymoma. A core biopsy is standard. Masaoka I is encapsulated. Stage II crosses the capsule or nearby tissue but not pericardium, lung, or great vessels. Stage III invades neighboring organs. IVA is pleural or pericardial spread, and IVB is distant. WHO types A, AB, and B1 are better differentiated, B2 and B3 are intermediate, and type C is thymic carcinoma. Surgery is the treatment for Masaoka I and II. Resectable stage III or IV disease may get neoadjuvant chemotherapy. Completely resected stage I disease often needs nothing more. Postoperative radiation is considered for capsule breach, positive margins, B3 or C histology, and some locally advanced tumors. Thymoma chemotherapy is cisplatin, doxorubicin, and cyclophosphamide. Thymic carcinoma is often treated with carboplatin and paclitaxel. Later-line choices rest on small studies.",
+        "points": [
+          "Do not start resection of an anterior mediastinal mass without a histologic diagnosis and a germ-cell marker check when appropriate.",
+          "Myasthenia, cytopenias, and low immunoglobulins can be the presenting illness.",
+          "Surgery for stage III and IV is controversial and is limited to disease that can be cleared.",
+          "Radiation can palliate compression even when cure is not the goal.",
+          "A multidisciplinary review is appropriate because these tumors are rare."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "NSCLC stage group and the first treatment fork",
+        "caption": "Use the eighth-edition group to decide whether surgery, radiation, or systemic therapy leads.",
+        "columns": [
+          "Group",
+          "Pattern that usually lands here",
+          "Opening plan in a fit patient"
+        ],
+        "rows": [
+          [
+            "IA",
+            "T1 N0",
+            "Resect. Adjuvant cisplatin can worsen stage IA."
+          ],
+          [
+            "IB",
+            "T2a N0",
+            "Resect. Consider adjuvant therapy if the tumor is at least 4 cm, and osimertinib if a common EGFR mutation is present."
+          ],
+          [
+            "II",
+            "T2b N0 or T1–T2 N1",
+            "Resect, then cisplatin-based chemotherapy. Add a matched inhibitor or immunotherapy when the trial criteria fit."
+          ],
+          [
+            "IIIA, removable",
+            "Selected T3–T4 N0–1 or nonbulky N2",
+            "Surgery with perioperative systemic therapy, or resection followed by chemotherapy, if an R0 lobectomy is realistic."
+          ],
+          [
+            "IIIA bulky or IIIB–C",
+            "Bulky or multistation N2, N3, or unresectable T4 N2",
+            "Concurrent chemoradiation, then a year of durvalumab."
+          ],
+          [
+            "IVA–IVB",
+            "M1a, M1b, or M1c",
+            "Biopsy the farthest site, then a driver drug, immunotherapy, or chemoimmunotherapy."
+          ]
+        ]
+      },
+      {
+        "title": "SCLC extent and first therapy",
+        "caption": "Keep both the radiation-port definition and TNM, because stage I is the surgical exception.",
+        "columns": [
+          "Extent",
+          "What counts",
+          "Preferred first treatment"
+        ],
+        "rows": [
+          [
+            "Clinical stage I",
+            "A rare TNM stage I tumor after negative distant and invasive mediastinal staging",
+            "Resection, then platinum-based adjuvant chemotherapy."
+          ],
+          [
+            "Limited",
+            "Confined to one hemithorax inside a tolerable port, which may include contralateral supraclavicular nodes or superior vena cava obstruction",
+            "Four cycles of cisplatin-etoposide with concurrent thoracic radiation, ideally by cycle two."
+          ],
+          [
+            "Extensive",
+            "Metastases, or effusion, tamponade, or both lungs that cannot share one port",
+            "Platinum-etoposide plus atezolizumab or durvalumab."
+          ],
+          [
+            "Sensitive relapse",
+            "Progression more than 3 months after first therapy",
+            "Topotecan or lurbinectedin; retreatment is more useful than in resistant disease."
+          ],
+          [
+            "Resistant relapse",
+            "Progression within 3 months",
+            "Expect little benefit from the same drugs. Clinical trials and DLL3-directed therapy are the active questions."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating a PET-avid node or adrenal mass as cancer without a biopsy.",
+      "Giving single-agent immunotherapy to EGFR- or ALK-positive disease because PD-L1 is high.",
+      "Ordering adjuvant cisplatin for resected stage IA disease or for a patient with performance status 2.",
+      "Using chest radiography as a screening test that reduces mortality.",
+      "Calling every SCLC extensive and missing a clinical stage I tumor that should be resected.",
+      "Declaring a malignant effusion, contralateral nodule, or tumor within 2 cm of the carina automatically untreatable.",
+      "Ignoring FEV1, DLCO, carbon dioxide retention, and a recent infarction before promising a pneumonectomy."
+    ],
+    "questions": [
+      {
+        "q": "A 58-year-old woman who never smoked has metastatic lung adenocarcinoma. PD-L1 is expressed on 80 percent of tumor cells, and sequencing shows an EGFR exon 19 deletion. What is the most appropriate first systemic therapy?",
+        "choices": [
+          "Osimertinib",
+          "Pembrolizumab alone",
+          "Cisplatin plus gemcitabine",
+          "Docetaxel plus ramucirumab"
+        ],
+        "answer": 0,
+        "why": "A sensitizing EGFR mutation outranks the PD-L1 score. This chapter treats EGFR- and ALK-driven cancers with a kinase inhibitor even when PD-L1 is high, because those patients benefit more from targeted therapy than from immunotherapy. Osimertinib is the preferred EGFR inhibitor for exon 19 deletions and L858R. Gemcitabine is the platinum partner discussed for squamous histology, and docetaxel plus ramucirumab is a later-line cytotoxic option after platinum therapy."
+      },
+      {
+        "q": "A 52-year-old man currently smokes and has a 22-pack-year history. He has no symptoms, no hemoptysis, and no prior chest CT. Which screening statement matches this chapter?",
+        "choices": [
+          "He meets the 2021 preventive-services criteria for annual low-dose CT.",
+          "He should be screened with a chest radiograph because older trials used that test.",
+          "He is ineligible until age 55 and 30 pack-years, the NLST entry rule.",
+          "A positive low-dose CT nodule of 5 mm should be resected without further imaging."
+        ],
+        "answer": 0,
+        "why": "The 2021 criteria lowered the bar to ages 50 to 80 and at least 20 pack-years in people who still smoke or quit within 15 years. The older NLST window, 55 to 74 years and 30 pack-years, is historical evidence, not the updated eligibility rule given here. Chest radiography did not reduce lung-cancer mortality. A small positive nodule is usually followed or sampled, not automatically resected, because most positive screens are false."
+      },
+      {
+        "q": "After a full negative distant workup and invasive mediastinal staging, a patient has clinical stage I small-cell lung cancer and adequate lung function. What does this chapter recommend?",
+        "choices": [
+          "Resection followed by platinum-based chemotherapy",
+          "Concurrent chemoradiation without considering surgery",
+          "Prophylactic cranial irradiation as the first intervention",
+          "Atezolizumab plus platinum-etoposide and no local therapy"
+        ],
+        "answer": 0,
+        "why": "Surgery is not routine in SCLC, but clinical stage I is the exception once distant disease and mediastinal nodes are excluded. Resection is preferred, then platinum-based adjuvant chemotherapy. Chemoimmunotherapy is the extensive-stage regimen. Prophylactic cranial irradiation is considered after a response, not as the first step in operable stage I disease."
+      },
+      {
+        "q": "A fit patient has a completely resected 2.2-cm node-negative lung adenocarcinoma, margins negative, and no driver alteration reported. Which adjuvant statement is correct?",
+        "choices": [
+          "Cisplatin-based chemotherapy is more likely to harm than help at stage IA.",
+          "Postoperative radiation is mandatory because the tumor was larger than 2 cm.",
+          "Every resected adenocarcinoma should receive 3 years of osimertinib.",
+          "Adjuvant chemotherapy should be delayed until the first surveillance scan shows growth."
+        ],
+        "answer": 0,
+        "why": "In the LACE analysis, adjuvant cisplatin-based chemotherapy improved 5-year survival overall, but survival was worse in stage IA. Benefit clustered in stage II and III, with only a modest gain in stage IB, especially at 4 cm or larger. Margin-negative stage I disease does not get routine postoperative radiation. Osimertinib requires a common EGFR mutation and was studied from stage IB upward, not for an unselected stage IA tumor."
+      }
+    ],
+    "diagrams": [
+      "tnm",
+      "svc"
+    ],
+    "seeAlso": [
+      "085",
+      "089",
+      "098",
+      "074"
+    ]
+  },
+  {
+    "id": "084",
+    "number": 84,
+    "title": "Breast Cancer",
+    "section": "neoplastic",
+    "author": "Nancy E. Davidson",
+    "minutes": 32,
+    "lede": "Breast cancer treatment follows receptor biology as much as anatomic stage. In situ disease, early invasive disease, and metastases are different decisions, not one ladder.",
+    "bedside": "A 54-year-old premenopausal woman is recalled for clustered calcifications. Core biopsy shows estrogen-receptor-positive ductal carcinoma in situ and a 6-mm invasive ductal carcinoma that is strongly hormone-receptor positive and HER2 negative. The axilla feels normal. She asks whether the breast can be saved, whether chemotherapy is required, and whether a gene-expression assay would change that answer. You tell her the receptors, the node status after sentinel biopsy, and her menopausal state will set the systemic plan, while the size and margins will set the local one. Nothing about the calcifications alone decides chemotherapy.",
+    "anchors": [
+      "United States 2024: about 310,000 invasive cases in women, more than 56,000 ductal carcinoma in situ, and about 42,250 deaths.",
+      "About 2,800 men will be diagnosed and 530 will die in the same year. Five-year relative survival is 91 percent.",
+      "Median age at diagnosis is 63. About 70 percent of cases occur at age 55 or older.",
+      "BRCA1 or BRCA2 mutations confer a 50 to 80 percent risk of invasive breast cancer by age 80.",
+      "A tumor is hormone-receptor positive at 1 percent or greater staining.",
+      "Stages I and II are early, stage III is locally advanced, and stage IV is metastatic.",
+      "About 20 to 25 percent of patients treated for early disease later develop metastases.",
+      "Untreated ductal carcinoma in situ carries about a 30 percent risk of later ipsilateral invasive cancer."
+    ],
+    "ideas": [
+      {
+        "term": "Luminal A versus luminal B",
+        "gloss": "Both express estrogen receptor and can respond to endocrine therapy. Luminal B has lower progesterone-receptor expression or higher proliferation and a worse outlook."
+      },
+      {
+        "term": "Triple-negative breast cancer",
+        "gloss": "Disease lacking estrogen receptor, progesterone receptor, and HER2. It is managed with chemotherapy, and pembrolizumab is the checkpoint inhibitor used in early-stage disease."
+      },
+      {
+        "term": "Pathologic complete response",
+        "gloss": "No residual invasive cancer after preoperative therapy. It marks a better individual outcome, even though neoadjuvant and adjuvant strategies have not differed in overall survival."
+      },
+      {
+        "term": "Genomic assay",
+        "gloss": "A tumor expression test, such as a 21-gene or 70-gene assay, used to spare chemotherapy in many hormone-receptor-positive cancers with zero to three positive nodes."
+      },
+      {
+        "term": "HER2-low",
+        "gloss": "Immunohistochemistry 1+, or 2+ without gene amplification. These tumors can respond to trastuzumab deruxtecan even though they were not treated with adjuvant HER2 antibodies."
+      },
+      {
+        "term": "ESR1 mutation",
+        "gloss": "An estrogen-receptor mutation enriched after aromatase-inhibitor exposure. It can make a patient a candidate for the oral degrader elacestrant if a CDK4/6 inhibitor was also used."
+      }
+    ],
+    "path": [
+      {
+        "id": "risk-screen",
+        "kicker": "Risk",
+        "title": "Risk, prevention, and who to screen",
+        "body": "Female sex and age dominate risk. About 70 percent of United States cases are diagnosed at 55 or older, at a median age of 63. Incidence is highest in non-Hispanic white women, but mortality is highest in non-Hispanic Black women. Early menarche, late menopause, late first birth, combined hormone replacement, and current oral contraceptives increase risk through longer estrogen exposure. Postmenopausal obesity and alcohol do too. Atypical hyperplasia raises later invasive risk about four- to fivefold, and lobular carcinoma in situ raises it 7- to 12-fold. Only about 20 percent of patients have a family history, but one affected first-degree relative doubles risk. BRCA1 and BRCA2 mutations account for most of the 5 to 10 percent of cases tied to high-penetrance genes and confer a 50 to 80 percent chance of invasive breast cancer by age 80, plus about a 30 percent chance of ovarian cancer. Prophylactic mastectomy lowers risk by about 90 percent, and premenopausal oophorectomy lowers breast-cancer incidence by about 50 percent in carriers. Tamoxifen is the chemoprevention drug for higher-risk women, including age 60 or older, lobular carcinoma in situ, or a 5-year risk of at least 1.67 percent. Raloxifene is a postmenopausal alternative with fewer uterine cancers. Exemestane or anastrozole cuts incidence about in half in postmenopausal women at moderate to high risk.",
+        "points": [
+          "Screening mammography reduced breast-cancer mortality about 20 to 25 percent in women 50 and older, without lowering overall mortality.",
+          "Most guidance supports mammography every 1 to 3 years from 50 to 70, and many also screen from 40 to 50. Benefit is limited once life expectancy is under 10 years.",
+          "Breast self-examination did not help in randomized trials. Clinical examination every 2 years reduced advanced-stage diagnoses in an Indian trial.",
+          "MRI is considered when lifetime risk is at least 20 percent, including BRCA carriers. A negative multicancer blood test does not replace mammography.",
+          "Panel testing belongs after counseling, not in the general population. Variants of unknown significance are a common source of confusion.",
+          "Lifestyle measures are a normal weight, less alcohol, less combined hormone therapy, and exercise. A low-fat diet had an uncertain effect, and GLP-1 drugs have not been studied."
+        ]
+      },
+      {
+        "id": "biology",
+        "kicker": "Biology",
+        "title": "Subtypes that choose the drug",
+        "body": "Invasive breast cancer is several diseases. Most tumors are ductal. About 10 to 15 percent are lobular, usually estrogen-receptor positive and HER2 negative, and marked by loss of E-cadherin. Lobular cancers favor serosal surfaces, ovaries, and the gastrointestinal tract, so a late recurrence can look like another primary. Mucinous and pure medullary cancers can do well with local therapy alone. Metaplastic tumors are treated along ductal lines, with attention to squamous or sarcomatoid features. Luminal A and B both express estrogen receptor. Luminal B has less progesterone receptor or more proliferation, often read by Ki-67, and a poorer course. The HER2 group overexpresses HER2 and is the group that benefits from HER2-directed therapy. Basal-like tumors usually lack estrogen receptor, progesterone receptor, and HER2 and are managed as triple-negative disease, with chemotherapy and immunotherapy. Triple-negative cancer itself has further subtypes that may matter once disease is metastatic. A positive hormone receptor means at least 1 percent of cells stain. Early estrogen-receptor-positive tumors are often sent for one genomic assay, not several. The assays named for this use are Oncotype Dx, MammaPrint, ProSigna, EndoPredict, and Breast Cancer Index. They estimate prognosis and can identify patients with zero to three positive nodes who will not benefit from chemotherapy added to endocrine therapy. Broader sequencing is usually saved for metastatic tissue.",
+        "points": [
+          "Order one genomic assay. The tests do not measure the same thing and have not been compared head to head.",
+          "Clinical, pathologic, and post-treatment stages use the c, p, and y prefixes. Biomarkers and the 21-gene assay now inform anatomic stage.",
+          "Asymptomatic early disease needs history, examination, and breast imaging, not a metastatic survey.",
+          "Image both breasts. Up to 3 percent of new diagnoses have unsuspected contralateral disease.",
+          "MRI after diagnosis finds more disease but can push patients toward mastectomy without a proven outcome gain.",
+          "Stage I five-year relative survival exceeds 99 percent in the racial and ethnic groups tabulated in this chapter."
+        ]
+      },
+      {
+        "id": "in-situ",
+        "kicker": "In situ",
+        "title": "DCIS is a local lesion; LCIS is a risk marker",
+        "body": "Screening increased the diagnosis of both ductal and lobular carcinoma in situ, and they are not managed alike. Ductal carcinoma in situ stays inside the duct, without invasion through the basement membrane. Left untreated, it carries about a 30 percent risk of a later invasive cancer in the same breast. Treatment is excision to negative margins, which also proves that no invasion was missed. Axillary surgery is not routine. Radiation to the remaining breast, and endocrine therapy when the lesion expresses estrogen receptor, reduce recurrence in that breast and the chance of a contralateral primary. Extensive disease may need mastectomy. A very small burden can sometimes be excised and then followed with mammography. Lobular carcinoma in situ is usually an incidental finding. It is a marker of risk in either breast, not a target confined to the biopsy site. About 25 to 30 percent of women with this finding later develop invasive cancer, and either breast may be involved. The plan is ongoing screening and a discussion of tamoxifen or an aromatase inhibitor. Bilateral prophylactic mastectomy is sometimes chosen, but it should be limited to women with additional risk or strong preference. Treating lobular carcinoma in situ with the ipsilateral radiation plan used for ductal carcinoma in situ misses the bilateral nature of the risk.",
+        "points": [
+          "Do not stage the axilla for pure ductal carcinoma in situ.",
+          "Endocrine prevention for in situ disease requires estrogen-receptor expression in ductal carcinoma in situ.",
+          "The 7- to 12-fold risk increase quoted for lobular carcinoma in situ is not the same number as the 25 to 30 percent who later develop invasion.",
+          "A core biopsy said to show only in situ disease must be adequate to exclude invasion before axillary surgery is omitted.",
+          "Chemoprevention uptake is low even though the risk reduction is substantial."
+        ]
+      },
+      {
+        "id": "early",
+        "kicker": "Early stage",
+        "title": "Save the breast when you can, then tailor systemic therapy",
+        "body": "Six randomized trials found equal survival with breast conservation, meaning lumpectomy and usually breast radiation, and modified radical mastectomy. Conservation is a poor fit for patient preference against it, unacceptable cosmesis, multifocal disease, prior chest radiation, or a pregnancy that would delay radiation. Clinically negative axillae with small tumors are staged by sentinel biopsy. Full dissection of levels I and II is reserved for palpable nodes or heavy sentinel involvement. Older women with small favorable, hormone-receptor-positive tumors who will take endocrine therapy can sometimes skip sentinel biopsy, and women with a low sentinel burden who will receive radiation can skip dissection. Whole-breast schedules run from 5 days to 6 weeks. Radiation can be omitted after age 65 for low-risk estrogen-receptor-positive disease if endocrine therapy is taken. Postmastectomy radiation is used for large tumors and positive nodes, especially four or more, and is considered for one to three nodes or close margins. Endocrine therapy is the base for hormone-receptor-positive disease. Premenopausal women at low risk take tamoxifen for 5 to 10 years. Higher-risk premenopausal disease is treated with ovarian suppression plus tamoxifen or an aromatase inhibitor. Postmenopausal women do better with an aromatase inhibitor for 5 years, and some higher-risk patients continue toward 10 years. Chemotherapy is added when the burden or a genomic score says so, not by reflex.",
+        "points": [
+          "Neoadjuvant therapy is preferred for HER2-positive disease at least 2 cm or node positive, and for triple-negative disease at least 2 cm or node positive.",
+          "Node-negative HER2-positive tumors under 3 cm can receive weekly paclitaxel for 12 weeks plus a year of trastuzumab, with or without pertuzumab.",
+          "Residual invasive HER2-positive disease after neoadjuvant therapy switches to trastuzumab emtansine to finish a year. A pathologic complete response stays on trastuzumab, with or without pertuzumab.",
+          "Abemaciclib for 2 years or ribociclib for 3 years can follow chemotherapy in high-risk hormone-receptor-positive, HER2-negative disease. Two years of palbociclib did not help.",
+          "Olaparib for a year is considered after chemotherapy in high-risk, germline BRCA-mutated, HER2-negative disease.",
+          "Check ejection fraction before trastuzumab and during treatment. Pertuzumab often causes diarrhea that can be managed with loperamide."
+        ]
+      },
+      {
+        "id": "special",
+        "kicker": "Special cases",
+        "title": "Survivorship, pregnancy, bone, and male breast cancer",
+        "body": "After early-stage treatment, examine patients every 3 to 6 months for 3 years and then less often. Annual breast imaging is the only routine cancer test. Scans and blood work in a patient without symptoms or signs have not improved outcome. Endocrine adherence matters. Hot flashes may respond to venlafaxine or gabapentin. Aromatase-inhibitor joint pain may improve after a switch, following a 4- to 6-week washout, or with exercise, an anti-inflammatory drug, acupuncture, or duloxetine. Estrogen deprivation threatens bone. Zoledronate every 6 months for 3 years, or oral clodronate or ibandronate, can protect bone and, in meta-analysis, reduce recurrence, especially in bone. Breast surgery is safe in the second and third trimesters. Radiation waits until delivery. Doxorubicin and cyclophosphamide may be used in those trimesters; methotrexate and fluorouracil are avoided, and endocrine or targeted drugs wait until after birth. Premature menopause is uncommon under age 40 and common after 40. Pregnancy after treatment does not appear to raise recurrence. Women can pause tamoxifen after 18 to 24 months, carry a pregnancy, and then resume. Men usually undergo mastectomy for anatomic reasons, and up to 14 percent have a germline BRCA mutation. About 90 percent of male breast cancers express estrogen receptor. Tamoxifen is preferred. An aromatase inhibitor in a man requires concurrent ovarian-axis suppression with an LHRH agonist.",
+        "points": [
+          "Do not order surveillance body CT or tumor markers in an asymptomatic early-stage survivor.",
+          "Echocardiograms are not continued after trastuzumab if cardiac function stayed normal.",
+          "Avoid oral contraceptives and hormone-releasing devices in premenopausal survivors who need contraception.",
+          "Chemotherapy, endocrine therapy, and HER2 antibodies are not given during pregnancy.",
+          "Male adjuvant chemotherapy choices follow the pattern used for postmenopausal women."
+        ]
+      },
+      {
+        "id": "labc",
+        "kicker": "Locally advanced",
+        "title": "Downstage first, then resect",
+        "body": "About 10 percent of patients in the United States present with stage III disease, and the share is higher where resources are limited. The primary may be large, fixed to skin or chest wall, or accompanied by fixed axillary nodes, so a clean first operation is unrealistic. Inflammatory breast cancer is this group at its most urgent: rapid erythema, swelling, and tenderness that are often mistaken for mastitis. If antibiotics fail, biopsy the breast or skin. Tumor in dermal lymphatics supports the inflammatory diagnosis. As many as one-third of these patients already have detectable metastases, so stage them even when they feel well. Treatment starts with neoadjuvant systemic therapy chosen by receptors, the same biologic rules used in operable disease. The goal is to shrink the tumor enough for resection. Inflammatory cancers and other T4 lesions usually need mastectomy and axillary dissection. Breast conservation has had an unacceptably high local-regional recurrence in that setting. Postoperative radiation is standard. Chemotherapy, HER2 therapy, and endocrine therapy then continue according to the receptors and the amount of disease left at surgery. Locally advanced disease is still treated with curative intent when imaging shows no metastases, but the sequence is systemic therapy, then surgery, then radiation, rather than surgery first.",
+        "points": [
+          "Do not treat a nonresolving inflamed breast with repeated antibiotics and no biopsy.",
+          "Stage III disease gets a metastatic evaluation even if symptoms are absent.",
+          "Biomarker status still chooses the neoadjuvant regimen.",
+          "Breast conservation is generally not appropriate for inflammatory or other T4 presentations.",
+          "Residual disease after neoadjuvant therapy can change the postoperative drug, as it does in operable triple-negative and HER2-positive disease."
+        ]
+      },
+      {
+        "id": "metastatic-er",
+        "kicker": "Metastatic",
+        "title": "Endocrine therapy first when the receptor is alive",
+        "body": "About 20 to 25 percent of patients treated for early breast cancer later develop metastases. Hormone-receptor-positive disease can recur years to decades later. Triple-negative and estrogen-receptor-negative HER2-positive disease more often recurs within 3 to 7 years. De novo metastatic presentation is uncommon, and median survival is under 3 years. Rebiopsy a metastasis whenever possible. Estrogen receptor, progesterone receptor, and HER2 can change, and the new sample is also used for PD-L1, tumor mutational burden, PIK3CA, and ESR1. Metastatic disease is rarely cured. The aim is symptom control without needless toxicity, and changes of therapy wait for clear progression or unacceptable toxicity. Endocrine therapy is preferred for hormone-receptor-positive disease that is not in visceral crisis. For previously untreated postmenopausal disease, an aromatase inhibitor plus a CDK4/6 inhibitor is the usual start, with median progression-free survival about 2 years and median overall survival beyond 3 years. Premenopausal women add ovarian suppression. After an aromatase inhibitor, up to half of patients have an ESR1 mutation and may receive elacestrant if they also had a CDK4/6 inhibitor. Others receive fulvestrant, monthly by injection, often with a CDK4/6 inhibitor if they have not had one. Alpelisib plus fulvestrant is an option for PIK3CA-mutant disease. Capivasertib plus fulvestrant fits selected AKT-pathway alterations. Everolimus plus an aromatase inhibitor is an option when no such target is found.",
+        "points": [
+          "Each later endocrine switch roughly halves the chance and the duration of benefit.",
+          "Randomized trials do not show a survival gain from resecting the primary in de novo metastatic disease.",
+          "Add a bisphosphonate or denosumab for bone metastases to reduce pain, fracture, and the need for radiation.",
+          "Surgery is limited to an isolated local recurrence, a solitary brain metastasis, or stabilization of a threatened bone.",
+          "Alpelisib, capivasertib, and everolimus each have distinct toxicities and need laboratory monitoring."
+        ]
+      },
+      {
+        "id": "metastatic-chemo",
+        "kicker": "Metastatic",
+        "title": "When endocrine therapy fails, and when HER2 drives the cancer",
+        "body": "Chemotherapy is the backbone once hormone-receptor-positive, HER2-negative disease no longer responds to endocrine therapy, and it is first-line therapy for most metastatic triple-negative disease. Use one drug at a time unless the patient is in visceral crisis. Combinations shrink disease faster but do not improve survival over the same drugs given in sequence. Capecitabine is often first because it is oral. A harmful DPYD variant can make capecitabine or fluorouracil life-threatening, and some guidance recommends testing before either drug. Taxanes, anthracyclines, vinorelbine, gemcitabine, eribulin, ixabepilone, and platinum agents are other options. If triple-negative disease expresses PD-L1, paclitaxel plus pembrolizumab improved outcomes over a taxane alone. Sacituzumab govitecan is active in triple-negative disease and in endocrine-refractory, HER2-negative disease. Trastuzumab deruxtecan is active in HER2-low disease, scored 1+ or 2+ without amplification. Germline or somatic BRCA mutation is a reason to use olaparib or the second PARP inhibitor named taloparib in this chapter before committing to infusion therapy. Metastatic HER2-positive disease, defined as 3+ staining or amplification, starts with a taxane plus trastuzumab and pertuzumab. The taxane can stop once the disease is stable, and the antibodies continue. Trastuzumab deruxtecan is the preferred second line. HER2-positive cancers often reach the brain because systemic control is good and antibodies cross the blood-brain barrier poorly. Small-molecule inhibitors can still reach central nervous system disease.",
+        "points": [
+          "Apart from trastuzumab deruxtecan, HER2 drugs in this chapter benefit tumors that are 3+ or amplified, not merely HER2-low.",
+          "Margetuximab, lapatinib, neratinib, tucatinib, and trastuzumab emtansine are additional HER2 options after the first lines.",
+          "Do not assume the original HER2 score still holds. Rebiopsy before choosing a HER2-low or HER2-positive plan.",
+          "Long remissions occur, but metastatic HER2-positive disease is still treated as a chronic illness, not a guaranteed cure.",
+          "Palliative care sits alongside anticancer drugs from the diagnosis of metastases, not after the last line."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Early breast cancer: biology chooses the systemic drug",
+        "caption": "Start with receptors and stage, then add chemotherapy or a targeted drug only when the risk justifies it.",
+        "columns": [
+          "Profile",
+          "Typical early-stage systemic plan",
+          "Do not miss"
+        ],
+        "rows": [
+          [
+            "Hormone-receptor positive, HER2 negative, low burden",
+            "Endocrine therapy by menopausal status",
+            "A genomic assay may spare chemotherapy when nodes number zero to three."
+          ],
+          [
+            "Hormone-receptor positive, high risk",
+            "Endocrine therapy, often chemotherapy, then a CDK4/6 inhibitor in selected patients",
+            "Abemaciclib is given for 2 years or ribociclib for 3 years. Palbociclib for 2 years did not help."
+          ],
+          [
+            "HER2 positive, small and node negative",
+            "Weekly paclitaxel for 12 weeks and a year of trastuzumab",
+            "This de-escalated plan is for pathologic node-negative tumors under 3 cm."
+          ],
+          [
+            "HER2 positive, at least 2 or 3 cm or node positive",
+            "Neoadjuvant chemotherapy plus trastuzumab, with or without pertuzumab",
+            "No pathologic complete response: finish the year with trastuzumab emtansine."
+          ],
+          [
+            "Triple negative, larger or node positive",
+            "Neoadjuvant chemotherapy, often with pembrolizumab continued to a year",
+            "No pathologic complete response: consider capecitabine."
+          ],
+          [
+            "Germline BRCA, HER2 negative, high risk",
+            "Chemotherapy, then a year of olaparib",
+            "The PARP inhibitor is an adjunct, not a substitute for indicated chemotherapy."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating lobular carcinoma in situ as if only the biopsied breast needs excision and radiation.",
+      "Sending two genomic assays on the same early estrogen-receptor-positive tumor.",
+      "Starting an aromatase inhibitor alone in a premenopausal woman.",
+      "Giving trastuzumab without a baseline ejection fraction.",
+      "Assuming a metastasis still matches the original estrogen-receptor and HER2 results.",
+      "Using multiagent chemotherapy for ordinary metastatic disease instead of sequential single agents.",
+      "Resecting the primary in de novo metastatic disease in the hope of a survival gain."
+    ],
+    "questions": [
+      {
+        "q": "A postmenopausal woman has a 1.4-cm, node-negative, strongly estrogen-receptor-positive, HER2-negative cancer. A 21-gene assay returns a low-risk result. What is the appropriate systemic plan?",
+        "choices": [
+          "An aromatase inhibitor, without adjuvant chemotherapy",
+          "Tamoxifen plus doxorubicin and cyclophosphamide for every hormone-receptor-positive tumor",
+          "Trastuzumab for one year because the assay was low risk",
+          "Olaparib alone, without asking about BRCA status"
+        ],
+        "answer": 0,
+        "why": "Endocrine therapy is the foundation for hormone-receptor-positive disease. In postmenopausal women an aromatase inhibitor is more effective than tamoxifen. A low genomic score identifies many patients with zero to three positive nodes who do not benefit from added chemotherapy. Trastuzumab requires HER2-positive disease, and olaparib is for high-risk germline BRCA-mutated, HER2-negative disease after chemotherapy. Reflex anthracycline treatment ignores both the assay and the menopausal state."
+      },
+      {
+        "q": "Core biopsy of a 3.5-cm breast mass shows triple-negative invasive carcinoma, and a suspicious axillary node is positive. She is otherwise fit. Which sequence fits this chapter?",
+        "choices": [
+          "Neoadjuvant chemotherapy, with pembrolizumab considered, then surgery",
+          "Lumpectomy first, because all tumors under 5 cm should be resected before any drug",
+          "Tamoxifen for 5 years as the only systemic therapy",
+          "Trastuzumab and pertuzumab without chemotherapy"
+        ],
+        "answer": 0,
+        "why": "Triple-negative cancers at least 2 cm, or node-positive tumors, are considered for neoadjuvant chemotherapy, and pembrolizumab may be added and continued to complete a year. Surgery first is preferred for small, clinically node-negative tumors so that pathologic stage can refine the regimen. Endocrine therapy has no role without hormone-receptor expression. HER2 antibodies are for HER2-positive disease, not for a triple-negative cancer."
+      },
+      {
+        "q": "A woman with a prior early-stage, HER2-positive cancer develops biopsy-proven liver metastases that are estrogen-receptor positive and HER2 3+. She is starting first-line therapy for metastatic disease. What is the preferred initial regimen?",
+        "choices": [
+          "A taxane plus trastuzumab and pertuzumab",
+          "Trastuzumab deruxtecan as the mandatory first drug",
+          "Fulvestrant alone, because the metastasis is estrogen-receptor positive",
+          "Capecitabine plus pembrolizumab, because every metastasis is treated as triple negative"
+        ],
+        "answer": 0,
+        "why": "First-line therapy for metastatic HER2-positive disease is a taxane with pertuzumab and trastuzumab. The chemotherapy can stop after the disease stabilizes, while the antibodies continue. Trastuzumab deruxtecan is the preferred second line, not the opening regimen in this chapter. Endocrine therapy can be added because the tumor is hormone-receptor positive, but it does not replace HER2 antibodies. The HER2 3+ result is what makes this a HER2-positive plan."
+      },
+      {
+        "q": "An incidental biopsy shows lobular carcinoma in situ and no invasion. The patient has no other high-risk feature and wants to know the next step. What is the main recommendation?",
+        "choices": [
+          "Continued screening and a discussion of endocrine risk reduction",
+          "Ipsilateral radiation and sentinel-node biopsy, as for ductal carcinoma in situ",
+          "Bilateral mastectomy as the required standard",
+          "Adjuvant capecitabine for 6 months"
+        ],
+        "answer": 0,
+        "why": "Lobular carcinoma in situ marks risk in either breast. About 25 to 30 percent of women later develop invasive cancer, so screening continues and tamoxifen or an aromatase inhibitor is considered. It is not treated with the axillary operation used when invasion is suspected, and bilateral mastectomy is reserved for additional risk or strong patient concern. Capecitabine is a consideration after incomplete response to neoadjuvant chemotherapy, especially in triple-negative invasive disease, not for in situ lobular disease."
+      }
+    ],
+    "diagrams": [
+      "tnm",
+      "cancer-steps"
+    ],
+    "seeAlso": [
+      "083",
+      "085",
+      "098",
+      "113"
+    ]
+  },
+  {
+    "id": "085",
+    "number": 85,
+    "title": "Upper Gastrointestinal Tract Cancers",
+    "section": "neoplastic",
+    "author": "David Kelsen",
+    "minutes": 34,
+    "lede": "Esophageal, gastroesophageal-junction, and gastric cancers share staging language but not one treatment. Histology, HER2, PD-L1, and mismatch repair decide the drugs around the operation.",
+    "bedside": "A 58-year-old man with longstanding reflux reports three months of progressive solid-food dysphagia and a 6-kg weight loss. Endoscopy shows a distal esophageal mass, and biopsies return adenocarcinoma arising in Barrett mucosa. CT shows no metastasis. You still need endoscopic ultrasound for depth and nodes, laparoscopy if the tumor behaves like an advanced junction cancer, and enough tissue for HER2, PD-L1, and mismatch-repair testing before anyone chooses between perioperative chemotherapy and chemoradiation. Dysphagia explains the presentation. It does not tell you the regimen.",
+    "anchors": [
+      "In 2020 there were about 1.693 million new upper-gastrointestinal cancers and 1.312 million deaths worldwide.",
+      "Global esophageal cancer in 2020: about 604,100 cases and 544,076 deaths.",
+      "Adenocarcinoma now exceeds 75 percent of esophageal cancers in the United States and Western Europe.",
+      "Barrett esophagus progresses to cancer at about 0.4 to 0.5 percent per year.",
+      "About 20 to 25 percent of esophageal or junction adenocarcinomas overexpress or amplify HER2.",
+      "Perioperative chemotherapy in the MAGIC trial raised 5-year survival from 23 percent with surgery alone to 36 percent.",
+      "Gastric MALT lymphoma often remits after Helicobacter pylori eradication when t(11;18) is absent.",
+      "The stomach is the most common GIST site, about 60 percent, followed by small bowel at about 25 percent."
+    ],
+    "ideas": [
+      {
+        "term": "CROSS versus FLOT",
+        "gloss": "For fit patients with locally advanced esophageal or junction adenocarcinoma, preoperative FLOT chemotherapy improved survival over preoperative CROSS chemoradiation in ESOPEC. Chemoradiation remains a standard for squamous cancers and for patients who cannot take FLOT."
+      },
+      {
+        "term": "Lauren subtype",
+        "gloss": "Intestinal gastric adenocarcinoma is the more common, Helicobacter-associated form. Diffuse, signet-ring disease is about 20 percent and is linked to CDH1 loss."
+      },
+      {
+        "term": "TCGA gastric classes",
+        "gloss": "Epstein-Barr virus, microsatellite instability, genomically stable disease, and chromosomal instability. Unstable tumors had the best outcome in the pre-immunotherapy era."
+      },
+      {
+        "term": "D2 dissection",
+        "gloss": "A wider nodal resection. In the United States a spleen-preserving modified D2, sometimes called D1+, is preferred, with a goal of examining at least 15 nodes."
+      },
+      {
+        "term": "MALT lymphoma",
+        "gloss": "A marginal-zone lymphoma of mucosa-associated lymphoid tissue. In the stomach it is often driven by Helicobacter pylori and can be treated with antibiotics rather than gastrectomy."
+      },
+      {
+        "term": "Carcinoid syndrome",
+        "gloss": "Flushing or diarrhea from a functional small-bowel neuroendocrine tumor. It usually requires liver metastases because the liver otherwise clears serotonin on first pass."
+      }
+    ],
+    "path": [
+      {
+        "id": "esophagus-disease",
+        "kicker": "Esophagus",
+        "title": "Two cancers, one organ",
+        "body": "Squamous carcinoma favors the upper and mid esophagus. Adenocarcinoma sits in the distal esophagus and at the gastroesophageal junction. Incidence varies about 20-fold around the world. Squamous cancer dominates high-incidence regions such as parts of China, Iran, and the Normandy coast. In the United States and Western Europe, adenocarcinoma is more than 75 percent of cases. Alcohol and tobacco, especially together, drive squamous cancer. Hot drinks, betel nut, achalasia, prior radiation, lye injury, and Plummer-Vinson syndrome are additional risks. Adenocarcinoma follows chronic reflux and Barrett esophagus. Obesity promotes reflux, but many new patients are younger and not obese. Dysplasia in Barrett mucosa can already show TP53 mutation and aneuploidy. Progression is only about 0.4 to 0.5 percent per year. Inherited risk is uncommon, aside from tylosis with RHBDF2 mutation. Lynch syndrome and BRCA mutations modestly raise gastric and possibly junction risk. Population screening is not recommended in North America. Surveillance endoscopy is used for Barrett esophagus, particularly with dysplasia. Dysphagia or odynophagia in a young adult still deserves the same endoscopy one would perform in an older patient. Most patients present with obstruction, because symptoms appear only after the lumen is narrowed. Less often the clues are bleeding, anorexia, or anemia. Endoscopy with biopsy is the diagnostic test, and metastatic disease should have broad sequencing plus PD-L1 staining.",
+        "points": [
+          "About 5 percent of esophageal cancers are in the upper third, 20 percent in the middle third, and 75 percent in the lower third.",
+          "Esophageal squamous cancers resemble other squamous cancers genomically. Human papillomavirus was not found in the three squamous subclasses described here.",
+          "Junction and distal esophageal adenocarcinomas share features with gastric cardia cancers.",
+          "For adenocarcinoma, test HER2, PD-L1, and microsatellite status. For squamous cancer, PD-L1 expression is the main drug biomarker named.",
+          "Mid and upper tumors may need bronchoscopy. Invasion of the airway ends curative surgery.",
+          "Early-onset junction and gastric cancers are increasing, but screening endoscopy is not routine in young adults. New dysphagia still needs endoscopy."
+        ]
+      },
+      {
+        "id": "esophagus-treat",
+        "kicker": "Esophagus",
+        "title": "Cure requires stage and a combined plan",
+        "body": "Very early tumors, Tis or T1a and smaller than 2 cm, may be removed by endoscopic mucosal resection or submucosal dissection. Those procedures also refine the T stage. Early cancers can sometimes be treated with surgery alone. Everyone else without metastases is treated with curative combined-modality therapy. Clinical stage still uses TNM, and a post-treatment yp stage is recorded after neoadjuvant therapy. Regional nodes do not by themselves make the disease incurable. Metastatic disease is treated for palliation, with rare exceptions. Endoscopic ultrasound defines depth and nodes when CT and PET-CT show no metastasis. Advanced junction tumors often get laparoscopy to look for peritoneal disease. For fit patients with locally advanced adenocarcinoma of the esophagus or junction, preoperative FLOT chemotherapy improved survival compared with preoperative CROSS chemoradiation. Patients who cannot tolerate FLOT, and patients with squamous cancer, still use chemoradiation. For upper and mid squamous cancers, chemoradiation can be definitive, with surgery reserved for an incomplete response. In CheckMate 577, patients who had preoperative chemoradiation, an R0 resection, and residual cancer benefited from adjuvant nivolumab. Metastatic adenocarcinoma uses a platinum drug plus a fluoropyrimidine. HER2-positive disease adds trastuzumab, and pembrolizumab can be added. PD-1 blockade is also used with chemotherapy, or alone for microsatellite-unstable disease. A stent, gastrostomy, photodynamic therapy, or laser treatment can palliate obstruction.",
+        "points": [
+          "No randomized trial in this chapter compares chemotherapy with supportive care alone for esophageal cancer. Older gastric trials did show a modest survival gain.",
+          "About 20 to 25 percent of esophageal or junction adenocarcinomas have HER2 amplification or overexpression.",
+          "High PD-L1 combined positive score predicts more benefit from immune therapy, but unstable tumors can receive immunotherapy alone.",
+          "FDG avidity on serial PET scans is being used as a rough guide to whether the first systemic regimen is working.",
+          "Plasma circulating tumor DNA can find alterations when the biopsy is too small and is under study as a marker of residual disease."
+        ]
+      },
+      {
+        "id": "gastric-biology",
+        "kicker": "Stomach",
+        "title": "Why gastric cancer fell, and who still gets it",
+        "body": "Distal gastric cancer has declined since the 1920s, alongside refrigeration and less preserved food, but it remains lethal. United States estimates in this chapter are about 26,500 to 27,500 new cases and 11,130 deaths in a recent year. High-incidence regions include parts of East Asia, Chile, and Eastern Europe. Junction adenocarcinoma has risen in high-income countries. Helicobacter pylori drives much of the risk, although only a minority of infected people develop cancer. Eradicating Helicobacter in people with a first-degree relative who had gastric cancer reduced later cancers, and treatment after an early gastric cancer reduced second cancers. Germline CDH1 mutation markedly raises the risk of diffuse signet-ring cancer, and prophylactic gastrectomy is an option. Lynch syndrome and polyposis syndromes add smaller risks. About 85 percent of gastric malignancies are adenocarcinomas. In the Lauren system the intestinal type is more common and tied to Helicobacter and atrophic gastritis. The diffuse type is about 20 percent and often has CDH1 loss. A multiplatform analysis split gastric cancer into Epstein-Barr virus, microsatellite-unstable, genomically stable, and chromosomally unstable groups. Unstable tumors had the best outcome before immunotherapy. Genomically stable and mesenchymal tumors did worst. A Virchow node, periumbilical nodule, or ovarian mass means advanced disease. Diffuse cancers can hide under intact mucosa, so a normal first biopsy does not end the evaluation.",
+        "points": [
+          "Population endoscopic screening lowers mortality in Japan and Korea. It is not cost-effective at the incidence seen in the United States.",
+          "HER2 is overexpressed or amplified in about 20 percent of gastric or junction cancers and changes metastatic therapy.",
+          "Mismatch repair, PD-L1, and, if a Claudin 18.2 drug is approved, Claudin 18.2 belong in the metastatic pathology report.",
+          "A positive Epstein-Barr virus stain does not currently change treatment.",
+          "CEA and CA19-9 can be elevated but are not specific for gastric cancer."
+        ]
+      },
+      {
+        "id": "gastric-treat",
+        "kicker": "Stomach",
+        "title": "Resect for cure only after the peritoneum is clear",
+        "body": "An R0 resection with regional nodes is the only curative operation. Surgery alone produces about a 25 percent 5-year survival, higher for the earliest tumors. An R1 or R2 resection is palliative. Clinical stage I disease may go straight to surgery. About 70 percent of operable Western patients have stage II or III disease and need multimodality therapy, which improves 5-year survival by about 10 to 15 percent. In the MAGIC trial, 5-year survival was 23 percent with surgery alone and 36 percent with perioperative chemotherapy. Selected tiny T1 tumors can be removed endoscopically. Distal tumors get a subtotal gastrectomy. Proximal tumors need a total or proximal gastrectomy, and junction tumors an esophagogastrectomy. Examine at least 15 nodes. A spleen-preserving modified D2 dissection is preferred at high-volume centers. More extensive D3 dissection has not shown an advantage. Laparoscopy and washings are important before a final surgical decision. Visible peritoneal disease or positive cytology is metastatic and usually rules out curative resection. FDG-PET can miss diffuse cancers. Chemoradiation is considered after an R1 or R2 margin. Metastatic, HER2-negative disease with a PD-L1 score above 5 is treated with chemotherapy plus a PD-1 inhibitor, as in CheckMate 649. HER2-positive disease adds trastuzumab. Microsatellite-unstable disease can receive immunotherapy first. Treated stage IV survival is still only 12 to 15 months.",
+        "points": [
+          "Preoperative trastuzumab has not improved outcomes in resectable HER2-positive gastric cancer.",
+          "FLOT is an option for very fit patients. FOLFOX is an alternative platinum-fluoropyrimidine regimen.",
+          "Zolbetuximab plus FOLFOX improved survival in Claudin 18.2-positive, HER2-negative disease, but the chapter still labels the antibody investigational.",
+          "Bleed or obstruction can justify a palliative resection or a duodenal stent. Radiation can palliate bleeding.",
+          "Do not promise cure from positive peritoneal cytology even when the primary looks resectable.",
+          "After progression, ramucirumab, a taxane, trastuzumab deruxtecan, trifluridine-tipiracil, or irinotecan may be used."
+        ]
+      },
+      {
+        "id": "lymphoma",
+        "kicker": "Lymphoma",
+        "title": "Stomach lymphoma is not treated with a gastrectomy",
+        "body": "Lymphomas are about 3 percent of gastric malignancies, but the treatment is entirely different from adenocarcinoma, so the biopsy has to be deep enough to classify them. The stomach is the most common gastrointestinal site of extranodal lymphoma. Marginal-zone MALT lymphoma is about 40 percent of new gastric lymphomas, and diffuse large B-cell lymphoma about 55 percent. Helicobacter pylori drives most MALT lymphomas and some large-cell cases. Test for it by histology and, if that is negative, by stool antigen or breath test. Staging uses the Lugano system, not gastric TNM. Stage I is limited to the gastric wall, stage II adds regional nodes or local invasion, stage III involves nodes on both sides of the diaphragm, and stage IV is more distant, including marrow. PET-CT and a diagnostic CT are used, and marrow examination is considered. The translocation t(11;18) makes antibiotic response less likely. If the organism is present and t(11;18) is absent, antibiotics are the first treatment. Response can take 15 or 16 months, so do not call it a failure early. Radiation of 24 to 30 Gy, or single-agent rituximab, is used when antibiotics fail or the translocation is present. Early large-cell lymphoma is treated with chemotherapy, with or without radiation. R-CHOP is standard for more advanced large-cell disease. Surgery is reserved for perforation or uncontrolled bleeding.",
+        "points": [
+          "A fine-needle aspirate is often inadequate. Diffuse lymphoma, like diffuse adenocarcinoma, can track under the mucosa.",
+          "MALT that has transformed to large-cell lymphoma is more often BCL2 and CD10 negative. De novo large-cell disease is more often positive for both.",
+          "Some early Helicobacter-positive large-cell lymphomas have responded to eradication alone, but combination chemotherapy remains the standard for most.",
+          "Stomach involvement can also be mantle cell, Burkitt, follicular, or a T-cell lymphoma.",
+          "Confirm the subtype before talking about resection.",
+          "Dose-adjusted R-EPOCH is an alternative to R-CHOP for advanced gastric large-cell lymphoma."
+        ]
+      },
+      {
+        "id": "gist",
+        "kicker": "GIST",
+        "title": "Kit-driven tumors of the stomach and bowel",
+        "body": "Gastrointestinal stromal tumors arise from interstitial cells of Cajal and usually carry an activating KIT mutation. A minority have PDGFRA mutations, and a few have neither. The stomach is the site in about 60 percent and the small bowel in about 25 percent. Bleeding, melena, anemia, pain, or a smooth submucosal bulge is the usual clue. About 70 percent are spindle cell, 20 percent epithelioid, and 10 percent mixed. KIT is expressed in about 95 percent and PDGFRA in about 80 percent. Risk after resection depends on size, mitotic index, and site. A gastric tumor 2 cm or smaller with a mitotic index of 5 percent or less has almost no risk of progression and does not need adjuvant imatinib. Tumors 10 cm or larger with a mitotic index above 5 percent are moderate to high risk. Three years of adjuvant imatinib is the standard for higher-risk disease. Avapritinib is used for selected PDGFRA mutations. Metastatic KIT-mutant disease is treated with imatinib, and the exon, 11 versus 9, affects how well it works. Resistance is expected. Ripretinib, which hits KIT and PDGFRA, is approved for that setting. Small-bowel stromal tumors use the same postoperative and metastatic drugs, even though the thresholds for malignant behavior differ slightly from gastric primaries.",
+        "points": [
+          "Do not give 3 years of imatinib to a tiny, low-mitotic gastric stromal tumor.",
+          "Sequence the tumor before choosing between imatinib and a PDGFRA-directed drug.",
+          "A nondiagnostic endoscopic biopsy of a submucosal mass should not end the workup.",
+          "Secondary mutations drive most resistance. A new agent, not a higher dose reflex, is the research priority stated here.",
+          "Asymptomatic minute lesions found incidentally are not proof that the disease is becoming more common."
+        ]
+      },
+      {
+        "id": "small-bowel",
+        "kicker": "Small bowel",
+        "title": "Adenocarcinoma, benign tumors, and where they hide",
+        "body": "Small-bowel neoplasms are about 3 percent of gastrointestinal tumors, with about 12,000 United States cases expected in a recent year. Neuroendocrine tumors are now slightly more common, about 40 to 45 percent, than adenocarcinomas, about 30 to 40 percent. Lymphomas make up most of the rest, and stromal tumors about 8 percent. Half of malignancies are duodenal, about 30 percent jejunal, and 20 percent ileal. Adenocarcinoma risk rises with Crohn disease, Lynch syndrome, familial adenomatous polyposis, Peutz-Jeghers syndrome, and celiac disease. Occult blood, anemia, obstruction, or perforation leads to the diagnosis. CT or MR enterography, device-assisted enteroscopy, and capsule endoscopy are complementary. Capsule endoscopy is contraindicated if the bowel is obstructed. Duodenal cancers more often have ERBB2 alterations. Fifteen to 20 percent are microsatellite unstable, so every case needs that test, and every patient needs germline assessment. Cure requires an R0 resection: a Whipple operation for many duodenal tumors, a segmental resection more distally, and a right hemicolectomy for distal ileal tumors. Node-positive disease is often given capecitabine plus oxaliplatin or FOLFOX, although an adjuvant survival benefit is not yet proven. Positive duodenal margins may get chemoradiation. Metastatic, unstable disease is treated with immunotherapy. HER2-amplified or BRAF-mutant disease may get a targeted drug. Benign polyps and submucosal tumors are removed when they bleed or intussuscept.",
+        "points": [
+          "Model the regimen on the site: duodenal cancers are often treated like gastric cancer, and jejunal or ileal cancers like colon cancer.",
+          "Lynch-associated small-bowel adenocarcinoma probably has a better outlook.",
+          "A tattoo at enteroscopy helps the surgeon find the lesion.",
+          "CEA and CA19-9 monitor disease. They do not identify the organ of origin.",
+          "Peutz-Jeghers polyps are removed to reduce intussusception, not because every hamartoma is a cancer."
+        ]
+      },
+      {
+        "id": "nets",
+        "kicker": "Neuroendocrine",
+        "title": "Esophageal, gastric, and small-bowel neuroendocrine tumors",
+        "body": "Smoking is a suspected driver of high-grade esophageal neuroendocrine carcinoma. Small-cell and large-cell neuroendocrine carcinomas are treated with chemotherapy and radiation on the pattern used for pulmonary neuroendocrine carcinomas. Metastatic, receptor-positive disease is imaged with a gallium-68 or copper-64 DOTATATE scan, which also selects somatostatin-receptor therapy. Gastric neuroendocrine tumors are 7 to 9 percent of gastrointestinal neuroendocrine tumors but under 1 percent of gastric neoplasms. Type 1 tumors, linked to achlorhydria and high gastrin, are usually removed endoscopically unless they exceed 2 cm, invade through muscle, or involve nodes. Type 2 tumors have a higher nodal risk and are usually resected. Type 3 tumors are not driven by high gastrin, metastasize more often, and are treated with surgery. An adenocarcinoma is found in 5 to 10 percent of type 3 tumors. Small-bowel neuroendocrine tumors are the most common small-bowel neoplasm, about 12 cases per million, and are more frequent in African Americans. The ileum accounts for about 49 percent. Multiple bowel tumors occur, so the whole small bowel is inspected. About 40 percent have nodal disease and 10 to 15 percent have metastases, usually hepatic, at diagnosis. Carcinoid syndrome, with diarrhea or flushing, usually means liver metastases. Give octreotide before anesthesia, and measure 5-HIAA. Octreotide or lanreotide, lutetium-177 peptide-receptor radiotherapy, and everolimus are systemic options when the scan is positive.",
+        "points": [
+          "DOTATATE avidity is both a staging finding and a treatment selector.",
+          "Carcinoid syndrome from a small-bowel primary is rare without liver metastases because the liver clears serotonin on first pass.",
+          "A duodenal neuroendocrine tumor may secrete gastrin rather than serotonin.",
+          "High-grade esophageal neuroendocrine carcinoma is not treated like a low-grade carcinoid.",
+          "Vascular reconstruction is sometimes required when mesenteric nodes encase vessels.",
+          "Liver resection, ablation, or embolization can palliate functional hepatic metastases."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Biomarker to first drug in advanced upper-gut adenocarcinoma",
+        "caption": "Run these assays before choosing palliative therapy for esophageal, junction, or gastric adenocarcinoma.",
+        "columns": [
+          "Finding",
+          "Where it matters",
+          "Treatment implication in this chapter"
+        ],
+        "rows": [
+          [
+            "HER2 amplified or overexpressed",
+            "Esophagus, junction, stomach",
+            "Add trastuzumab to chemotherapy. Later, trastuzumab deruxtecan is an option."
+          ],
+          [
+            "PD-L1 combined positive score above 5",
+            "HER2-negative gastric or junction cancer",
+            "A PD-1 inhibitor plus chemotherapy improved survival in CheckMate 649."
+          ],
+          [
+            "Mismatch-repair deficiency or high microsatellite instability",
+            "Esophagus, junction, stomach, small bowel",
+            "Immunotherapy can be used alone, including a PD-1 inhibitor or nivolumab plus ipilimumab."
+          ],
+          [
+            "Claudin 18.2 overexpression",
+            "HER2-negative gastric cancer",
+            "Zolbetuximab plus FOLFOX improved survival. The chapter still calls the antibody investigational."
+          ],
+          [
+            "No target, fit patient",
+            "Metastatic adenocarcinoma",
+            "A platinum drug plus a fluoropyrimidine remains the cytotoxic base."
+          ],
+          [
+            "t(11;18) absent, Helicobacter present",
+            "Gastric MALT lymphoma, not adenocarcinoma",
+            "Antibiotics first. This row is a different disease."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Choosing CROSS chemoradiation for a fit patient with locally advanced junction adenocarcinoma without considering perioperative FLOT.",
+      "Calling a gastric cancer resectable without laparoscopy when the T stage is advanced.",
+      "Accepting one negative mucosal biopsy in a stomach with thick folds.",
+      "Resecting gastric MALT lymphoma as primary therapy.",
+      "Giving three years of adjuvant imatinib for a 1-cm, low-mitotic gastric stromal tumor.",
+      "Trusting a negative PET in diffuse gastric cancer.",
+      "Forgetting HER2, PD-L1, and mismatch repair before first-line metastatic therapy."
+    ],
+    "questions": [
+      {
+        "q": "A fit patient has a locally advanced adenocarcinoma of the gastroesophageal junction, no metastases, and no contraindication to multiagent chemotherapy. Which preoperative strategy does this chapter favor on the basis of ESOPEC?",
+        "choices": [
+          "FLOT chemotherapy, then surgery",
+          "Radiation alone, because chemotherapy has no role before an esophageal resection",
+          "Definitive chemoradiation with no surgical opinion, as is standard for every junction adenocarcinoma",
+          "Adjuvant nivolumab as the only treatment before any local therapy"
+        ],
+        "answer": 0,
+        "why": "ESOPEC found better survival with preoperative FLOT than with preoperative CROSS chemoradiation in locally advanced esophageal and junction adenocarcinoma. Chemoradiation remains appropriate for squamous cancers and for adenocarcinoma patients who cannot tolerate FLOT, and it can be definitive for squamous cancer of the upper or mid esophagus. Nivolumab is an adjuvant drug after chemoradiation and an R0 resection that still contains residual cancer. Radiation alone is rarely curative."
+      },
+      {
+        "q": "Endoscopy for dyspepsia shows a gastric marginal-zone lymphoma. Helicobacter pylori is present and t(11;18) is absent. There is no perforation or uncontrolled bleeding. What is the first therapy?",
+        "choices": [
+          "Antibiotic eradication of Helicobacter pylori",
+          "Subtotal gastrectomy with a D2 node dissection",
+          "R-CHOP immediately, as for every gastric lymphoma",
+          "Trastuzumab plus FOLFOX"
+        ],
+        "answer": 0,
+        "why": "Helicobacter-positive MALT lymphoma without t(11;18) is treated first with antibiotics, and many patients enter a complete remission. The response can take more than a year, so early repeat endoscopy should not be called failure. Gastrectomy does not improve lymphoma outcomes unless there is perforation or bleeding that cannot be controlled. R-CHOP is for large-cell or refractory advanced disease. Trastuzumab is a gastric adenocarcinoma drug, not a MALT drug."
+      },
+      {
+        "q": "A resected gastric stromal tumor is 1.5 cm and has a mitotic index under 5 percent. The patient asks about 3 years of imatinib. What is the right counsel?",
+        "choices": [
+          "The risk of progression is near zero, so adjuvant imatinib is not indicated.",
+          "Every KIT-positive stromal tumor receives 3 years of imatinib after resection.",
+          "Avapritinib is required because the tumor arose in the stomach.",
+          "Ripretinib is the adjuvant standard for low-risk gastric primaries."
+        ],
+        "answer": 0,
+        "why": "Risk uses size, mitotic index, and site. A gastric tumor of 2 cm or less with a mitotic index of 5 percent or less has almost no chance of progression. Three years of adjuvant imatinib is for higher-risk tumors, especially large lesions with a high mitotic index. Avapritinib is for selected PDGFRA mutations, and ripretinib is a treatment for resistant metastatic disease. KIT positivity alone does not trigger adjuvant therapy."
+      },
+      {
+        "q": "A patient with a metastatic HER2-negative gastric adenocarcinoma has a PD-L1 combined positive score of 10 and intact mismatch repair. Performance status is good. What first-line direction is supported here?",
+        "choices": [
+          "Chemotherapy plus a PD-1 inhibitor",
+          "Trastuzumab, pembrolizumab, and chemotherapy",
+          "Antibiotics for Helicobacter pylori as the sole anticancer therapy",
+          "Endoscopic resection of the primary and observation of the metastases"
+        ],
+        "answer": 0,
+        "why": "CheckMate 649 showed better survival, progression-free survival, and response when nivolumab was added to oxaliplatin-based chemotherapy in HER2-negative advanced gastric or junction cancer. The gain was clearest when the PD-L1 score was above 5. Trastuzumab is added when HER2 is amplified or overexpressed, which this tumor is not. Helicobacter eradication can prevent cancer or treat MALT lymphoma. It is not the treatment of metastatic adenocarcinoma. Metastatic disease is not observed after an endoscopic resection."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "083",
+      "086",
+      "089",
+      "113"
+    ]
+  },
+  {
+    "id": "086",
+    "number": 86,
+    "title": "Colorectal Cancer",
+    "section": "neoplastic",
+    "author": "David P. Ryan",
+    "minutes": 28,
+    "lede": "Most colorectal cancers still come from adenomas, but mismatch repair, side of the colon, and whether the tumor is rectal change both the chance of cure and the first drug.",
+    "bedside": "A 47-year-old man reports narrower stools and intermittent rectal bleeding that he attributed to hemorrhoids. Hemoglobin is 11.2 g/dL. Colonoscopy finds a low rectal mass, and pelvic MRI shows the tumor threatening the mesorectal margin with two suspicious nodes. CT shows no liver or lung lesion. You hold the radiation schedule until mismatch-repair status returns, because an unstable tumor may be curable with a PD-1 antibody and a stable one may still avoid radiation if an oxaliplatin regimen is chosen. The digital exam starts the diagnosis. It does not finish the plan.",
+    "anchors": [
+      "United States 2024: about 153,000 cases, roughly 106,000 in the colon and 46,000 in the rectum, and 53,000 deaths.",
+      "About 25 percent of people have an adenomatous polyp by age 50, and about half do by age 70. Fewer than 5 percent of those polyps become cancer.",
+      "About 10 percent of colorectal cancers, and about 15 percent in young adults, arise from a germline predisposition.",
+      "Lynch syndrome accounts for about 3 percent of colorectal cancers.",
+      "Average-risk screening now starts at age 45.",
+      "A minimum of 12 examined lymph nodes is needed to trust the node stage.",
+      "MSI-high rectal cancer can be treated with curative intent using PD-1 antibodies without surgery, radiation, or chemotherapy.",
+      "Unresectable metastatic disease treated with chemotherapy has an average survival of 2 to 3 years, and about 25 percent of patients live at least 5 years."
+    ],
+    "ideas": [
+      {
+        "term": "Chromosomal instability",
+        "gloss": "The common adenoma-carcinoma sequence: early APC loss, then KRAS or BRAF mutation, then loss of p53."
+      },
+      {
+        "term": "Microsatellite instability",
+        "gloss": "The phenotype of failed mismatch repair. These tumors respond dramatically to checkpoint inhibitors and are less sensitive to chemotherapy."
+      },
+      {
+        "term": "CpG-island methylator phenotype",
+        "gloss": "A methylation-driven pathway, often right-sided, frequently silencing MLH1. The tumor may be either microsatellite unstable or stable."
+      },
+      {
+        "term": "Mesorectal margin",
+        "gloss": "The radial margin assessed on pelvic MRI. Closeness to it, stage, and distance from the anus drive the risk of local recurrence in rectal cancer."
+      },
+      {
+        "term": "Sidedness",
+        "gloss": "Left-sided cancers have a better prognosis. Benefit from cetuximab or panitumumab is largely confined to left-sided, RAS-wild-type disease."
+      },
+      {
+        "term": "DPD deficiency",
+        "gloss": "Loss of dihydropyrimidine dehydrogenase, present in about 1 percent of adults. It markedly increases myelosuppression and mucositis from fluorouracil."
+      }
+    ],
+    "path": [
+      {
+        "id": "polyps-molecular",
+        "kicker": "Origins",
+        "title": "Adenomas and three overlapping pathways",
+        "body": "The 2024 estimate is about 153,000 cases, roughly 106,000 colonic and 46,000 rectal, and 53,000 deaths. Incidence has fallen since 1985 in adults older than 50, in part because of screening, while it has risen under age 50. The increase under age 50 is left-sided and rectal. Colon cancer is now the leading cancer death in men aged 20 to 49 and the second, after breast cancer, in women aged 40 to 49. Most cancers arise from adenomas, not hyperplastic, hamartomatous, or serrated polyps, although only a minority of adenomas progress. About 25 percent of people have an adenoma by age 50 and about half by age 70. Fewer than 5 percent of adenomas become adenocarcinoma. Villous histology progresses about three times as often as tubular histology, and larger polyps are riskier. The chromosomal-instability pathway is the most common: APC is lost early, KRAS or BRAF mutations follow, and p53 loss is a late step. A second pathway is defective mismatch repair, often from promoter methylation in sporadic tumors, producing a microsatellite-unstable phenotype. Those tumors are highly sensitive to checkpoint inhibitors and less sensitive to chemotherapy. Lynch syndrome is the germline form of this pathway. The third pathway is CpG-island methylation, often right-sided, with MLH1 methylation, and it can be either unstable or stable. The pathways overlap in individual tumors.",
+        "points": [
+          "Most adenomas do not bleed, so the absence of visible blood does not exclude them.",
+          "Test every colorectal cancer for mismatch-repair deficiency or microsatellite instability.",
+          "Right-sided tumors have a worse prognosis than left-sided tumors after accounting for other factors.",
+          "Primary size does not drive prognosis once nodes and grade are known.",
+          "Unstable tumors have a better prognosis, likely because of a stronger immune response."
+        ]
+      },
+      {
+        "id": "heredity",
+        "kicker": "Risk",
+        "title": "Syndromes, inflammation, and what prevention can do",
+        "body": "About 10 percent of patients, and about 15 percent of young adults, carry a germline predisposition. Classic familial adenomatous polyposis is an autosomal dominant APC mutation on 5q. It causes hundreds to thousands of adenomas, accounts for under 1 percent of colorectal cancers, and leads to cancer in essentially everyone who is not operated on. Attenuated disease has fewer polyps and later cancers. Colectomy is indicated for classic disease and for attenuated disease that cannot be surveyed. MUTYH-associated polyposis is autosomal recessive, also under 1 percent of cases, and resembles attenuated polyposis, with tens of polyps by the fifth or sixth decade plus duodenal and thyroid risk. Lynch syndrome is the most common high-penetrance syndrome, about 3 percent of colorectal cancers, and raises risk up to 17-fold. It is caused by a germline mutation in MLH1, MSH2, MSH6, or PMS2, or by an EPCAM deletion that silences MSH2. Extracolonic cancers include endometrium, ovary, stomach, small bowel, pancreas, biliary tree, urinary tract, brain, and skin. Tumor immunohistochemistry or microsatellite testing should be universal, followed by germline testing and counseling. Inflammatory bowel disease adds risk after the first decade, on the order of 0.5 to 1 percent per year. Aspirin reduces adenomas and, in pooled analyses, colorectal cancer, but bleeding risk makes the decision individual.",
+        "points": [
+          "De novo APC mutations cause a substantial minority of polyposis. A negative family history does not exclude it.",
+          "Smoking is linked to adenomas after more than 35 years of use. Obesity, diabetes, and heavy alcohol intake also raise risk.",
+          "KRAS and APC mutations are less common in colitis-associated cancers than in sporadic cancers.",
+          "After subtotal colectomy for ulcerative colitis, the retained rectum still needs surveillance.",
+          "Estrogen replacement has been associated with fewer colorectal cancers but not with lower mortality.",
+          "Animal fat and excess calories are the dietary risks discussed. Fiber, antioxidant vitamins, and vitamin D supplements did not prevent cancer. MUTYH polyposis is surveyed about every 1 to 2 years from age 25 to 30."
+        ]
+      },
+      {
+        "id": "screening",
+        "kicker": "Screening",
+        "title": "Start at 45, and prefer a test that finds adenomas",
+        "body": "Screening works because removing adenomas prevents cancer and because early cancers are more often cured. The preventive-services age for average-risk adults was lowered to 45 in 2021. Annual guaiac testing of stool reduced colorectal-cancer mortality in trials, but the benefit took years and came from the colonoscopies that followed. About half of proven cancers have a negative fecal occult-blood test. In the screened cohort, eventual cancers fell by about 20 percent. Colonoscopy sees the whole colon but needs a bowel preparation, sedation, and accepts a higher complication rate. Flexible sigmoidoscopy needs no sedation and, in randomized trials of a one-time examination, reduced both incidence and mortality for more than 15 years. Its blind spot is the proximal colon: about 1.5 percent of people with a normal sigmoidoscopy still have a high-risk polyp or cancer there. Offering it every 5 years, rather than every 10 years as with colonoscopy, and adding a yearly fecal immunochemical test, is the compromise many societies accept. A multitarget stool DNA test combined with a fecal immunochemical test exceeded 90 percent sensitivity and specificity for cancer in people who also underwent colonoscopy, but sensitivity for an advanced precancerous lesion was under 50 percent. The immediate goal is to get a first test done, whether that test looks at the colon directly or at stool.",
+        "points": [
+          "Digital rectal examination, guaiac or immunochemical stool tests, stool DNA, barium enema, CT colonography, sigmoidoscopy, and colonoscopy are the strategies listed.",
+          "A negative occult-blood test does not exclude cancer.",
+          "Air-contrast barium enema is largely historical because it is cumbersome.",
+          "Virtual colonoscopy does not remove polyps. A second procedure is required.",
+          "Future schedules may be stratified by risk. Current practice still starts average-risk screening at 45."
+        ]
+      },
+      {
+        "id": "presentation-stage",
+        "kicker": "Staging",
+        "title": "Where it sits predicts the symptom and the stage",
+        "body": "Right-sided cancers can grow large before they obstruct, because the stool is still liquid. They ulcerate and cause slow iron-deficiency anemia. Unexplained iron deficiency in an adult, other than perhaps a premenopausal multiparous woman, requires a full look at the colon. Transverse and descending cancers obstruct, cramp, and sometimes perforate. The classic radiograph is an apple-core lesion. Rectosigmoid cancers cause hematochezia, tenesmus, and narrow stools, symptoms too often blamed on hemorrhoids. Stage uses depth, nodes, and metastases. Stage I is T1 or T2, N0. Stage II is T3 or T4, N0. Stage III is any T with regional nodes. Stage IV is distant disease, most often liver, lung, or peritoneum. The liver is the most common visceral metastatic site. Recurrence between 5 and 10 years is more often rectal. Survival is strongly stage related. T1 disease, confined to submucosa, has a 5-year survival above 95 percent, and T2 disease above 90 percent. Node-negative transmural disease is in the 70 to 85 percent range. One to three positive nodes is about 50 to 70 percent, and four or more nodes about 25 to 60 percent. At least 12 nodes should be examined. Other adverse features include poor differentiation, perforation, venous invasion, CEA above 5 ng/mL, and a right-sided primary. Stage cannot be finalized before resection unless metastases are already obvious.",
+        "points": [
+          "Poor prognosis after resection is not determined by the centimeter size of the primary once nodes and grade are known.",
+          "Mismatch-repair deficiency improves prognosis and also changes drug choice.",
+          "Preoperative staging uses a blood count, chemistry panel, CEA, and CT of chest, abdomen, and pelvis.",
+          "Colonoscopy should look for a synchronous cancer or polyp before or soon after the resection.",
+          "Hold the treatment plan, when delay is safe, until mismatch-repair status is known."
+        ]
+      },
+      {
+        "id": "local-colon",
+        "kicker": "Colon",
+        "title": "Resect stable colon cancers, and add oxaliplatin only for higher risk",
+        "body": "For the great majority of microsatellite-stable colon cancers, the curative treatment is resection. Laparoscopic and robotic operations have largely replaced open surgery. Stage I disease is cured by that operation. High-risk stage II and stage III disease are considered for adjuvant chemotherapy, which improves overall survival and cure by about 30 percent relative to surgery alone. The regimen lasts 3 to 6 months and is either a fluoropyrimidine alone, intravenous or oral, or a fluoropyrimidine plus oxaliplatin. Microsatellite-unstable colon cancers are less chemosensitive, and studies of checkpoint inhibitors in that setting are underway. They are not yet described as a surgery-free curative standard, which is a rectal finding. After recovery, follow the patient for 5 years. Some clinicians measure CEA every 3 months because it can signal recurrence before symptoms. Circulating tumor DNA is under study and is not yet a required test. Repeat colonoscopy at 1 year and then usually every 3 years. A patient cured of one colorectal cancer has a 3 to 5 percent lifetime chance of another and a greater than 15 percent chance of later adenomas. Anastomotic recurrence is uncommon if the margins were clear. CT of the abdomen every 6 to 12 months for 3 years is recommended by some, although its value is uncertain.",
+        "points": [
+          "Stage II chemotherapy is for high-risk features, not for every T3N0 tumor.",
+          "Fluorouracil is given with leucovorin. About 1 percent of adults are DPD deficient and can have severe marrow and mucosal toxicity.",
+          "Oxaliplatin can cause a permanent neuropathy. That risk is part of the adjuvant discussion.",
+          "A suture-line recurrence suggests an inadequate margin more than an inevitable biology.",
+          "Physical examination and blood tests continue through the 5-year window, when most recurrences appear."
+        ]
+      },
+      {
+        "id": "local-rectal",
+        "kicker": "Rectum",
+        "title": "Rectal cancer can avoid an operation, or avoid radiation",
+        "body": "Microsatellite-stable rectal adenocarcinoma is still usually cured with an operation, but the local-recurrence risk is higher than in the colon. Rectal cancer means a tumor at or below the peritoneal reflection. Pelvic MRI is standard, because it shows the mesorectal margin and the nodes. The operation is a low anterior resection when the sphincter can be saved, or an abdominoperineal resection with a permanent colostomy when it cannot. Risk rises with stage, a threatened mesorectal margin, and a lower tumor. Stage II and III disease is high enough risk to consider preoperative therapy. Two newer paths change that reflex. If radiation harm is unacceptable, preoperative fluoropyrimidine plus oxaliplatin, followed by resection, gives similar local control to preoperative chemoradiation for average-risk stage II and III disease. Radiation can cause proctitis, obstruction, later malignancy, and infertility. The second path is total neoadjuvant therapy with a complete clinical response. Nonoperative management can then be considered, because 60 to 70 percent of such patients are cured without a resection. Thirty to 40 percent recur and must be watched closely. Most of those local recurrences can still be cured with surgery. Separately, microsatellite-unstable rectal cancer can be treated for cure with a PD-1 antibody, without surgery, radiation, or chemotherapy. That is why the specimen result has to return before the first fraction is booked.",
+        "points": [
+          "Do not apply the colon adjuvant schedule unchanged to a threatened mesorectal margin.",
+          "A complete clinical response is not the same as a guarantee. Surveillance has to be intense.",
+          "Tumors that need an abdominoperineal resection have a high local-recurrence risk.",
+          "Checkpoint-inhibitor cure without radiation is a statement about unstable rectal cancer, not about every rectal cancer.",
+          "Preoperative oxaliplatin-based chemotherapy is the radiation-sparing option for average-risk stable disease."
+        ]
+      },
+      {
+        "id": "metastatic",
+        "kicker": "Metastatic",
+        "title": "Resect isolated metastases, and genotype the rest",
+        "body": "Complete removal of metastases limited to one organ, whether liver, lung, or peritoneum, can cure colorectal cancer. Ask the relevant surgeon before starting chemotherapy. An obstructing or bleeding primary should still be removed. Resecting an asymptomatic primary in the face of unresectable metastases does not improve survival. Microsatellite-unstable metastatic disease is treated first with a checkpoint inhibitor. Long survival and some lasting complete responses occur. For stable, unresectable disease, chemotherapy lengthens survival from palliative care alone to an average of 2 to 3 years, and about 25 percent of patients are alive at 5 years. The active drugs are fluorouracil or capecitabine, irinotecan, oxaliplatin, and bevacizumab, given as FOLFOX, FOLFIRI, or a triplet such as FOLFOXIRI, with bevacizumab. Fluorouracil needs leucovorin. DPD deficiency, about 1 percent of adults, causes severe toxicity. UGT variants slow irinotecan clearance and increase marrow toxicity. Oxaliplatin neuropathy can be permanent. Bevacizumab causes hypertension, nephrotic syndrome, and poor wound healing. Later options are trifluridine-tipiracil, regorafenib, and fruquintinib. RAS and RAF wild-type, left-sided cancers can receive cetuximab or panitumumab with FOLFOX or FOLFIRI. Right-sided cancers do not benefit in the same way. BRAF V600E disease is aggressive, more often right-sided and in women, and often methylates MLH1. Encorafenib plus cetuximab is the targeted pair. HER2-positive, RAS-wild-type disease can receive tucatinib plus trastuzumab.",
+        "points": [
+          "Do not start an EGFR antibody in a right-sided or RAS-mutant cancer.",
+          "Hold bevacizumab around an operation because wounds heal poorly.",
+          "A BRAF V600E mutation is not treated with a BRAF inhibitor alone. The partner named here is cetuximab.",
+          "HER2-directed therapy requires the absence of a RAS mutation.",
+          "Isolated, resectable liver metastases are a surgical question first and a chemotherapy question second."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Colorectal stage and the first treatment move",
+        "caption": "Confirm mismatch-repair status before locking the plan, especially for rectal cancer.",
+        "columns": [
+          "Situation",
+          "Usual first move",
+          "Systemic addition"
+        ],
+        "rows": [
+          [
+            "Stage I colon, stable",
+            "Resection",
+            "None. Surgery cures stage I."
+          ],
+          [
+            "High-risk stage II or stage III colon, stable",
+            "Resection",
+            "Fluoropyrimidine for 3 to 6 months, with oxaliplatin when risk is high enough."
+          ],
+          [
+            "Stage II–III rectal, stable, average risk",
+            "MRI staging, then preoperative therapy and usually resection",
+            "Chemoradiation, or fluoropyrimidine plus oxaliplatin if radiation risk is unacceptable."
+          ],
+          [
+            "Rectal cancer, MSI-high",
+            "PD-1 antibody",
+            "Surgery, radiation, and chemotherapy may all be avoided."
+          ],
+          [
+            "Complete clinical response after total neoadjuvant therapy",
+            "Close nonoperative surveillance",
+            "Surgery for the 30 to 40 percent who recur locally."
+          ],
+          [
+            "Unresectable metastases, stable",
+            "Genotype, then combination chemotherapy",
+            "Add bevacizumab, or an EGFR antibody if left-sided and RAS/RAF wild-type."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Starting rectal chemoradiation before the mismatch-repair result is back.",
+      "Offering cetuximab for a right-sided, RAS-wild-type cancer.",
+      "Calling isolated liver metastases incurable without a surgical opinion.",
+      "Removing an asymptomatic primary in unresectable metastatic disease for a survival benefit.",
+      "Giving oxaliplatin after a routine stage I colon resection.",
+      "Stopping rectal surveillance after subtotal colectomy for ulcerative colitis.",
+      "Recommending fiber or vitamin D as proven cancer prevention."
+    ],
+    "questions": [
+      {
+        "q": "Pelvic MRI shows a stage III rectal adenocarcinoma. Mismatch-repair immunohistochemistry is not yet reported. The radiation plan is ready for tomorrow. What should happen first?",
+        "choices": [
+          "Wait for mismatch-repair status, because an unstable tumor may be cured with a PD-1 antibody alone",
+          "Begin radiation immediately, since every rectal cancer needs it before any drug",
+          "Schedule an abdominoperineal resection today and omit systemic therapy",
+          "Start cetuximab because rectal cancers are left-sided"
+        ],
+        "answer": 0,
+        "why": "Initial treatment should wait, when it is safe to wait, until mismatch-repair or microsatellite status is known. MSI-high rectal cancer can be treated with curative intent using a PD-1 antibody, without surgery, radiation, or chemotherapy. Stable stage II and III disease is different and usually receives preoperative therapy. An operation without that information can remove a tumor that did not need one. Cetuximab is a metastatic drug for selected RAS-wild-type, left-sided cancers, not the opening move for localized rectal cancer."
+      },
+      {
+        "q": "A 48-year-old adult at average risk asks when colorectal screening should start. Which answer matches this chapter?",
+        "choices": [
+          "Age 45, by stool testing or endoscopy",
+          "Age 50 only, because younger adults are excluded from the rising-incidence data",
+          "Age 25 for everyone, using the MUTYH surveillance schedule",
+          "No screening until iron deficiency appears"
+        ],
+        "answer": 0,
+        "why": "Because colorectal cancer is rising under age 50, the 2021 preventive-services guidance lowered average-risk screening to age 45. Either a direct endoscopic test or a stool test is acceptable as the first step. Age 25 to 30 applies to MUTYH-associated polyposis, not to average-risk adults. Waiting for anemia misses the point of screening, which is to remove adenomas and find cancers before they bleed enough to drop the hemoglobin."
+      },
+      {
+        "q": "CT shows three liver metastases and an asymptomatic sigmoid primary. The liver surgeon believes a complete resection is possible. RAS testing is pending. What is the best immediate step?",
+        "choices": [
+          "Plan resection of the liver disease with surgical specialists before committing to a long course of chemotherapy",
+          "Start cetuximab today because the primary is left-sided",
+          "Resect the asymptomatic primary and leave the liver lesions permanently unresected",
+          "Declare the patient incurable because more than one liver lesion is present"
+        ],
+        "answer": 0,
+        "why": "Complete resection of metastases confined to one site, including the liver, can be curative. The surgical discussion should come before chemotherapy is started. More than one lesion does not forbid resection if all disease can be removed. An asymptomatic primary does not need removal when metastases are unresectable, but that is not this case. Cetuximab requires documented RAS and RAF wild-type status and is not a substitute for a curative operation."
+      },
+      {
+        "q": "A patient with unresectable metastatic colon cancer has a right-sided primary, wild-type RAS, and a BRAF V600E mutation. Which targeted statement is correct?",
+        "choices": [
+          "Encorafenib plus cetuximab is the BRAF-directed option. An EGFR antibody should not be used as if this were a left-sided, BRAF-wild-type cancer.",
+          "Panitumumab alone is preferred because every RAS-wild-type cancer benefits, regardless of side or BRAF.",
+          "Trastuzumab and tucatinib are indicated without HER2 testing.",
+          "Bevacizumab is contraindicated once a BRAF mutation is found."
+        ],
+        "answer": 0,
+        "why": "BRAF V600E disease is an aggressive subset, more often right-sided, and it responds poorly to ordinary chemotherapy. The approved targeted pair in this chapter is encorafenib with cetuximab. Cetuximab or panitumumab otherwise benefit left-sided, RAS-wild-type cancers, not right-sided ones. HER2 therapy with tucatinib and trastuzumab requires HER2 overexpression and wild-type RAS. Bevacizumab remains part of standard chemotherapy combinations and is not barred by a BRAF mutation."
+      }
+    ],
+    "diagrams": [
+      "tnm",
+      "cancer-steps"
+    ],
+    "seeAlso": [
+      "084",
+      "085",
+      "089",
+      "113"
+    ]
+  }
+]

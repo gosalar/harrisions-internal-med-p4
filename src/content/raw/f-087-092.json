@@ -1,0 +1,1359 @@
+[
+  {
+    "id": "087",
+    "number": 87,
+    "title": "Tumors of the Liver and Biliary Tree",
+    "section": "neoplastic",
+    "author": "Josep M. Llovet",
+    "minutes": 32,
+    "lede": "Most primary liver cancer is hepatocellular carcinoma in a damaged liver. Cholangiocarcinoma, gallbladder cancer, and several rare or benign tumors follow different rules.",
+    "bedside": "A 66-year-old man with compensated hepatitis C cirrhosis, already cured of the virus, comes for surveillance feeling well. Ultrasound finds a new 1.8 cm nodule, and alpha-fetoprotein is rising but far below the level the chapter treats as highly suspicious. The intern orders a biopsy and starts discussing sorafenib. The attending asks for a four-phase scan first, because arterial uptake with later washout in a cirrhotic liver can diagnose hepatocellular carcinoma without tissue, and this single small lesion in a fit patient may still be curable. She also asks about varices, knowing a later anti-angiogenic combination can provoke bleeding.",
+    "anchors": [
+      "Liver cancer is the sixth most common cancer and the third leading cause of cancer death; hepatocellular carcinoma is about 85 percent of primary liver cancers.",
+      "About 900,000 liver cancers are diagnosed worldwide each year, and about 40,000 in the United States.",
+      "Yearly hepatocellular carcinoma risk is 3 to 8 percent in hepatitis B or C cirrhosis and 1 to 2 percent in alcohol or metabolic-steatohepatitis cirrhosis.",
+      "Ultrasound every 6 months plus alpha-fetoprotein has sensitivity near 65 percent and specificity above 90 percent.",
+      "Arterial enhancement with portal or delayed washout is about 95 to 100 percent specific for hepatocellular carcinoma in cirrhosis.",
+      "Milan criteria are one nodule smaller than 5 cm, or two to three nodules each 3 cm or smaller, without vascular invasion or extrahepatic spread.",
+      "In IMbrave150, atezolizumab plus bevacizumab gave median survival of 19.2 versus 13.5 months with sorafenib.",
+      "Cholangiocarcinoma 5-year survival is about 10 percent; intrahepatic disease is roughly 20 to 30 percent, perihilar 50 to 60 percent, and distal 20 to 30 percent.",
+      "Only about 20 percent of gallbladder cancers are candidates for curative surgery."
+    ],
+    "ideas": [
+      {
+        "term": "BCLC stage",
+        "gloss": "The Barcelona Clinic Liver Cancer system sorts patients by tumor burden, symptoms, and liver function, then points to a first treatment rather than to anatomy alone."
+      },
+      {
+        "term": "Radiologic hallmark",
+        "gloss": "In a cirrhotic liver, contrast uptake in the arterial phase and washout in the portal or delayed phase is specific enough that biopsy is usually unnecessary."
+      },
+      {
+        "term": "Treatment-stage migration",
+        "gloss": "If the preferred therapy for a stage is unsafe, the next effective therapy used for more advanced disease can be offered instead."
+      },
+      {
+        "term": "LI-RADS",
+        "gloss": "A reporting scale for nodules larger than 10 mm on multiphase imaging. Category 5 is very likely hepatocellular carcinoma; category M is malignant but often not hepatocellular carcinoma."
+      },
+      {
+        "term": "Milan criteria",
+        "gloss": "Size and number limits that select cirrhotic patients whose transplant both removes the cancer and the diseased liver, with low recurrence."
+      },
+      {
+        "term": "Actionable cholangiocarcinoma",
+        "gloss": "Intrahepatic tumors may carry IDH1 or IDH2 mutations or FGFR2 fusions that open a second-line targeted drug after chemotherapy."
+      }
+    ],
+    "path": [
+      {
+        "id": "field",
+        "kicker": "Risk",
+        "title": "Who develops hepatocellular carcinoma",
+        "body": "Hepatocellular carcinoma is about 85 percent of primary liver cancers. Liver cancer is the sixth most common cancer worldwide and the third leading cause of cancer death. Incidence is highest in Asia and sub-Saharan Africa, where hepatitis B is common, intermediate in southern Europe and North America, and low in northern and western Europe. Men are affected about 2.5 times as often as women. Age peaks around 65 to 70 years in many regions, but is younger where hepatitis B is acquired early, and older in contemporary Japanese men. Cirrhosis of any cause is the main field. Annual risk is 3 to 8 percent in hepatitis B or C cirrhosis and 1 to 2 percent when cirrhosis is due to alcohol, metabolic dysfunction-associated steatohepatitis, alpha-1 antitrypsin deficiency, autoimmune hepatitis, Wilson disease, or cholestatic disease. About 25 to 30 percent of steatohepatitis-related cancers arise without cirrhosis. Globally, hepatitis B accounts for about half of cases and hepatitis C for about 30 percent. Alcohol and metabolic syndrome account for about 30 percent, and steatohepatitis is the fastest-growing Western cause. Low platelets, portal hypertension, liver stiffness, and a cancer-field gene signature mark higher risk among people with cirrhosis. Tobacco, aflatoxin B1, and aristolochic acid are cofactors.",
+        "points": [
+          "Hepatitis B can integrate into TERT, MLL4, and CCNE1; family history, HBeAg, high viral load, and genotype C raise risk.",
+          "Hepatitis C almost always causes cancer only after advanced fibrosis, especially genotype 1b.",
+          "A PNPLA3 polymorphism tracks with fatty and alcoholic liver disease and with hepatocellular carcinoma.",
+          "Undetectable hepatitis B DNA cuts risk by about 50 to 80 percent. Direct-acting antivirals produce a sustained virologic response in more than 90 percent after 12 weeks, but cirrhosis still leaves residual risk.",
+          "Vaccinate newborns and high-risk adults against hepatitis B. Coffee is endorsed for chronic liver disease; aspirin, statins, and metformin are not formal chemoprevention.",
+          "Do not survey Child-Pugh C cirrhosis unless the patient is listed for transplant."
+        ]
+      },
+      {
+        "id": "drivers",
+        "kicker": "Biology",
+        "title": "Many mutations, few drugs",
+        "body": "Cancer develops through low-grade then high-grade dysplastic nodules before early hepatocellular carcinoma. Adult hepatocytes are the usual cell of origin, either by direct transformation or after dedifferentiation; progenitor cells can also give rise to tumors that carry progenitor markers. Each tumor accumulates roughly 40 to 60 somatic changes, of which 4 to 8 are drivers. Chronic inflammation and oxidative stress supply many of those mutations. Telomerase-promoter mutation is already present in about 20 percent of high-grade dysplastic nodules and in about 56 percent of carcinomas. TP53 is altered in about 27 percent and CTNNB1 in about 26 percent. EGFR, HER2, PIK3CA, BRAF, and KRAS are each mutated in fewer than 5 percent. Copy-number events include 11q13 gains that capture CCND1 and FGF19, 6p21 VEGFA amplification, TERT amplification, CDKN2A deletion, and 8q MYC gain. Only about 20 to 25 percent of tumors have an actionable alteration, and no molecular subgroup yet has its own regimen. A proliferative class, about half of cases, tracks with hepatitis B, high alpha-fetoprotein, Ras, mTOR, and IGF signaling, FGF19 amplification, and worse outcome. The nonproliferative class includes CTNNB1-mutant tumors with a better course. An inflamed, or hot, class in about 35 percent shows PD-1 and PD-L1 and responds better to immunotherapy. Cold tumors escape through Wnt signaling or simply lack a T-cell infiltrate.",
+        "points": [
+          "Alcohol and hepatitis C associate with CTNNB1 mutations.",
+          "Aflatoxin B1 produces a TP53 hotspot at R249S.",
+          "Hemochromatosis-related risk is tied to germline HFE1 mutation.",
+          "Positive staining of two of four markers, glypican 3, glutamine synthetase, HSP70, and clathrin heavy chain, is highly specific on biopsy.",
+          "K19 and EpCAM suggest progenitor features; CD34 marks neovascularization.",
+          "Precision oncology remains an unmet goal in ordinary hepatocellular carcinoma."
+        ]
+      },
+      {
+        "id": "recall",
+        "kicker": "Diagnosis",
+        "title": "When a scan replaces a biopsy",
+        "body": "Surveillance covers cirrhosis of any cause, hepatitis C with advanced fibrosis, and chronic hepatitis B in Asian patients older than 40, African patients older than 20, people with a family history, or a high enough PAGE-B score. Ultrasound plus alpha-fetoprotein every 6 months has sensitivity near 65 percent and specificity above 90 percent. A program finds early cancer in 70 to 80 percent of enrolled patients. Nodules under 1 cm are rechecked by ultrasound in 3 to 4 months. A nodule over 1 cm, an alpha-fetoprotein of at least 20 ng/mL, or a rising value leads to four-phase CT or dynamic MRI. In cirrhosis, arterial uptake with later washout is 95 to 100 percent specific, so biopsy is unnecessary. LI-RADS 5 carries about a 95 percent chance of hepatocellular carcinoma. LI-RADS 4 is that cancer in 60 to 70 percent and needs imaging again in 3 to 6 months or a biopsy. LI-RADS M looks malignant but is hepatocellular carcinoma in only about 35 percent. An alpha-fetoprotein at or above 400 ng/dL is suspicious, not diagnostic. Biopsy is required without cirrhosis, when imaging is not typical, and for LI-RADS 4. Sensitivity falls below 50 percent for 1 to 2 cm tumors, and bleeding or seeding occurs in about 2 to 3 percent. A negative biopsy does not clear the diagnosis.",
+        "points": [
+          "CT and MRI are not screening tests; contrast MRI is reasonable when obesity or fat hides the liver from ultrasound.",
+          "DCP and AFP-L3 are not proven for early detection.",
+          "Symptomatic disease, with malaise, weight loss, anorexia, discomfort, or liver failure, already has a median survival under 1 year.",
+          "Western patients are often found early; many Asian and African patients, outside Japan, present late.",
+          "Refer complex cases to a team that includes hepatology, oncology, surgery, transplant, interventional radiology, and liver pathology.",
+          "Child-Pugh uses bilirubin, albumin, prothrombin time, ascites, and encephalopathy. Class A is preserved function, B moderate, and C severe. MELD and albumin-bilirubin scores are not part of BCLC."
+        ]
+      },
+      {
+        "id": "bclc",
+        "kicker": "Allocation",
+        "title": "Match the treatment to liver and tumor",
+        "body": "BCLC, not TNM, guides United States and European practice because liver function and symptoms change what treatment is safe. Very early disease is one nodule of 2 cm or smaller in a patient with Child-Pugh A function and no symptoms. Early disease is one tumor, or up to three nodules each 3 cm or smaller, with Child-Pugh A or B function and no symptoms. Resection is preferred for a noncirrhotic solitary tumor and for a Child-Pugh A patient with one tumor larger than 2 cm, a normal bilirubin, and no portal hypertension, described as no varices and a platelet count above 100,000 per microliter. Good candidates have perioperative decompensation in about 5 percent, mortality under 1 percent, and 5-year survival of 60 to 70 percent. Macrovascular invasion, extrahepatic disease, and Child-Pugh B or C function rule resection out. Ablation competes under 2 cm and is used for up to three tumors smaller than 3 cm when surgery is impossible. Recurrence after resection or ablation is 50 to 70 percent at 5 years, and at least a third are new cancers in the field. Adjuvant atezolizumab plus bevacizumab for 12 months raised 12-month recurrence-free survival from 65 to 78 percent in high-risk patients.",
+        "points": [
+          "If very early disease is resected, the tumor should be well differentiated and free of microvascular invasion and satellites. About 40 percent of patients present in a potentially curative stage.",
+          "Transplant is preferred for cirrhosis with one tumor of 5 cm or smaller plus portal hypertension, including Child-Pugh B or C, or up to three tumors each 3 cm or smaller. Milan outcomes include median survival near 10 years and 5-year recurrence of 10 to 15 percent.",
+          "Median waiting time is 6 to 12 months and about 20 percent drop off for progression. Use locoregional therapy if the wait will exceed 6 months. Living donation is about 5 percent of transplants; donor death is about 0.3 percent.",
+          "Downstaging limits used for expanded transplant are one nodule of 6.5 cm or smaller, or up to three nodules of 4.5 cm or smaller with total diameter of 8 cm or less.",
+          "Conventional chemoembolization uses doxorubicin 50 mg per square meter or cisplatin in lipiodol, then particle occlusion. Median survival is about 20 to 30 months versus about 16 months untreated. Major complications occur in under 5 percent and death in under 2 percent.",
+          "Only about half of intermediate-stage patients can have chemoembolization. Impaired portal flow and a mass often larger than 10 cm argue against it. About half develop fever and pain afterward. Thermal ablation at 80 to 100 degrees Celsius clears 90 to 100 percent of tumors under 2 cm; 5-year survival after radiofrequency ablation is about 60 percent. Suboptimal resection candidates have 5-year survival of about 35 to 55 percent."
+        ]
+      },
+      {
+        "id": "systemic",
+        "kicker": "Drugs",
+        "title": "Immunotherapy first, kinase inhibitors when it is unsafe",
+        "body": "About 50 to 60 percent of patients eventually need a systemic drug. For advanced disease, and for intermediate disease that is progressing, first-line therapy is atezolizumab plus bevacizumab or tremelimumab plus durvalumab. In the IMbrave150 summary, the bevacizumab combination moved median survival from 13.5 to 19.2 months, hazard ratio 0.66, with responses near 30 percent versus 12 percent. Severe events were fewer than with sorafenib, 36 versus 50 percent, but toxicity stopped treatment in about 15 percent. Find varices and band them, or give carvedilol, before bevacizumab. Tremelimumab plus durvalumab improved survival from 13.7 to 16.4 months and can be used with portal hypertension. About 20 percent of those patients need glucocorticoids. Active autoimmune disease or prior transplantation shifts the choice to sorafenib or lenvatinib. Sorafenib raised survival from 7.9 to 10.7 months. Active coronary or peripheral arterial disease forbids it. Lenvatinib was noninferior at 13.6 versus 12.3 months, with responses in 24 percent. After sorafenib, regorafenib, cabozantinib, and ramucirumab beat placebo. Ramucirumab is limited to alpha-fetoprotein above the 400 cutoff used in REACH-2. Only about half of patients progressing on sorafenib can take another line; without treatment, median survival is 7 to 8 months. Cytotoxic chemotherapy does not extend survival.",
+        "points": [
+          "Regorafenib moved survival from 7.8 to 10.6 months. Cabozantinib gave 10.2 versus 8.0 months. Hepatitis C-related cancers on sorafenib had a median survival near 14 months, and STRIDE responses were 20.1 versus 5.1 percent.",
+          "A meta-analysis of ramucirumab in the high-alpha-fetoprotein population gave median survival of 8.1 versus 5 months.",
+          "Adding durvalumab and bevacizumab to chemoembolization lengthened progression-free survival from 8 to 15.2 months.",
+          "Radioembolization with yttrium-90 is an alternative, including some patients with portal-vein thrombosis, after lung shunting is excluded. Liver toxicity occurs in about 20 percent.",
+          "For unresectable tumors larger than 3 cm that are not transplant candidates, yttrium-90 or stereotactic radiation is considered from nonrandomized data.",
+          "End-stage disease, Child-Pugh C or ECOG 3 to 4, gets pain control, nutrition, and psychological support, with expected survival of about 3 to 6 months. In one Asian trial, carmelizumab plus rivoceranib also beat sorafenib."
+        ]
+      },
+      {
+        "id": "biliary",
+        "kicker": "Bile ducts",
+        "title": "Three cholangiocarcinomas and gallbladder cancer",
+        "body": "Cholangiocarcinoma is the second most common liver cancer and has a 5-year survival near 10 percent. About 20 to 30 percent of cases are intrahepatic, 50 to 60 percent perihilar, and 20 to 30 percent distal. FGFR2 fusions and IDH1 or IDH2 mutations cluster in intrahepatic disease, while ERBB2 or ERBB3 amplification and SMAD4 changes mark extrahepatic disease. Only about 30 percent of patients have a known risk. Classic risks are primary sclerosing cholangitis, choledochal cysts, hepatolithiasis, Caroli disease, and the flukes Opisthorchis viverrini and Clonorchis sinensis, which praziquantel can prevent. Viral hepatitis and cirrhosis also associate with intrahepatic tumors. Survey sclerosing cholangitis yearly with CA 19-9 and MRCP, and survey cirrhosis or fluke exposure by ultrasound every 6 months. An intrahepatic mass needs a biopsy and must be separated from metastasis and mixed tumors; cytokeratins 7, 19, and 20 help. About 30 to 40 percent are resectable. Median survival is about 40 to 50 months after resection of a single tumor and about 20 months when resectable disease is multinodular. Recurrence is 50 to 60 percent at 3 years. Six months of adjuvant capecitabine rests on BILCAP, with per-protocol survival of 53 versus 36 months. A cirrhotic patient with a tumor under 2 cm who cannot have resection may be considered for ablation or transplant.",
+        "points": [
+          "Up to 40 percent of intrahepatic tumors have a targetable change. One morphologic group carries IDH in 15 to 20 percent and FGFR2 in about 15 percent and has a better outlook; another carries KRAS in about 15 percent and SMAD4 in under 5 percent and does worse. Sclerosing cholangitis confers a 5 to 10 percent lifetime risk. Intrahepatic incidence is 1 to 2 per 100,000 in Europe and North America and above 80 per 100,000 in parts of Thailand. A CA 19-9 of 100 U/mL is prognostic but only about 60 percent sensitive and specific. Sweetened drinks have been linked to extrahepatic and gallbladder cancer.",
+          "Perihilar and distal cancers most often show TP53 in about 30 percent and KRAS in about 25 percent. ERBB2 amplification is seen in about 20 percent of gallbladder cancers.",
+          "First-line gemcitabine, cisplatin, and durvalumab beat chemotherapy alone in TOPAZ-1, 12.8 versus 11.5 months, objective response 27 percent. Adding pembrolizumab gave 12.7 versus 10.9 months.",
+          "Second-line modified FOLFOX improved survival from 5.3 to 6.2 months. Ivosidenib lengthened progression-free survival from 1.4 to 2.7 months in IDH1-mutant disease. Pemigatinib, for FGFR2 fusion, produced a median survival of 21 months and responses in 35 percent. Infigratinib and futibatinib are related options. Pembrolizumab is used for mismatch-repair deficiency or microsatellite instability if durvalumab was not already given. Unresectable multinodular intrahepatic disease may be embolized, with a pooled median survival near 15 months. External-beam radiation is not standard for that disease.",
+          "Painless jaundice occurs in about 90 percent of perihilar cancers and cholangitis in about 10 percent. Rule out IgG4 disease. FISH lifts brush-cytology sensitivity from about 20 to 40 percent. Staging laparoscopy finds metastases in about 15 percent.",
+          "Unresectable single perihilar tumors under 3 cm may be transplanted after neoadjuvant chemoradiation at expert centers, with 5-year survival near 70 percent. Distal disease is treated by pancreaticoduodenectomy, median survival about 24 months and 5-year survival about 25 percent. Bilobar involvement precludes perihilar resection, and perioperative mortality can reach 10 percent."
+        ]
+      },
+      {
+        "id": "other",
+        "kicker": "Other lesions",
+        "title": "Gallbladder cancer, childhood tumors, and benign nodules",
+        "body": "Gallbladder cancer is the most common biliary cancer worldwide. Women are affected about three times as often as men, and the 2016 United States estimate was about 11,400 cases, more than cholangiocarcinoma. Stones are the main risk, yet under 1 percent of people with stones develop the cancer. Polyps of 10 mm or larger may transform. Early tumors are found at cholecystectomy; jaundice, pain, and weight loss mean advanced disease. MR cholangiography maps local invasion. Only about 20 percent of patients can have curative simple or radical cholecystectomy. Five-year survival after resection is 60 to 90 percent, depending on nodes and invasion past the muscle. Capecitabine follows a margin-negative resection. Unresectable disease is treated with gemcitabine, cisplatin, and durvalumab. Gallbladder cancers were 171 patients, about a quarter of TOPAZ-1, and advanced survival is 10 to 12 months. Second-line therapy is FOLFOX. Drain obstruction percutaneously. Radiation is not effective. Mixed hepatocellular-cholangiocarcinoma is under 0.5 percent of primary liver cancers and is managed like intrahepatic cholangiocarcinoma. A 2010 classification split classical and stem-cell types; cholangiolocellular carcinoma is a third pattern with a better course. Fibrolamellar carcinoma and hepatoblastoma should not be folded into the cirrhotic adult algorithm.",
+        "points": [
+          "Fibrolamellar carcinoma affects people about 10 to 30 years old without background liver disease. A DNAJB1-PRKACA fusion is present in 80 to 100 percent. Median survival after resection was 70 months in a series of 575 patients; advanced disease lives under 20 months. There is no standard systemic regimen.",
+          "Hepatoblastoma is the most common childhood liver tumor, about 1.5 cases per million, usually before age 3. CTNNB1 is mutated in about 70 percent. About 30 percent are resectable at diagnosis; the rest usually respond to neoadjuvant doxorubicin and cisplatin. Low alpha-fetoprotein, under 100 ng/mL, means a poor prognosis, the opposite of the adult pattern. Five-year survival is about 70 percent.",
+          "Hemangiomas occur in about 5 percent of people. Diagnose them by ultrasound unless the patient has cirrhosis or another cancer, and do not follow them unless they grow and compress structures.",
+          "Focal nodular hyperplasia is a polyclonal arterial malformation, mostly in women 40 to 50 years old. Typical MRI, with a central scar, is essentially specific. It does not become cancer.",
+          "Hepatocellular adenomas are rare, about 10 times more common in women, and linked to oral contraceptives or anabolic steroids. Risk of bleeding and cancer rises above 5 cm. Resect lesions larger than 5 cm, any adenoma in a man, and CTNNB1-mutant adenomas. Stop hormones and lose weight. Bleeders are embolized, then resected.",
+          "Inflammatory pathway activation accounts for about 50 to 60 percent of adenomas and CTNNB1 mutation for 10 to 20 percent. MRI matches the inflammatory and HNF1A patterns in about 80 percent; beta-catenin mutants need a biopsy."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "BCLC stage and the first treatment it selects",
+        "caption": "Use tumor number and size, ECOG status, and Child-Pugh class together; do not treat from tumor size alone.",
+        "columns": [
+          "Stage",
+          "Who is included",
+          "Usual first treatment",
+          "Outcome cited for that path"
+        ],
+        "rows": [
+          [
+            "Very early, 0",
+            "One nodule 2 cm or smaller, Child-Pugh A, no symptoms",
+            "Ablation or resection",
+            "Median survival beyond 6 years after resection or ablation"
+          ],
+          [
+            "Early, A",
+            "One tumor, or up to three nodules each 3 cm or smaller; Child-Pugh A or B; no symptoms",
+            "Resection, transplant, or ablation",
+            "Median survival of 60 months or more; about 10 years after transplant within Milan limits"
+          ],
+          [
+            "Intermediate, B",
+            "Multinodular liver-only disease, Child-Pugh A or B, no symptoms",
+            "Chemoembolization, sometimes with durvalumab and bevacizumab",
+            "About 25 to 30 months with chemoembolization; natural history about 16 months"
+          ],
+          [
+            "Advanced, C",
+            "Macrovascular invasion, nodes, metastases, or ECOG 1 to 2, with Child-Pugh A or B",
+            "Atezolizumab plus bevacizumab, or durvalumab plus tremelimumab",
+            "First-line median survival about 16 to 19 months"
+          ],
+          [
+            "Terminal, D",
+            "Child-Pugh C or ECOG 3 to 4",
+            "Supportive care",
+            "About 3 to 6 months"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Biopsying a cirrhotic nodule that already shows arterial enhancement and washout.",
+      "Calling hepatocellular carcinoma from alpha-fetoprotein alone, even at or above 400.",
+      "Applying noninvasive criteria to a patient who does not have cirrhosis.",
+      "Resecting a cirrhotic patient who has portal hypertension or a low platelet count with splenomegaly.",
+      "Starting bevacizumab before varices are sought and treated.",
+      "Giving ramucirumab without the high alpha-fetoprotein threshold, or immunotherapy after transplant or in active autoimmune disease.",
+      "Managing fibrolamellar carcinoma, hepatoblastoma, or a hepatocellular adenoma with the adult cirrhotic algorithm."
+    ],
+    "questions": [
+      {
+        "q": "A well man with hepatitis C cirrhosis, Child-Pugh A and no symptoms, has a new 2.4 cm nodule. Four-phase MRI shows arterial enhancement and portal-phase washout. Bilirubin is normal and there are no varices; platelets are 160,000 without splenomegaly. What is the most appropriate next step?",
+        "choices": [
+          "Biopsy before any treatment, because tissue is mandatory for every liver nodule",
+          "Treat as hepatocellular carcinoma and evaluate for resection",
+          "Start atezolizumab plus bevacizumab now",
+          "Repeat ultrasound in 6 months without cross-sectional imaging"
+        ],
+        "answer": 1,
+        "why": "In cirrhosis, arterial uptake plus later washout is specific enough that biopsy is not required. A single tumor larger than 2 cm in a patient with preserved liver function, normal bilirubin, and no portal hypertension is a resection candidate. Systemic therapy is for advanced or unsuitable disease, and a nodule this size is past ultrasound follow-up alone."
+      },
+      {
+        "q": "A patient with metastatic hepatocellular carcinoma has Child-Pugh A function, ECOG 1, and large esophageal varices. He also has active autoimmune hepatitis. Which first-line choice fits the chapter?",
+        "choices": [
+          "Atezolizumab plus bevacizumab",
+          "Tremelimumab plus durvalumab",
+          "Sorafenib or lenvatinib",
+          "Ramucirumab, regardless of alpha-fetoprotein"
+        ],
+        "answer": 2,
+        "why": "Autoimmune disease is a reason to avoid checkpoint blockade, and prior transplantation is the other major exception. Varices can be managed before bevacizumab and do not by themselves forbid the STRIDE regimen, but active autoimmune disease does. Ramucirumab is a later, alpha-fetoprotein-selected option after sorafenib, not the default first line."
+      },
+      {
+        "q": "An intrahepatic cholangiocarcinoma progresses after gemcitabine and cisplatin. The tumor has an FGFR2 fusion and intact mismatch repair. Which agent is matched to that finding?",
+        "choices": [
+          "Ivosidenib",
+          "Pemigatinib",
+          "Sorafenib",
+          "Ramucirumab"
+        ],
+        "answer": 1,
+        "why": "FGFR2 fusions in intrahepatic cholangiocarcinoma are the setting for an FGFR inhibitor such as pemigatinib, which produced responses in about 35 percent and a median survival near 21 months in a single-arm study. Ivosidenib is the IDH1 inhibitor. Sorafenib and ramucirumab belong to the hepatocellular carcinoma algorithm, not this targeted biliary pathway."
+      },
+      {
+        "q": "A 38-year-old woman on an oral contraceptive has a 3.5 cm hepatocellular adenoma. MRI suggests the inflammatory subtype, and there is no biopsy evidence of a CTNNB1 mutation. She has not bled. What does the chapter support?",
+        "choices": [
+          "Urgent resection of every adenoma, regardless of size or sex",
+          "Stop the contraceptive, advise weight loss, and reassess over the next year",
+          "Start chemoembolization as primary treatment",
+          "List her for transplant because adenomas become cancer in most women"
+        ],
+        "answer": 1,
+        "why": "Resection is indicated above 5 cm, in men, or when CTNNB1 is mutated. A smaller adenoma in a woman is followed after the contraceptive is stopped and weight is addressed, with imaging at about 1 year. Embolization is for active bleeding, followed by resection. Malignant change is a risk, especially in large or beta-catenin-mutant lesions, not the expected course of every small adenoma."
+      }
+    ],
+    "diagrams": [
+      "cancer-steps"
+    ],
+    "seeAlso": [
+      "086",
+      "088",
+      "089"
+    ]
+  },
+  {
+    "id": "088",
+    "number": 88,
+    "title": "Pancreatic Cancer",
+    "section": "neoplastic",
+    "author": "Eileen M. O'Reilly, Andrew M. Lowy, Daniel D. Von Hoff",
+    "minutes": 22,
+    "lede": "Pancreatic ductal cancer is usually found after it has spread. Stage, a pancreas-protocol scan, and a short list of genetic exceptions decide whether surgery or chemotherapy comes first.",
+    "bedside": "A 71-year-old man has six weeks of mid-epigastric pain that bores to the back and is worse after meals. His eyes are yellow, the bilirubin is 6 mg/dL, and the gallbladder is palpable. He quit smoking eight years ago and his mother died of pancreatic cancer at 54. A dual-phase scan shows a head mass touching the portal vein for less than half its circumference, with a clear superior mesenteric artery. The resident wants an immediate metallic stent and then a Whipple. The attending asks for a core biopsy and a family-history review first, because neoadjuvant therapy would require both tissue and biliary drainage, and a germline finding could change the drugs.",
+    "anchors": [
+      "More than 66,000 Americans are diagnosed and more than 51,000 die each year; 5-year survival is 13 percent overall.",
+      "SEER 5-year survival is about 44 percent for localized, 16 percent for regional, and 3.2 percent for metastatic disease.",
+      "Smoking is linked to 25 to 30 percent of cases, and the excess risk lasts at least 10 years after cessation.",
+      "One affected first-degree relative raises risk about 4.6-fold, two about 6.4-fold, and three or more about 32-fold.",
+      "KRAS is mutated in 90 to 95 percent of ductal adenocarcinomas, TP53 in about 75 percent, and SMAD4 in about half.",
+      "Only about 10 to 15 percent of patients have resectable disease at diagnosis; about 50 to 60 percent already have metastases.",
+      "Adjuvant modified FOLFIRINOX gave median survival of 54 months versus 35 months with gemcitabine.",
+      "About 1 percent of pancreatic cancers are microsatellite unstable, and KRAS G12C is present in about 1 percent."
+    ],
+    "ideas": [
+      {
+        "term": "Pancreas-protocol CT",
+        "gloss": "A dual-phase contrast scan shows how a head, body, or tail mass relates to the celiac axis, hepatic artery, superior mesenteric artery, and the mesenteric-portal vein."
+      },
+      {
+        "term": "Resectable contact",
+        "gloss": "No solid contact with the celiac axis, hepatic artery, or superior mesenteric artery, and vein contact under 180 degrees with a still-patent vein."
+      },
+      {
+        "term": "R status",
+        "gloss": "R0 means no cancer remains at the margin, R1 means microscopic margin cancer, and R2 means visible cancer was left behind."
+      },
+      {
+        "term": "KRAS-wild-type tumor",
+        "gloss": "The uncommon cancer without a KRAS mutation is more often found before age 55 and is more likely to hide a fusion, a BRAF mutation, or microsatellite instability."
+      },
+      {
+        "term": "Lewis nonsecretor",
+        "gloss": "About 8 to 15 percent of patients cannot make detectable CA19-9. CEA and CA125 are drawn so a trend still exists."
+      },
+      {
+        "term": "Maintenance olaparib",
+        "gloss": "After a germline BRCA cancer has been controlled on platinum chemotherapy, olaparib can lengthen progression-free survival compared with placebo."
+      }
+    ],
+    "path": [
+      {
+        "id": "risk",
+        "kicker": "Risk",
+        "title": "Smoking, metabolism, and inherited risk",
+        "body": "Pancreatic cancer is the third leading cause of cancer death in the United States, with more than 66,000 diagnoses and more than 51,000 deaths each year. It is the eleventh most common cancer worldwide and causes about 3 percent of new United States cancers but 8.3 percent of cancer deaths. Lifetime risk is about 1.7 percent. Five-year survival has risen from 3 percent in 1975 to 13 percent in 2024, yet it is only about 44 percent for localized disease, 16 percent for regional disease, and 3.2 percent once metastatic. Median age at diagnosis is 71. Rates are slightly higher in men and in Black people, and non-O blood groups carry extra risk. Cigarette smoking is the dominant environmental cause, accounting for an estimated 25 to 30 percent of cases, and the excess persists for at least 10 years after quitting. Well-done barbecued meat and a high-fat diet add risk; citrus and vegetables are associated with lower risk. Coffee and low-to-moderate alcohol are not clearly harmful, whereas sugary carbonated drinks are associated with higher risk. A body mass index of 30 or higher roughly doubles risk. New or unexpectedly worsening diabetes, especially with weight loss, can be a presenting clue rather than only a distant cause.",
+        "points": [
+          "Nonfamilial chronic pancreatitis raises risk about 2.3- to 16.5-fold. Cystic fibrosis and tropical pancreatitis do as well.",
+          "Heritable factors account for 10 to 16 percent of cases. One affected first-degree relative confers about a 4.6-fold risk, two a 6.4-fold risk, and three or more a 32-fold risk. Diagnosis in a relative before age 55, plus smoking, compounds that risk.",
+          "Average-risk adults are not screened. Carriers and selected relatives are counseled and, when appropriate, followed with MRI and endoscopic ultrasound on a registry.",
+          "A BRCA1, BRCA2, or PALB2 pathogenic variant should prompt both high-risk surveillance and consideration of a PARP inhibitor if metastatic cancer develops.",
+          "Bariatric surgery has been followed by a greater than 30 percent drop in several gastrointestinal cancers, including pancreatic cancer, over 3 years.",
+          "Cadmium, from smoke, welding, soldering, or diet, is only weakly associated."
+        ]
+      },
+      {
+        "id": "biology",
+        "kicker": "Biology",
+        "title": "A desmoplastic cancer with four core genes",
+        "body": "Most lethal exocrine cancers are ductal adenocarcinomas. They arise in the head, body, or tail and provoke a dense desmoplastic stroma. Acinar, colloid, medullary, and adenosquamous carcinomas behave differently and can need different treatment. Metastases from kidney, breast, lung, urothelial cancer, melanoma, or lymphoma occasionally land in the pancreas and should not be assumed to be primary. The usual precursor is pancreatic intraepithelial neoplasia, graded 1 to 3. Mutations accumulate as the grade rises, but most of these lesions never invade, and even high-grade ones are invisible on current scans. Intraductal papillary mucinous neoplasms are an alternate precursor. Side-branch lesions are more often noninvasive than main-duct lesions. MRI and endoscopic ultrasound judge risk from size, growth, main-duct caliber, and mural nodules. Mucinous cystic neoplasms favor the body and tail of women. Size above 3 cm, mural nodules, or wall thickening are concerning, yet even after progression to mucinous adenocarcinoma the outlook is often better than that of ordinary ductal cancer. Four genes dominate invasive ductal adenocarcinoma. KRAS, usually codon 12, is mutated in 90 to 95 percent. CDKN2A is lost or silenced in more than 90 percent, TP53 in about 75 percent, and DPC4/SMAD4 in about half. The specific KRAS allele now matters because allele-directed drugs exist or are in trial.",
+        "points": [
+          "KRAS-wild-type cancers are enriched under age 55 and more often carry BRAF mutations, NRG1 or NTRK1-3 fusions, or microsatellite instability.",
+          "The chapter states that BRCA2 is mutated in 3.5 to 10 percent of pancreatic adenocarcinomas.",
+          "Other germline variants under study include CFTR, PRSS2, CDK4, FANCC, APC, ATM, and the mismatch-repair genes. Some also predispose to neuroendocrine tumors.",
+          "A core biopsy, preferably 18- to 22-gauge by endoscopic ultrasound, is required for histology and for sequencing. Liver or node biopsies use a 16- to 18-gauge needle.",
+          "Draw CA19-9, CEA, and CA125 after bilirubin normalizes. Biliary obstruction itself raises CA19-9, and 8 to 15 percent of patients are Lewis-antigen nonsecretors.",
+          "Fine-needle cytology is acceptable but less useful than a core when molecular testing is planned."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "Staging",
+        "title": "Vein contact, node count, and immediate needs",
+        "body": "A cancer in the head often announces itself with jaundice, visible once bilirubin exceeds 2 mg/dL, with pruritus and pale stools. Pain is still common: a boring mid-epigastric pain radiating to the back, worse with eating or lying flat, from invasion of the splanchnic plexus. Courvoisier sign is a palpable gallbladder above a biliary block. Trousseau syndrome is migratory thrombophlebitis or unexpected venous or arterial clot. Virchow node and a Sister Mary Joseph nodule are late findings. Diabetes or a rising hemoglobin A1c over the prior 1 to 2 years is another clue. Staging starts with a pancreas-protocol dual-phase CT so arterial and portal venous phases show vessel contact. PET can uncover metastases that CT misses. Primary tumor category runs from T1, 2 cm or smaller, through T2, more than 2 and up to 4 cm, and T3, larger than 4 cm. T4 means involvement of the celiac axis, superior mesenteric artery, or common hepatic artery regardless of size. N1 is one to three regional nodes and N2 is four or more. Any distant metastasis is stage IV. Tis includes high-grade PanIN, high-grade intraductal papillary mucinous neoplasm, intraductal tubulopapillary neoplasm, and mucinous cystic neoplasm with high-grade dysplasia. Selective laparoscopy can cancel a curative operation if peritoneal disease is found. A multidisciplinary review fixes the sequence.",
+        "points": [
+          "Stage IA is T1 N0, IB is T2 N0, IIA is T3 N0, and IIB is T1 to T3 with N1. Stage III is T4 or N2. Stage IV is any metastasis.",
+          "T1 is split further: T1a is 0.5 cm or smaller, T1b is above 0.5 and under 1 cm, and T1c is 1 to 2 cm.",
+          "If upfront surgery is the plan, a biliary stent is not automatic. If neoadjuvant therapy is planned, both a tissue diagnosis and a metallic wall stent are required when the duct is blocked.",
+          "Metastatic disease is hypercoagulable. Treat clot with a direct oral anticoagulant or low-molecular-weight heparin unless anticoagulation is unsafe.",
+          "Start pancreatic enzyme replacement for cramps, bloating, steatorrhea, gas, and weight loss, and involve supportive care early.",
+          "The best surgical outcomes are tumors under 2 cm, node negative, and R0, where 5-year survival ranges from 50 to 90 percent. Few patients are found at stage I."
+        ]
+      },
+      {
+        "id": "local",
+        "kicker": "Local disease",
+        "title": "Operate, or treat first and reassess",
+        "body": "About 10 to 15 percent of patients have resectable disease: no solid tumor contact with the celiac axis, hepatic artery, or superior mesenteric artery, superior mesenteric-portal vein contact under 180 degrees, a patent vein, and no disease outside the pancreas. Median survival in that group is about 18 to 23 months. Upfront surgery is a standard path. Neoadjuvant chemotherapy is an option, used to treat micrometastases, test biology, deliver drugs before postoperative recovery interferes, and improve the chance of a negative margin. A tumor of the head, neck, or uncinate process is removed by pancreaticoduodenectomy, with or without pylorus preservation. Body and tail tumors are removed by distal pancreatectomy and splenectomy. The operation may be open or minimally invasive. R0 means no residual cancer, R1 microscopic margin involvement, and R2 gross disease left behind. After resection, 24 weeks of modified FOLFIRINOX is a standard adjuvant. Median survival was 54 months versus 35 months with gemcitabine alone, hazard ratio 0.64. Locally advanced disease, about 25 to 30 percent, means arterial contact beyond 180 degrees or venous occlusion without extrapancreatic spread. Median survival is 6 to 18 months. Chemotherapy, sometimes with radiation, is used, and about 20 percent become operable. The value of radiation remains controversial.",
+        "points": [
+          "Do not call a tumor resectable because it is small if the artery is encased. If modified FOLFIRINOX is not used, adjuvant gemcitabine with or without capecitabine or nab-paclitaxel is the listed alternative. Radiation for localized disease remains controversial.",
+          "Borderline and locally advanced disease are treated with chemotherapy before any attempt at resection.",
+          "An R2 resection is an oncologic failure and is not an acceptable planned outcome.",
+          "Pain, biliary or duodenal obstruction, thrombosis, varices, bleeding, and sepsis are the local complications of unresectable disease.",
+          "Predictors of a better metastatic course include good performance status, adequate nutrition, no liver metastases, lung-only spread, and selected germline variants.",
+          "Screening is partly an attempt to shift more cancers into stage I, where the fraction found today is small."
+        ]
+      },
+      {
+        "id": "metastatic",
+        "kicker": "Metastatic",
+        "title": "Combinations first, then the rare target",
+        "body": "Half to 60 percent of patients already have metastatic disease, and median survival with treatment is about 6 to 12 months. Active first-line regimens include FOLFIRINOX, gemcitabine, albumin-bound paclitaxel with gemcitabine, and NALIRIFOX. In untreated metastatic disease, FOLFIRINOX produced a median survival of 11.1 versus 6.8 months with gemcitabine. Nab-paclitaxel plus gemcitabine gave 8.5 versus 6.7 months, with a 2-year survival of 9 percent and a 3-year survival of 4 percent. NALIRIFOX, nanoliposomal irinotecan with fluorouracil, leucovorin, and oxaliplatin, gave 11.1 versus 9.2 months against nab-paclitaxel plus gemcitabine. After prior treatment, nanoliposomal irinotecan with fluorouracil and leucovorin improved survival to 6.1 versus 4.2 months. About 1 percent of cancers are microsatellite unstable from mismatch-repair deficiency and can respond to PD-1 blockade with pembrolizumab or nivolumab, and to CTLA-4 blockade. Germline or somatic BRCA1, BRCA2, or PALB2 loss makes a platinum combination reasonable and makes a PARP inhibitor appropriate. For a germline BRCA carrier whose cancer has not grown on initial platinum therapy, maintenance olaparib lengthened progression-free survival from 3.8 to 7.4 months, hazard ratio 0.53. KRAS G12C is only about 1 percent of cases but is the allele with a current guideline-directed drug.",
+        "points": [
+          "Gemcitabine plus erlotinib gave only 6.24 versus 5.91 months. KRAS G12D, G12V, and G12R drugs are investigational. RET, ALK, MET, NRG1, and ROS fusions, and BRAF V600E, are rare actionable findings. Neoantigen vaccines are not yet standard.",
+          "Liquid markers that combine DNA fragments, methylation, and proteins are under study for screening. No average-risk screening test is recommended now.",
+          "Do not withhold enzyme replacement or anticoagulation while waiting for a chemotherapy response.",
+          "A rising CA19-9 is interpretable only after biliary obstruction has been relieved.",
+          "Lung-only metastases have a more favorable course than liver metastases.",
+          "Most patients describe symptoms for months or years before diagnosis, but early-detection programs have not yet changed that pattern for average-risk adults."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Germline findings that change pancreatic cancer risk",
+        "caption": "Use the table to decide who needs counseling and surveillance, and which metastatic tumors may get a PARP inhibitor or immunotherapy.",
+        "columns": [
+          "Variant",
+          "Syndrome",
+          "Risk signal in this chapter"
+        ],
+        "rows": [
+          [
+            "BRCA2",
+            "Familial breast and ovarian cancer; enriched in Ashkenazi heritage",
+            "About 3.5- to 10-fold"
+          ],
+          [
+            "PALB2",
+            "Familial breast cancer",
+            "About sixfold"
+          ],
+          [
+            "CDKN2A",
+            "Familial atypical multiple-mole melanoma",
+            "About 15- to 22-fold"
+          ],
+          [
+            "STK11",
+            "Peutz-Jeghers syndrome",
+            "About 76- to 140-fold"
+          ],
+          [
+            "PRSS1",
+            "Hereditary pancreatitis",
+            "About a 40 percent chance of pancreatic cancer by age 70"
+          ],
+          [
+            "ATM",
+            "Ataxia-telangiectasia",
+            "About sixfold, calculated at age 70"
+          ],
+          [
+            "MLH1, MSH2, MSH6, PMS2",
+            "Lynch syndrome",
+            "About 9- to 36-fold; mismatch-repair deficiency can predict immunotherapy"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Screening an average-risk adult, or skipping MRI and endoscopic ultrasound in a BRCA or PALB2 carrier.",
+      "Trusting CA19-9 while the patient is still jaundiced, or assuming an undetectable CA19-9 means no cancer.",
+      "Placing a stent and operating immediately when neoadjuvant therapy was the intended path, or stenting every surgical candidate.",
+      "Calling arterial encasement resectable because the mass is under 2 cm.",
+      "Using gemcitabine alone as adjuvant therapy in a patient fit for modified FOLFIRINOX.",
+      "Missing microsatellite instability or a BRCA-pathway variant and never offering immunotherapy or a PARP inhibitor.",
+      "Forgetting pancreatic enzymes and anticoagulation while focusing only on the chemotherapy regimen."
+    ],
+    "questions": [
+      {
+        "q": "A fit 68-year-old has a pancreatic-head adenocarcinoma. The superior mesenteric artery is encased for more than half its circumference. There are no metastases. What is the appropriate initial plan?",
+        "choices": [
+          "Upfront pancreaticoduodenectomy, because any head mass is resectable",
+          "Systemic chemotherapy, with later reassessment for surgery",
+          "Gemcitabine plus erlotinib as the preferred metastatic regimen",
+          "Observation until the bilirubin exceeds 10 mg/dL"
+        ],
+        "answer": 1,
+        "why": "Arterial contact beyond 180 degrees defines locally advanced disease, not a tumor for immediate resection. Median survival is about 6 to 18 months, and roughly 20 percent become operable after chemotherapy. Radiation is optional and controversial. Erlotinib adds only a marginal survival difference and is not the preferred first step for nonmetastatic disease."
+      },
+      {
+        "q": "Metastatic pancreatic cancer in a germline BRCA2 carrier shrinks on FOLFIRINOX and then stabilizes. There is no progression. What maintenance step is supported?",
+        "choices": [
+          "Stop all treatment and scan yearly",
+          "Switch to gemcitabine plus erlotinib",
+          "Olaparib",
+          "Pembrolizumab for every BRCA2 carrier, with or without mismatch-repair loss"
+        ],
+        "answer": 2,
+        "why": "When a germline BRCA cancer has not grown during an initial platinum regimen, olaparib improved progression-free survival from 3.8 to 7.4 months versus placebo and preserved quality of life. Pembrolizumab is for the roughly 1 percent of pancreatic cancers with mismatch-repair deficiency or microsatellite instability, not for BRCA2 by itself. Stopping therapy abandons a proven maintenance option."
+      },
+      {
+        "q": "CA19-9 is undetectable in a patient with biopsy-proven pancreatic adenocarcinoma and a normal bilirubin. Which interpretation fits the chapter?",
+        "choices": [
+          "The cancer cannot be pancreatic, so repeat the biopsy",
+          "The patient may be a Lewis-antigen nonsecretor, so follow CEA and CA125",
+          "The undetectable marker means the cancer is still resectable",
+          "Start antibiotics and expect CA19-9 to rise into the diagnostic range"
+        ],
+        "answer": 1,
+        "why": "About 8 to 15 percent of patients do not secrete CA19-9 because they lack the Lewis antigen. CEA and CA125 give a trend that CA19-9 cannot. An undetectable marker does not assign stage, and antibiotics are not indicated for an asymptomatic enzyme elevation. Bilirubin should be normalized before interpreting a high CA19-9, but a truly absent marker will stay absent."
+      },
+      {
+        "q": "A 52-year-old woman has a 2.2 cm pancreatic-body cyst with a mural nodule. Which statement matches the chapter?",
+        "choices": [
+          "Every side-branch intraductal papillary mucinous neoplasm should be resected immediately",
+          "Size over 3 cm, a mural nodule, or wall thickening are concerning features of a mucinous cystic neoplasm",
+          "High-grade PanIN is reliably seen on CT, so imaging clears her",
+          "Mucinous adenocarcinoma has the same prognosis as ordinary ductal adenocarcinoma"
+        ],
+        "answer": 1,
+        "why": "Mucinous cystic neoplasms favor the body and tail in women. Worry rises with size above 3 cm, mural nodules, or thickening, although her 2.2 cm lesion already has a nodule and still needs specialist assessment. Side-branch intraductal papillary lesions are more often noninvasive than main-duct lesions. High-grade PanIN is not visible on current imaging. Even after malignant change, these cystic cancers often do better than typical ductal adenocarcinoma."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "087",
+      "089"
+    ]
+  },
+  {
+    "id": "089",
+    "number": 89,
+    "title": "Gastrointestinal Neuroendocrine Tumors",
+    "section": "neoplastic",
+    "author": "Matthew H. Kulke",
+    "minutes": 30,
+    "lede": "Gastrointestinal neuroendocrine tumors range from indolent hormone-secreting nodules to high-grade carcinomas. Site, grade, and the secreted hormone decide surgery, a somatostatin analogue, or chemotherapy.",
+    "bedside": "A 54-year-old woman has watery diarrhea ten times a day and sudden deep-red flushes of the face and neck after cheese or alcohol. She was told for two years that she had irritable bowel syndrome. CT shows a calcified mesenteric mass tethering the ileum in a spoke-and-wheel pattern and several liver lesions. A gallium-68 dotatate PET lights up the bowel mass, the nodes, and the liver. The intern starts loperamide and orders an immediate right hemicolectomy. The attending holds surgery until a 24-hour urinary 5-HIAA is back, asks about right-sided valve disease, and plans a somatostatin analogue both for the diarrhea and because the receptors that light up on PET are also the target of later radioligand therapy.",
+    "anchors": [
+      "United States incidence of neuroendocrine tumors rose about 6.4-fold from 1973 to 2012, and prevalence exceeded 170,000.",
+      "Only about 20 percent of pancreatic neuroendocrine tumors cause a hormone syndrome. Insulinoma is the most common functional type.",
+      "Well-differentiated grade 1 tumors have fewer than 2 mitoses per 10 high-power fields and Ki-67 under 3 percent.",
+      "Grade 3 well-differentiated tumors and poorly differentiated carcinomas both have mitoses above 20 and Ki-67 above 20 percent, but they are not treated the same way.",
+      "Appendiceal tumors under 2 cm with well-differentiated histology rarely metastasize. Tumors of 2 to 3 cm metastasize in about 20 to 30 percent.",
+      "Median survival for advanced well-differentiated small-bowel tumors exceeds 5 years. Advanced pancreatic tumors have moved from about 2 years to about 4 years.",
+      "In NETTER-1, progression-free survival at 20 months was 65.2 percent with lutetium-177 dotatate versus 10.8 percent with high-dose octreotide.",
+      "Platinum chemotherapy for high-grade neuroendocrine carcinoma produced responses in 42 percent when Ki-67 was 55 percent or higher, but only 15 percent when Ki-67 was lower."
+    ],
+    "ideas": [
+      {
+        "term": "Functional versus nonfunctional",
+        "gloss": "A functional tumor causes a hormone syndrome. Most pancreatic neuroendocrine tumors are silent until bulk, pain, or an incidental scan reveals them."
+      },
+      {
+        "term": "Gastrinoma triangle",
+        "gloss": "The region bounded by the duodenum, the pancreas, and the junction of the cystic and common bile ducts. Most sporadic gastrinomas arise in the duodenum, not the pancreatic body."
+      },
+      {
+        "term": "Carcinoid syndrome",
+        "gloss": "Flushing and diarrhea from serotonin and other mediators, usually only after small-bowel or appendiceal tumors drain into the systemic circulation through liver or retroperitoneal deposits."
+      },
+      {
+        "term": "Somatostatin-receptor imaging",
+        "gloss": "Gallium-68 dotatate, DOTATOC, or copper-64 dotatate PET finds receptor-rich tumors. Physiologic uptake in the uncinate process, sarcoidosis, meningioma, and thyroid disease can be falsely positive."
+      },
+      {
+        "term": "Peptide-receptor radioligand therapy",
+        "gloss": "A radioactive somatostatin analogue is internalized by receptor-positive cells. Lutetium-177 dotatate is used after progression, or up front when the burden or symptoms are severe."
+      },
+      {
+        "term": "Ki-67 split inside high grade",
+        "gloss": "Among high-grade neuroendocrine carcinomas, platinum plus etoposide works better when Ki-67 is 55 percent or higher than when proliferation is lower."
+      }
+    ],
+    "path": [
+      {
+        "id": "grade",
+        "kicker": "Classification",
+        "title": "Differentiation and grade before any drug",
+        "body": "Gastroenteropancreatic neuroendocrine tumors are mostly indolent compared with other cancers, but behavior tracks histology. Well-differentiated tumors are monotonous round cells that stain for chromogranin and synaptophysin and hold neurosecretory granules. Grade 1 has fewer than 2 mitoses per 10 high-power fields and Ki-67 under 3 percent. Grade 2 has 2 to 20 mitoses and Ki-67 of 3 to 20 percent. A rare well-differentiated grade 3 tumor exceeds 20 mitoses and has Ki-67 above 20 percent. Poorly differentiated neuroendocrine carcinoma shares those high counts but is a different disease, treated more like small-cell carcinoma. Sporadic pancreatic tumors often lose MEN1, in about 44 percent, and DAXX or ATRX, together about 43 percent. mTOR-pathway mutations occur in about 15 percent. Small-bowel tumors rarely have a recurrent mutation; CDKN1B is altered in about 8 percent, loss of chromosome 18 is common, and epigenetic change is frequent but of uncertain clinical meaning. Inherited risk is real but uncommon. MEN1, from loss of menin on 11q13, causes pancreatic tumors plus hyperparathyroidism and pituitary adenomas, and less often bronchial or thymic tumors. Von Hippel-Lindau, neurofibromatosis type 1, and tuberous sclerosis, through TSC1 or TSC2, also predispose to pancreatic tumors. Familial small-bowel tumors occur as multiple synchronous lesions, usually without a known gene. Tobacco, alcohol, and diet have not been clearly linked.",
+        "points": [
+          "Do not treat a well-differentiated grade 3 tumor with the small-cell regimen by default. The carcinoma category is the poorly differentiated one.",
+          "Adjuvant systemic therapy is not recommended after resection of a well-differentiated tumor. A platinum regimen, with or without radiation, is sometimes considered after resection of high-grade disease, but benefit is unproven.",
+          "Chromogranin A is neither sensitive nor specific. Proton-pump inhibitors and renal impairment raise it. Do not use it to establish a new diagnosis.",
+          "FDG PET is often negative in low-grade tumors and more useful when grade is high. Dotatate uptake falls as grade rises.",
+          "More than 90 percent of neuroendocrine tumors express somatostatin receptors, which is why receptor imaging and receptor-targeted treatment work.",
+          "Observation is reasonable for asymptomatic, small-volume, indolent disease, but progression is the natural course, so surveillance has to be close."
+        ]
+      },
+      {
+        "id": "functional",
+        "kicker": "Hormones",
+        "title": "Pancreatic syndromes are not one disease",
+        "body": "Only about 20 percent of pancreatic neuroendocrine tumors secrete enough hormone to cause a syndrome. Insulinoma is the most common, then glucagonoma and gastrinoma. Gastrinoma presents as Zollinger-Ellison syndrome: pain, diarrhea, reflux, and peptic ulcers, classically multiple ulcers plus diarrhea. Up to 25 percent of those patients have MEN1, so ask about family history and check for hyperparathyroidism. Fasting gastrin is high, but proton-pump inhibitors and achlorhydria from atrophic gastritis also raise gastrin. Most sporadic gastrinomas, 50 to 90 percent, are small duodenal tumors in the gastrinoma triangle and are hard to find. A proton-pump inhibitor is first-line symptom control. Resect sporadic disease once acid is controlled. In MEN1, tumors are multiple; surgery is generally reserved for lesions about 1.5 to 2 cm or larger. Insulinoma causes fasting hypoglycemia with high insulin, proinsulin, and C-peptide. Exogenous insulin has low C-peptide, and sulfonylureas should be measured. Somatostatin analogues can worsen hypoglycemia by suppressing glucagon and other counterregulatory hormones, so diazoxide or everolimus is preferred. Most insulinomas are under 2 cm and are best found by endoscopic ultrasound. Glucagonoma causes necrolytic migratory erythema, glucose intolerance, and weight loss, with glucagon often above 1000 pg/mL, and the tumor is usually large and in the tail. VIPoma causes watery diarrhea, hypokalemia, and achlorhydria.",
+        "points": [
+          "Somatostatinoma causes diabetes, gallbladder disease, diarrhea, and steatorrhea. Tumors are large, often metastatic, and rarely part of MEN1. Benefit from a somatostatin analogue is questionable.",
+          "Ectopic ACTH can appear as a gastrinoma evolves. Metyrapone or ketoconazole blocks cortisol synthesis; adrenalectomy is considered if the primary cannot be removed.",
+          "Nonfunctional tumors under 1 cm and low grade can usually be watched. Above 2 cm, metastasis is likely enough that resection is recommended if the patient can tolerate surgery. Between those sizes, judgment includes surgical risk.",
+          "In MEN1, partial pancreatectomy does not prevent new tumors, and total pancreatectomy is morbid. Operate for symptoms or growth beyond 2 cm.",
+          "VIP can also be high in inflammatory bowel disease, after bowel resection, and in radiation enteritis. Laxative or diuretic abuse mimics the picture.",
+          "Anti-insulin-receptor antibodies can treat insulinoma hypoglycemia but remain investigational."
+        ]
+      },
+      {
+        "id": "sites",
+        "kicker": "Sites",
+        "title": "Stomach, ileum, appendix, and rectum diverge",
+        "body": "Extrapancreatic tumors, once called carcinoids, are most often gastric, distal small-bowel, appendiceal, or rectal. Type 1 gastric tumors come from autoimmune atrophic gastritis and loss of acid, so gastrin rises and fundic endocrine cells proliferate. Pernicious anemia and a low B12 are common. They are usually multiple and indolent and can be watched. Antrectomy removes the gastrin source if they grow. Type 2 tumors are the same hyperplasia driven by a gastrinoma; remove the gastrinoma. Type 3 tumors are solitary, occur with a normal gastrin, and are aggressive. Small-bowel tumors hide in the submucosa of the terminal ileum, are often multiple, and cause mesenteric fibrosis through serotonin. Nodal metastases are often larger than the primary and calcify, producing the spoke-and-wheel CT sign. Resect localized disease with curative intent. Appendiceal tumors are usually incidental at appendectomy. Well-differentiated lesions under 2 cm almost never need more than the appendectomy. Risk is about 20 to 30 percent for tumors of 2 to 3 cm and higher above 3 cm, so stage and perform a right colectomy if there are no distant metastases. Rectal tumors are often under 1 cm, found on screening colonoscopy, and removed endoscopically. One third of 1 to 2 cm rectal tumors, and more than 70 percent of those over 2 cm, have metastases.",
+        "points": [
+          "In some Asian series rectal tumors make up as many as 90 percent of neuroendocrine tumors, versus up to 14 percent in European series.",
+          "Whether a sub-2 cm appendiceal tumor at the base, or one invading the mesoappendix, needs a colectomy is uncertain.",
+          "Mixed neuroendocrine-adenocarcinoma, sometimes called an adenocarcinoid, is treated according to the more aggressive component, usually like colorectal adenocarcinoma.",
+          "Mesenteric fibrosis can obstruct the bowel or cause ischemia. That symptom, not a survival claim, is the clearest reason to resect a primary in metastatic disease.",
+          "Type 1 gastric disease shows high gastrin and low B12. Type 3 disease has a normal gastrin; small lesions can be wedged or removed endoscopically, and larger ones need partial gastrectomy with nodes. Resecting an asymptomatic small-bowel primary in already metastatic disease has conflicting data.",
+          "Gastric tumors that keep growing after surveillance can regress after antrectomy because the gastrin drive is removed."
+        ]
+      },
+      {
+        "id": "carcinoid",
+        "kicker": "Syndrome",
+        "title": "Serotonin, valves, and crisis",
+        "body": "Carcinoid syndrome is mostly a disease of metastatic small-bowel or appendiceal tumors. Hepatic or retroperitoneal deposits let serotonin and other mediators skip portal metabolism and reach the systemic blood. Flushing is sudden, deep red or violaceous, over the face and neck, lasts 2 to 5 minutes early and hours later, and is provoked by stress, alcohol, exercise, or foods such as cheese. Diarrhea is watery and can exceed 10 stools a day. Wheeze and, late, cognitive change are less common. Tryptophan hydroxylase makes serotonin. As much as half of dietary tryptophan can be consumed, so niacin runs short and pellagra-like skin lesions appear. Urinary or plasma 5-HIAA supports the diagnosis but is not perfect: salmon and eggs can raise it. Octreotide and lanreotide, which bind somatostatin receptors 2 and 5, control diarrhea and flushing. Long-term use causes gallstones, so a planned operation should include cholecystectomy. Telotristat ethyl blocks tryptophan hydroxylase in the periphery. In 135 patients who still had diarrhea on a somatostatin analogue, it reduced stool frequency and urinary 5-HIAA. Crisis is a sudden release during surgery, embolization, anesthesia, or epinephrine, with shock or severe hypertension. Have an analogue immediately available.",
+        "points": [
+          "Carcinoid heart disease affects about two thirds of patients with the syndrome. Fibrous plaques retract the tricuspid and pulmonary valves. Tricuspid regurgitation is nearly universal.",
+          "Left-sided valve disease occurs in under 10 percent and is linked to a patent foramen ovale, because the lung normally clears serotonin.",
+          "Analogues and telotristat do not regress established valve lesions, although lower serotonin may slow new injury. That effect has not been proven in a trial.",
+          "Valve replacement, including catheter-based replacement, is considered before right heart failure is severe, and only when tumor control is adequate.",
+          "Have an analogue available in the operating room. Breakthrough flushing in the last week of a cycle can be treated by dosing every 3 weeks or adding short-acting octreotide. Persistent bloating may be pancreatic insufficiency.",
+          "A negative 5-HIAA does not exclude a mediator syndrome. Do not diagnose carcinoid syndrome from flushing alone."
+        ]
+      },
+      {
+        "id": "liver",
+        "kicker": "Control of growth",
+        "title": "Analogues, liver-directed therapy, and lutetium",
+        "body": "Somatostatin analogues slow growth as well as secretion. In PROMID, monthly octreotide LAR 30 mg lengthened time to progression of metastatic small-bowel tumors from 6 to 14 months. CLARINET then showed that lanreotide, in a broader group of well or moderately differentiated gastroenteropancreatic tumors, left 65 percent progression-free at 2 years versus 33 percent on placebo. Either drug is an acceptable first systemic treatment when disease is bulky, symptomatic, or progressing. The liver is often the dominant metastatic site. Resection of limited, well-differentiated liver disease has produced 5-year survival approaching 90 percent in selected series. When both lobes are involved, hepatic-artery embolization uses the fact that tumors depend on the artery while hepatocytes depend on the portal vein. Bland embolization, chemoembolization, and radioembolization all produce responses in more than half of patients. If receptor imaging is positive and disease progresses, peptide-receptor therapy is next. Yttrium-90 has deeper beta penetration but more renal and marrow toxicity. Lutetium-177 dotatate is better tolerated. In NETTER-1, 229 patients with inoperable midgut tumors received four doses every 8 weeks or high-dose octreotide. Responses occurred in 18 percent, and 20-month progression-free survival was 65.2 versus 10.8 percent. NETTER-2 extended the finding to grade 2 and 3 gastroenteropancreatic tumors, with median progression-free survival of 22.8 versus 8.5 months.",
+        "points": [
+          "Amino-acid infusion during lutetium treatment protects the kidneys. Leukemia and myelodysplasia are rare late events in series of more than 1000 patients.",
+          "PROMID placebo time to progression was about 6 months and CLARINET placebo progression-free survival was much longer. The gap is selection, not a reason to prefer one analogue.",
+          "False-positive dotatate uptake occurs in the pancreatic uncinate process, sarcoid, meningioma, and thyroiditis or goiter.",
+          "Start an analogue for larger, progressive, or symptomatic disease, not for every tiny asymptomatic metastasis. Liver transplant series show about 50 percent 5-year survival and frequent recurrence. Interferon is now used less often because of fatigue, depression, and marrow suppression.",
+          "Cabozantinib, in CABINET, lengthened progression-free survival to 8.5 versus 4 months in extrapancreatic tumors and 13.8 versus 4.5 months in pancreatic tumors.",
+          "Everolimus 10 mg daily is a standard growth-control option. RADIANT-3 showed 11.0 versus 4.6 months in pancreatic disease, and RADIANT-4 showed 11 versus 3.9 months in nonpancreatic gastrointestinal or lung disease."
+        ]
+      },
+      {
+        "id": "systemic",
+        "kicker": "Drugs by site",
+        "title": "Alkylators for pancreas, platinum for carcinoma",
+        "body": "Cytotoxic chemotherapy does little for most extrapancreatic tumors, but alkylators matter in pancreatic neuroendocrine tumors. Streptozocin combinations were historic and are now rarely used. Temozolomide replaced them. With capecitabine, in 144 patients, responses were similar to temozolomide alone, 33 versus 28 percent, but progression-free survival was 22.7 versus 14.4 months. VEGF-pathway kinase inhibitors exploit the vascularity of these tumors. Sunitinib 37.5 mg daily lengthened progression-free survival from 5.5 to 11.4 months in progressive pancreatic disease. Surufatinib 300 mg daily did similarly, 10.9 versus 3.7 months in a Chinese pancreatic trial and 9.2 versus 3.8 months in extrapancreatic disease. Pazopanib improved extrapancreatic progression-free survival from 8.5 to 11.6 months. Oxaliplatin with a fluoropyrimidine and bevacizumab has activity, especially in intermediate-grade tumors. Checkpoint blockade is weak in well-differentiated disease: pembrolizumab responses were only 3.7 percent among 107 patients in KEYNOTE-158. Poorly differentiated nonpancreatic carcinomas are different. Ipilimumab plus nivolumab produced responses in 44 percent of 32 such patients. Otherwise the first-line pattern copies small-cell lung cancer: cisplatin or carboplatin with etoposide. A series of 252 high-grade carcinomas found platinum responses of 42 percent when Ki-67 was at least 55 percent, versus 15 percent below that line.",
+        "points": [
+          "Capecitabine plus temozolomide is the preferred chemotherapy for advanced pancreatic neuroendocrine tumors, not for routine small-bowel carcinoid.",
+          "Sorafenib, pazopanib, and axitinib have single-arm activity in pancreatic disease. Cabozantinib has randomized evidence in both pancreatic and extrapancreatic disease.",
+          "RADIANT-2 added everolimus to octreotide and found 16.4 versus 11.3 months, a difference of only borderline significance. RADIANT-4 did not require octreotide.",
+          "Low PD-1 and PD-L1 expression, plus suppressive myeloid cells, helps explain why well-differentiated tumors ignore single-agent pembrolizumab.",
+          "Chimeric-antigen-receptor T cells remain investigational.",
+          "Do not wait for symptoms if a high-grade carcinoma is already metastatic. Its tempo is not the tempo of a grade 1 ileal tumor."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Secretory syndromes and the first drug for symptoms",
+        "caption": "Control the hormone syndrome before arguing about antitumor therapy, and do not use one analogue for every syndrome.",
+        "columns": [
+          "Tumor",
+          "Typical picture",
+          "First symptom control"
+        ],
+        "rows": [
+          [
+            "Gastrinoma",
+            "Ulcers, reflux, and diarrhea, often from the gastrinoma triangle",
+            "Proton-pump inhibitor; add a somatostatin analogue if acid symptoms persist"
+          ],
+          [
+            "Insulinoma",
+            "Fasting hypoglycemia, confusion, and weight gain",
+            "Diazoxide or everolimus; somatostatin analogues can deepen hypoglycemia"
+          ],
+          [
+            "Glucagonoma",
+            "Necrolytic migratory erythema, glucose intolerance, weight loss",
+            "Somatostatin analogue, plus perioperative anticoagulation"
+          ],
+          [
+            "VIPoma",
+            "Watery diarrhea, hypokalemia, and achlorhydria",
+            "Volume and potassium first, then a somatostatin analogue"
+          ],
+          [
+            "Somatostatinoma",
+            "Diabetes, gallbladder disease, diarrhea, and steatorrhea",
+            "Resect localized disease; analogue benefit is uncertain"
+          ],
+          [
+            "Carcinoid syndrome",
+            "Flush, diarrhea, and right-sided valve disease after hepatic or retroperitoneal spread",
+            "Octreotide or lanreotide; telotristat if diarrhea persists"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Diagnosing gastrinoma from a high gastrin while the patient is still taking a proton-pump inhibitor.",
+      "Giving a somatostatin analogue for insulinoma and precipitating worse hypoglycemia.",
+      "Treating a 1.2 cm well-differentiated appendiceal tumor with a right colectomy, or watching a 3 cm one after appendectomy alone.",
+      "Starting pembrolizumab for a well-differentiated tumor because checkpoint drugs work in other cancers.",
+      "Reading physiologic uncinate uptake on a dotatate scan as a pancreatic primary.",
+      "Using chromogranin A to prove a new diagnosis in a patient on a proton-pump inhibitor.",
+      "Forgetting echocardiography in florid carcinoid syndrome, or operating without an analogue available for crisis."
+    ],
+    "questions": [
+      {
+        "q": "A patient with a duodenal gastrinoma has painful ulcers and diarrhea. Fasting gastrin is high, and he has hyperparathyroidism. What is the best initial move?",
+        "choices": [
+          "Immediate total pancreatectomy because MEN1 tumors cannot be observed",
+          "A proton-pump inhibitor, then localize the gastrin source and evaluate MEN1",
+          "Everolimus, as first symptom control for every functional tumor",
+          "Diazoxide to suppress gastrin"
+        ],
+        "answer": 1,
+        "why": "A proton-pump inhibitor is the initial treatment for Zollinger-Ellison symptoms and usually controls pain and diarrhea quickly. Hyperparathyroidism plus a gastrinoma suggests MEN1, where tumors are multiple and surgery is generally aimed at lesions about 1.5 to 2 cm or larger rather than at total pancreatectomy. Diazoxide and everolimus are insulinoma tools, not gastrinoma tools."
+      },
+      {
+        "q": "An incidental 1.4 cm well-differentiated appendiceal neuroendocrine tumor is found after appendectomy for appendicitis. Margins are clear and there is no mesoappendiceal invasion. What does the chapter support?",
+        "choices": [
+          "Appendectomy alone is sufficient",
+          "Completion right colectomy for every appendiceal neuroendocrine tumor",
+          "Adjuvant capecitabine and temozolomide",
+          "Monthly octreotide even though there is no residual disease or syndrome"
+        ],
+        "answer": 0,
+        "why": "Well-differentiated appendiceal tumors under 2 cm have an extremely low risk of nodal or distant spread, so appendectomy is considered enough. Risk rises to about 20 to 30 percent at 2 to 3 cm and is higher above 3 cm, which is when staging and right colectomy are discussed. Adjuvant chemotherapy is not recommended for resected well-differentiated disease, and an analogue is for residual secretory or progressive tumor."
+      },
+      {
+        "q": "Metastatic grade 2 midgut disease progresses on octreotide LAR. Dotatate PET is strongly positive and the kidneys are normal. Which treatment has randomized support?",
+        "choices": [
+          "Pembrolizumab",
+          "Lutetium-177 dotatate",
+          "Cisplatin and etoposide",
+          "Streptozocin as the current preferred pancreatic regimen"
+        ],
+        "answer": 1,
+        "why": "NETTER-1 showed that lutetium-177 dotatate improved progression-free survival versus high-dose octreotide in receptor-positive midgut tumors, with responses in 18 percent. Pembrolizumab responses in well-differentiated neuroendocrine tumors were only about 3.7 percent. Platinum and etoposide are for poorly differentiated high-grade carcinoma. Streptozocin is an older pancreatic regimen that temozolomide has largely replaced, and this tumor is midgut rather than pancreatic."
+      },
+      {
+        "q": "A metastatic pancreatic neuroendocrine tumor, well differentiated, is enlarging. There is no hormone syndrome. Which regimen fits best as chemotherapy?",
+        "choices": [
+          "Capecitabine plus temozolomide",
+          "FOLFOX as the default for every neuroendocrine tumor",
+          "Single-agent pembrolizumab",
+          "Diazoxide"
+        ],
+        "answer": 0,
+        "why": "Alkylating chemotherapy is useful in pancreatic neuroendocrine tumors, and capecitabine plus temozolomide lengthened progression-free survival to 22.7 months from 14.4 months with temozolomide alone. The same chemotherapy has little role in most small-bowel tumors. Pembrolizumab is ineffective in ordinary well-differentiated disease. Diazoxide treats insulinoma hypoglycemia and has no antitumor role in a nonfunctional tumor."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "087",
+      "088"
+    ]
+  },
+  {
+    "id": "090",
+    "number": 90,
+    "title": "Renal Cell Carcinoma",
+    "section": "neoplastic",
+    "author": "Robert J. Motzer, Martin H. Voss",
+    "minutes": 18,
+    "lede": "Most kidney cancers are renal cell carcinomas, often found by chance. Histology, stage, and a short list of immunotherapy combinations now drive treatment.",
+    "bedside": "A 62-year-old man with hypertension has microscopic hematuria after a CT done for diverticulitis shows a 5 cm right renal mass. He has no flank pain and no palpable mass. The hemoglobin is low, calcium is high, and the chest radiograph is clear. The intern quotes the classic triad and schedules radical nephrectomy for the next day. The attending points out that an incidental solid mass is malignant until proven otherwise, that this tumor is still confined and under 7 cm, and that a partial nephrectomy may preserve kidney function. She also asks whether a hereditary syndrome belongs in the history before anyone talks about adjuvant immunotherapy.",
+    "anchors": [
+      "Renal cell carcinoma is 90 to 95 percent of malignant kidney tumors.",
+      "United States cases are about 81,000 a year, with close to 15,000 deaths. The male-to-female ratio is 2 to 1.",
+      "About 65 percent of patients present with stage I or II disease, 15 to 20 percent with stage III, and 15 to 20 percent with stage IV.",
+      "Overall 5-year survival is 77 percent, but it varies sharply by stage.",
+      "Clear-cell carcinoma is about 70 percent of cases and more than 80 percent of cancers that metastasize.",
+      "Erythrocytosis is present in only about 3 percent of patients. Anemia is more common.",
+      "With modern first-line immunotherapy combinations, zero IMDC factors associate with median survival of at least 5 years, one or two factors with about 4 years, and three to six factors with about 3 years.",
+      "Objective responses to the approved immunotherapy doublets occur in 40 to 70 percent of patients, and complete radiographic disappearance in about 10 percent."
+    ],
+    "ideas": [
+      {
+        "term": "VHL-HIF axis",
+        "gloss": "Loss of VHL lets hypoxia-inducible factor drive VEGF. That is why clear-cell cancers respond to angiogenesis inhibitors, and why belzutifan is used in von Hippel-Lindau disease."
+      },
+      {
+        "term": "IMDC risk",
+        "gloss": "Six clinical factors, not a gene panel, separate metastatic prognosis: performance status, hemoglobin, calcium, neutrophils, platelets, and a short interval from diagnosis to treatment."
+      },
+      {
+        "term": "Nephron-sparing surgery",
+        "gloss": "Partial nephrectomy treats selected small or bilateral tumors and solitary kidneys while lowering the chronic kidney disease and cardiovascular cost of removing a whole kidney."
+      },
+      {
+        "term": "Cytoreductive nephrectomy",
+        "gloss": "Removing the primary tumor despite metastases is for carefully chosen patients, including those who need control of pain or bleeding, not a routine step."
+      },
+      {
+        "term": "Internist's tumor",
+        "gloss": "Older name for a cancer that presented with a paraneoplastic syndrome. Incidental imaging has made the classic triad of hematuria, pain, and a mass uncommon."
+      }
+    ],
+    "path": [
+      {
+        "id": "inherit",
+        "kicker": "Risk",
+        "title": "Sporadic cancer and a few inherited patterns",
+        "body": "Renal cell carcinoma accounts for 90 to 95 percent of kidney cancers. Most of the remaining 5 to 10 percent are urothelial carcinomas of the renal pelvis. United States incidence plateaued near 64,000 cases a year between 2012 and 2018, then rose to about 81,000, with close to 15,000 deaths. It is the seventh most common cancer, sixth in men and ninth in women, and men are affected twice as often as women. It is uncommon before age 45 and peaks from 55 to 75. Smoking, obesity, and hypertension are the established associations. Risk also rises when polycystic kidney disease has led to chronic renal failure. Most tumors are sporadic. Von Hippel-Lindau disease is autosomal dominant, maps to VHL at 3p25, and carries about a 70 percent lifetime risk of clear-cell carcinoma, along with retinal and central-nervous-system hemangioblastomas, pheochromocytoma, cysts, and neuroendocrine tumors. Belzutifan, which inhibits HIF-2 alpha, is approved for those VHL-associated tumors. Birt-Hogg-Dube syndrome, from folliculin, adds fibrofolliculomas and lung cysts; about a third of patients develop a renal tumor, usually chromophobe. Hereditary papillary carcinoma is driven by MET. Hereditary leiomyomatosis and renal cell carcinoma comes from fumarate hydratase. BAP1 predisposition and tuberous sclerosis complete the main inherited list. Worldwide there are more than 400,000 diagnoses and more than 175,000 deaths a year.",
+        "points": [
+          "Tuberous sclerosis causes angiomyolipomas more often than carcinoma, through TSC1 or TSC2.",
+          "BAP1 tumor predisposition is mostly clear cell, but chromophobe and papillary tumors occur, with melanoma, mesothelioma, and atypical Spitz tumors.",
+          "Higher incidence is reported in developed countries. Mortality has stabilized in Europe and the United States, not in regions with less access to targeted drugs.",
+          "United States and European guidelines for localized and metastatic disease are similar when the drugs are available.",
+          "Do not confuse a renal-pelvis urothelial carcinoma with a cortical renal cell carcinoma. They are staged and treated differently."
+        ]
+      },
+      {
+        "id": "histo",
+        "kicker": "Pathology",
+        "title": "Clear cell is common; medullary is urgent",
+        "body": "Clear-cell carcinoma is about 70 percent of cases, arises from proximal tubular epithelium, and accounts for more than 80 percent of cancers that metastasize. Loss of chromosome 3p is the earliest event and removes one copy of VHL, PBRM1, BAP1, and SETD2. The remaining VHL allele is then silenced. VHL normally ubiquitinates hypoxia-inducible factors. Without it, VEGF signaling drives angiogenesis, which is why these tumors respond to antiangiogenic drugs. Early loss of 9p marks a high risk of early metastasis and worse cancer-specific survival. Papillary carcinoma is 10 to 15 percent of cases, can be bilateral and multifocal, and is marked by MET activation or gain of chromosome 7, where MET sits. Those events are considered targetable with MET inhibitors. Chromophobe carcinoma is 5 percent or less, arises from the distal nephron, and is usually indolent. It loses whole copies of chromosomes 1, 2, 6, 10, 13, and 17, with recurrent TP53, PTEN, and TERT-promoter changes. TFE3-rearranged carcinoma is under 5 percent of adult tumors but is the predominant pediatric renal carcinoma. SMARCB1-deficient renal medullary carcinoma, the former medullary carcinoma, is rare, very aggressive, and associated with sickle cell trait. Tumors that fit no category are unclassified and have a variable course.",
+        "points": [
+          "Papillary tumors also show CDKN2A deletions and gains of chromosome 17.",
+          "Chromophobe cancers can look indolent for years. Medullary SMARCB1-deficient cancers cannot be watched.",
+          "A growing list of molecular subtypes exists, but no biomarker yet chooses among metastatic regimens.",
+          "Oncocytoma is a benign look-alike, along with angiomyolipoma, adenoma, cyst, abscess, lymphoma, sarcoma, Wilms tumor, and metastasis. Sarcomatoid growth can appear inside several carcinoma types.",
+          "The most common distant sites are lung, lymph nodes, liver, bone, and brain."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "Stage",
+        "title": "Size, vein, and Gerota fascia",
+        "body": "Hematuria, flank pain, and a mass still occur, but most tumors are incidental. Paraneoplastic findings include erythrocytosis in about 3 percent, hypercalcemia, Stauffer syndrome, and acquired dysfibrinogenemia. Anemia is more common than erythrocytosis and suggests more advanced disease. Evaluation is a CT of the abdomen and pelvis, a chest radiograph, and urinalysis. A chest CT follows a suspicious radiograph. MRI is used for vena cava thrombus or when contrast is unsafe. Any solid renal mass is malignant until proven otherwise. If there are no metastases, surgery is indicated even when tumor is in the renal vein or vena cava. Stage I is 7 cm or smaller and confined to the kidney. Stage II is larger but still confined. Stage III extends through the capsule but stays inside Gerota fascia, grossly invades the renal vein, or involves regional nodes. Stage IV invades adjacent organs or involves nonregional nodes or distant metastases. About 65 percent of patients present in stage I or II, 15 to 20 percent in stage III, and 15 to 20 percent in stage IV. Five-year survival across all cases is 77 percent. For metastatic counseling, the IMDC model counts poor performance status, low hemoglobin, high calcium, high neutrophils, high platelets, and less than a year from diagnosis to systemic therapy.",
+        "points": [
+          "With first-line checkpoint-inhibitor combinations, zero IMDC factors track with median survival of at least 5 years, one or two factors with about 4 years, and three to six with about 3 years.",
+          "Incidental detection of low-stage tumors has improved survival and increased partial nephrectomy. Fever, weight loss, and a varicocele still occur, but the classic triad is uncommon.",
+          "Needle biopsy is for the small tumor whose surgery will be delayed, not for every mass heading straight to resection.",
+          "The course of metastatic disease can be long and unpredictable, including rare spontaneous regression.",
+          "Do not start systemic therapy on the day an asymptomatic, indolent metastasis is found. Document progression first when the tempo allows it."
+        ]
+      },
+      {
+        "id": "local",
+        "kicker": "Local therapy",
+        "title": "Take the tumor, spare the nephron when you can",
+        "body": "Stage I and II tumors, and selected stage III tumors, are treated by radical or partial nephrectomy. A radical operation removes Gerota fascia and its contents, including the kidney, and usually an abnormal adrenal gland and nodes that look involved. Open, laparoscopic, or robotic routes are acceptable. Template node dissection without visible nodes is controversial. Tumor in the renal vein or vena cava is still resectable and the thrombus is removed. Partial nephrectomy is preferred when the kidney is solitary, tumors are bilateral, or renal function is already reduced, and it is also reasonable for a small mass in a patient with two normal kidneys. Removing the whole kidney raises the risk of chronic kidney disease and of cardiovascular morbidity and mortality. Adjuvant cytokines and adjuvant targeted drugs were largely negative in randomized trials. Pembrolizumab for 12 months is approved after nephrectomy when recurrence risk is increased, because it improved disease-free survival versus placebo. Low-risk patients are observed. In metastatic disease, surgery has a limited role. A solitary relapse can be removed, and long-term survival is possible after that metastasectomy. Cytoreductive nephrectomy is considered in selected stage IV patients, particularly to stop pain or bleeding from the primary. External-beam radiation, including stereotactic treatment, palliates bone or brain metastases. It is not a substitute for resection of a localized primary.",
+        "points": [
+          "Extension into the vein does not by itself make a tumor unresectable.",
+          "Do not give adjuvant sunitinib or interferon on the basis of the negative targeted and cytokine trials.",
+          "Reserve adjuvant pembrolizumab for increased-risk pathology, not for every small clear-cell cancer.",
+          "A patient with one metastasis and a controlled primary is a different problem from a patient with widespread disease.",
+          "Image-guided radiotherapy is the usual bone and brain palliation, not systemic therapy alone, when a single painful site dominates."
+        ]
+      },
+      {
+        "id": "metastatic",
+        "kicker": "Metastatic",
+        "title": "Immunotherapy combinations replaced sunitinib",
+        "body": "Metastatic renal cell carcinoma does not respond to cytotoxic chemotherapy. VEGF-receptor tyrosine kinase inhibitors and mTOR inhibitors were the first drugs that changed survival, and they can still be sequenced. Nivolumab then beat everolimus after a prior kinase inhibitor and became the preferred second-line immunotherapy. Four first-line doublets later beat sunitinib and moved untreated clear-cell disease to an immunotherapy-containing pair: nivolumab plus ipilimumab for intermediate or poor IMDC risk; pembrolizumab plus axitinib; nivolumab plus cabozantinib; and pembrolizumab plus lenvatinib. Responses occur in 40 to 70 percent, complete radiographic clearance in about 10 percent, and many responses last. Treatment continues until progression or intolerance. It is not curative for the group as a whole. Other active agents keep specific niches. Sunitinib and pazopanib remain first-line antiangiogenic options. Axitinib is used after prior therapy. Cabozantinib is used after antiangiogenic therapy and also in the first-line combination. Tivozanib is for patients already treated with two or more systemic regimens. Lenvatinib plus everolimus is for disease that has already seen one antiangiogenic drug. No predictive biomarker is validated, despite many candidates. Survival from the start of systemic therapy for newly metastatic disease has roughly tripled over 15 to 20 years. Choose the doublet with comorbidities in mind, then keep a kinase inhibitor in reserve rather than returning to chemotherapy.",
+        "points": [
+          "Nivolumab plus ipilimumab was studied as first-line therapy in intermediate- and poor-risk disease, not as a universal favorable-risk prescription in the chapter's table.",
+          "Active vascular disease and the toxicity of each kinase inhibitor still matter when immunotherapy is contraindicated.",
+          "Document progression before starting treatment in an asymptomatic patient with indolent metastases.",
+          "Spontaneous regression is real but anecdotal. It is not a plan.",
+          "Worldwide outcomes still depend on whether these drugs can actually be obtained."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Major renal cell carcinoma types",
+        "caption": "Name the histology before choosing a drug, because medullary and transitional-cell tumors are not treated as clear-cell carcinoma.",
+        "columns": [
+          "Type",
+          "Clue",
+          "Recurrent biology"
+        ],
+        "rows": [
+          [
+            "Clear cell",
+            "About 70 percent of cases and most metastases",
+            "3p loss; VHL, PBRM1, BAP1, SETD2"
+          ],
+          [
+            "Papillary",
+            "About 10 to 15 percent; can be multiple",
+            "MET or chromosome 7 gain; CDKN2A loss"
+          ],
+          [
+            "Chromophobe",
+            "About 5 percent or less; often slower",
+            "Whole-chromosome losses; TP53, PTEN, TERT promoter"
+          ],
+          [
+            "TFE3- or TFEB-altered",
+            "Under 5 percent of adult tumors; main pediatric type",
+            "TFE3 or TFEB fusions"
+          ],
+          [
+            "SMARCB1-deficient medullary",
+            "Rare, aggressive, linked to sickle cell trait",
+            "SMARCB1 loss"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Removing every kidney because a mass is present, including a small tumor in a patient with chronic kidney disease.",
+      "Treating renal-pelvis urothelial carcinoma with a clear-cell immunotherapy doublet.",
+      "Watching a SMARCB1-deficient medullary carcinoma because chromophobe cancers are often indolent.",
+      "Starting adjuvant pembrolizumab after every nephrectomy, including low-risk tumors.",
+      "Using cytotoxic chemotherapy for metastatic clear-cell carcinoma.",
+      "Ignoring a VHL, Birt-Hogg-Dube, or fumarate-hydratase history in a young or multifocal case."
+    ],
+    "questions": [
+      {
+        "q": "A 58-year-old man has a 4.5 cm clear-cell carcinoma confined to the kidney and a normal contralateral kidney. There are no nodes or metastases. Which statement fits?",
+        "choices": [
+          "This is stage IV because clear-cell histology implies early spread",
+          "Partial nephrectomy is an acceptable elective option",
+          "Adjuvant sunitinib is required",
+          "First-line treatment is nivolumab plus ipilimumab"
+        ],
+        "answer": 1,
+        "why": "A tumor of 7 cm or smaller that is confined to the kidney is stage I. Partial nephrectomy can be used electively for a small mass even when the other kidney is normal, and it reduces later chronic kidney disease. Adjuvant targeted therapy was largely negative. Pembrolizumab is for increased recurrence risk after nephrectomy, and immunotherapy doublets are for metastatic disease."
+      },
+      {
+        "q": "A young adult with sickle cell trait has an aggressive renal mass. Histology shows SMARCB1 loss. How should this be framed?",
+        "choices": [
+          "As a typical indolent chromophobe carcinoma",
+          "As SMARCB1-deficient medullary carcinoma, a rare aggressive entity",
+          "As hereditary papillary carcinoma driven by MET",
+          "As an angiomyolipoma of tuberous sclerosis"
+        ],
+        "answer": 1,
+        "why": "SMARCB1-deficient renal medullary carcinoma was previously called medullary carcinoma. It is rare, very aggressive, and associated with sickle cell trait. Chromophobe carcinoma is the indolent distal-nephron tumor. Hereditary papillary carcinoma is a MET-driven syndrome, and angiomyolipoma belongs to tuberous sclerosis. The histology changes both urgency and counseling."
+      },
+      {
+        "q": "Metastatic clear-cell carcinoma is untreated. Performance status is poor, hemoglobin is low, and calcium, neutrophils, and platelets are high. The cancer was diagnosed two months ago. Which first-line class fits the chapter?",
+        "choices": [
+          "Cytotoxic chemotherapy",
+          "An immunotherapy-containing doublet rather than sunitinib alone",
+          "Everolimus monotherapy as the preferred first line",
+          "Adjuvant pembrolizumab without treating the visible metastases"
+        ],
+        "answer": 1,
+        "why": "This patient has multiple IMDC risk factors, so prognosis is in the poorer group, but the standard for untreated metastatic clear-cell disease has moved to a doublet that contains a checkpoint inhibitor. Those doublets beat sunitinib. Cytotoxic chemotherapy does not work. Everolimus monotherapy was displaced by nivolumab after kinase-inhibitor failure. Adjuvant pembrolizumab is a postnephrectomy strategy, not treatment of untreated metastases."
+      },
+      {
+        "q": "A patient with von Hippel-Lindau disease has a retinal hemangioblastoma and a small clear-cell carcinoma. Which drug is specifically approved for the VHL-associated tumors?",
+        "choices": [
+          "Belzutifan",
+          "Temozolomide",
+          "Gemcitabine plus cisplatin",
+          "Bacille Calmette-Guerin"
+        ],
+        "answer": 0,
+        "why": "Belzutifan inhibits HIF-2 alpha and is approved for cancers associated with von Hippel-Lindau disease, in which VHL loss drives hypoxia-inducible factor and VEGF. That is a different setting from the metastatic clear-cell doublets. Temozolomide is a pancreatic neuroendocrine alkylator, gemcitabine plus cisplatin is a urothelial or biliary regimen, and BCG is intravesical therapy for non-muscle-invasive bladder cancer."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "089",
+      "091"
+    ]
+  },
+  {
+    "id": "091",
+    "number": 91,
+    "title": "Cancer of the Bladder and Urinary Tract",
+    "section": "neoplastic",
+    "author": "Noah M. Hahn",
+    "minutes": 22,
+    "lede": "Most urinary-tract cancers are urothelial. Depth of invasion decides whether the bladder can be spared, and metastatic disease now starts with an antibody-drug conjugate plus immunotherapy.",
+    "bedside": "A 74-year-old man, still smoking, has painless blood in the urine. A course of antibiotics did not clear it. Cystoscopy shows a 2 cm papillary tumor, and the CT urogram shows no upper-tract mass. The resident books a cystectomy because bladder cancer is lethal. The attending asks for a complete resection first. If the tumor is low grade, solitary, and confined to the mucosa, one dose of intravesical chemotherapy may be enough. If it is high grade or invades the lamina propria, the conversation turns to BCG, not to removal of the bladder. She also flags that a renal-pelvis tumor in a younger relative would have raised Lynch syndrome instead.",
+    "anchors": [
+      "Bladder cancer causes about 82,290 United States cases and 16,710 deaths a year. Median age is 73, and men are affected four times as often as women.",
+      "About 90 percent of new cases occur in current or former smokers. About one third might be prevented by lifestyle change, especially quitting.",
+      "Urothelial carcinoma is about 90 percent of urinary-tract cancers. Pure variant histologies together are 10 percent or less.",
+      "About 75 percent of bladder cancers are non-muscle-invasive, 18 percent invade muscle, and 3 percent are metastatic at diagnosis.",
+      "Five-year survival is about 70 to 90 percent for disease confined to the bladder, 39 to 50 percent for stage III, and 8 percent for metastatic disease.",
+      "Six weeks of BCG lowers recurrence from 50 to 29 percent and cuts progression to muscle-invasive disease by 27 percent.",
+      "Neoadjuvant cisplatin-based chemotherapy adds about 5 to 10 percent absolute overall survival before cystectomy.",
+      "Enfortumab vedotin plus pembrolizumab produced median survival of 31.5 months versus 16.2 months with platinum chemotherapy."
+    ],
+    "ideas": [
+      {
+        "term": "Non-muscle-invasive disease",
+        "gloss": "Carcinoma in situ, Ta, and T1 tumors stop above the muscularis propria. They are resected through the urethra and then risk-stratified for intravesical therapy."
+      },
+      {
+        "term": "BCG-unresponsive",
+        "gloss": "Recurrence after a second adequate BCG course, or relapse within 6 months of the first course, pushes a fit patient toward cystectomy."
+      },
+      {
+        "term": "Cisplatin eligibility",
+        "gloss": "Only cisplatin-based combinations improve survival around cystectomy. A patient who cannot take cisplatin because of fitness or kidneys should not be given a lesser neoadjuvant regimen."
+      },
+      {
+        "term": "Enfortumab vedotin",
+        "gloss": "An antibody-drug conjugate against nectin-4 that carries monomethyl auristatin E. With pembrolizumab it replaced platinum chemotherapy as preferred first-line metastatic therapy."
+      },
+      {
+        "term": "Lynch-associated upper tract",
+        "gloss": "Mismatch-repair deficiency raises the risk of renal-pelvis and ureteral cancer. Germline testing has specific age and family rules in this chapter."
+      }
+    ],
+    "path": [
+      {
+        "id": "risk",
+        "kicker": "Risk",
+        "title": "Smoking, squamous drivers, and two molecular paths",
+        "body": "Bladder cancer is the sixth most common United States cancer, with 82,290 cases and 16,710 deaths a year. Nonbladder sites add roughly 20,000 cases and 5,000 deaths. Median age is 73. Men are affected four times as often as women, and rates are higher in white than in Asian patients. A germline predisposition is found in up to one seventh of patients, without one mutation explaining most cases. Lynch syndrome, through MLH1, MSH2, or MSH6, particularly threatens the renal pelvis and ureter. Among new diagnoses, 90 percent are in current or former smokers, and about one third of cases might be prevented by stopping. Aromatic amines such as benzidine and beta-naphthylamine, plus leather, paint, rubber, textile, and printing work, are historic risks. Long-term pioglitazone carries a small risk recorded in its label. Chronic schistosomiasis and indwelling catheters are linked to squamous carcinoma. Clinically there are two urothelial paths. Low-grade papillary tumors recur but seldom invade, and 60 to 80 percent have FGFR3 mutation or fusion. High-grade tumors invade early and acquire TP53, RB1, CDH1, and more VEGFR2. Loss of 9p and 9q, including CDKN2A and TSC1, is an early event in both.",
+        "points": [
+          "Test mismatch-repair genes for an upper-tract cancer under age 60, one first-degree relative with a Lynch cancer under 50, or two such relatives at any age. Cowden disease and hereditary retinoblastoma also raise bladder-cancer risk. Arsenic-contaminated water is a risk in some regions.",
+          "About 10 to 20 percent of renal-pelvis and ureteral urothelial cancers are associated with Lynch syndrome.",
+          "The Cancer Genome Atlas found potentially targetable alterations in 71 percent of surgical bladder cancers, chromatin-modifier mutations in most, and hypermethylation in about one quarter.",
+          "Five RNA subtypes were described: luminal papillary, luminal infiltrated, luminal, basal squamous, and neuronal.",
+          "Micropapillary and plasmacytoid components are associated with worse surgical outcomes. Pure squamous, adenocarcinoma, small-cell, and carcinosarcoma histologies are uncommon.",
+          "Sequence metastatic tumors on tissue, circulating tumor DNA, or both. Sequencing earlier-stage disease is still evolving."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "Stage",
+        "title": "Depth through the wall sets the stage",
+        "body": "Painless gross or microscopic hematuria is the usual first sign. Flank pain means a pelvic or ureteral tumor, or a bladder tumor blocking the orifice. Widespread cachexia at diagnosis is rare. In women, malignant hematuria is often mistaken for infection or menses. Treat a documented infection, but persistent blood needs cystoscopy and cytology in either sex. Cytology finds only about half of high-grade cancers. CT urogram images the upper tracts; MR urogram replaces it when renal function is poor. Every abnormal area should be resected for histology and stage. Ta and Tis stay in the epithelium. T1 enters the lamina propria. T2 enters muscle, T3 reaches perivesical tissue, and T4 invades prostate, rectum, vagina, cervix, or the pelvic or abdominal wall. N1 is one pelvic node, N2 is two pelvic nodes, and N3 is common-iliac nodes. Spread beyond the common iliac nodes is M1. Stages 0 and I and II are defined by T stage when nodes and metastases are absent. Regional nodes make stage III. Any distant metastasis is stage IV. About 75 percent of patients present with non-muscle-invasive disease, 18 percent with muscle-invasive disease, and 3 percent with metastases. Five-year survival is 70 to 90 percent when cancer is confined to the bladder, 39 to 50 percent for stage III, and 8 percent for stage IV.",
+        "points": [
+          "Urine tests for chromosomal change, mitotic proteins, or tumor antigens can miss cancers and can be abnormal without cancer. They are used mainly to look for recurrence. Blue-light and narrow-band cystoscopy help find flat tumors. Ureteroscopy is used when the bladder is clear but an upper-tract tumor is still suspected.",
+          "A CT urogram is part of the first evaluation, not only a test for patients who already have muscle invasion.",
+          "Figure-based 5-year survival is about 90 percent for T1, 70 percent for T2, 50 percent for T3, 36 percent for node-positive disease, and 5 percent for M1.",
+          "Do not call N2 disease metastatic. Common-iliac nodes are N3 and still regional; disease beyond them is M1.",
+          "Small flat tumors are the ones most often missed on white-light cystoscopy."
+        ]
+      },
+      {
+        "id": "nmibc",
+        "kicker": "Early bladder",
+        "title": "One dose, BCG, or take the bladder",
+        "body": "Transurethral resection is the surgical base for non-muscle-invasive disease. Risk then decides the drug. Low risk means a first, solitary, low-grade tumor under 3 cm without carcinoma in situ. A single intravesical dose of mitomycin C, epirubicin, or gemcitabine within 24 hours cuts early relapse by about 12 percent. Intermediate risk is everything that is neither low nor high. High risk is any T1 tumor, any high-grade tumor, any carcinoma in situ, or multiple low-grade Ta tumors larger than 3 cm in a patient older than 70. For intermediate and high risk, six weekly instillations of BCG cut recurrence from 50 to 29 percent and reduce progression to muscle-invasive disease by 27 percent. Maintenance on the Southwest Oncology Group schedule is better than induction alone. BCG usually causes local irritation. Fewer than 5 percent of patients develop a systemic inflammatory illness that can look like disseminated BCG infection. A late recurrence can be treated with another BCG course. Recurrence after a second adequate course, or relapse within 6 months of the first course, should lead to cystectomy in a fit patient because progression and metastasis become likely. If cystectomy is refused or unsafe, nadofaragene firadenovec, mitomycin, gemcitabine, docetaxel, valrubicin, or pembrolizumab produce durable responses in only a small fraction.",
+        "points": [
+          "All four features of the older-patient Ta rule must be present before that pattern alone makes a tumor high risk. Low-risk upper-tract disease is solitary, low grade, under 1 cm, and noninvasive, and can be ablated or segmentally resected.",
+          "Do not give a six-week BCG course for a tiny first low-grade tumor that qualifies for one immediate chemotherapy dose.",
+          "Do not offer a third BCG course to a patient who relapsed inside 6 months if cystectomy is safe.",
+          "Pembrolizumab is a bladder-sparing option for BCG-unresponsive disease, not a substitute for resection of a new tumor.",
+          "Carcinoma in situ is high risk even when no papillary mass is seen."
+        ]
+      },
+      {
+        "id": "mibc",
+        "kicker": "Muscle-invasive",
+        "title": "Cystectomy, bladder-sparing radiation, and the upper tract",
+        "body": "Muscle-invasive bladder cancer without metastases needs more than resection. Selected patients without carcinoma in situ or hydronephrosis can be cured by maximal transurethral resection plus concurrent chemotherapy and radiation, with cure in about 65 percent and the bladder intact in about 55 percent. Several cytotoxics have been paired with radiation. Complete responders need cystoscopic follow-up, and muscle-invasive relapse goes to cystectomy. Partial cystectomy is for the uncommon solitary clinical T2 tumor in the dome. Most patients need the whole bladder. Men undergo cystoprostatectomy. Women undergo anterior exenteration, removing bladder, uterus, ovaries, cervix, and pelvic nodes. Diversion is an ileal conduit, a catheterized Indiana pouch, or a neobladder. Surgery alone cures about half of patients. Neoadjuvant cisplatin-based chemotherapy adds 5 to 10 percent absolute survival. Non-cisplatin regimens are inferior, so an unfit patient goes straight to surgery. Adjuvant cisplatin helps too, but many patients never recover in time. Adjuvant nivolumab improved disease-free survival by 30 percent versus observation in high-risk bladder and upper-tract disease. High-risk upper-tract cancer is preferably removed by nephroureterectomy, including the bladder cuff. Segmental ureterectomy spares nephrons when renal function is marginal. Carcinoma in situ can be treated with BCG through a nephrostomy tube. Neoadjuvant cisplatin produced a pathologic complete response in 14 percent of upper-tract patients, and adjuvant platinum cut recurrence by 55 percent.",
+        "points": [
+          "Bladder-sparing chemoradiation requires a maximal resection first. It is a poor choice when carcinoma in situ or hydronephrosis is present.",
+          "Adjuvant nivolumab fits high-risk pathology: pT3 to T4 or node positive after neoadjuvant cisplatin, or pT2 to T4 or node positive if cisplatin could not be given.",
+          "Do not substitute carboplatin for cisplatin in the neoadjuvant bladder setting. The survival gain is attached to cisplatin.",
+          "Perioperative chemotherapy or postoperative PD-1 blockade is now recommended for upper-tract disease as well.",
+          "An ileal conduit, Indiana pouch, and neobladder are reconstructions, not cancer operations. Patients may lose another 10 to 15 pounds in the first month, and diversion can cause later B12 deficiency. Radiation has been paired with cisplatin, carboplatin, fluorouracil, mitomycin, paclitaxel, or gemcitabine."
+        ]
+      },
+      {
+        "id": "met",
+        "kicker": "Metastatic",
+        "title": "The conjugate came before platinum",
+        "body": "For decades, metastatic urothelial carcinoma of any primary site started with platinum chemotherapy. In 2023, enfortumab vedotin plus pembrolizumab became the preferred first line. Enfortumab vedotin targets nectin-4 and carries monomethyl auristatin E. In a phase 3 trial, median survival was 31.5 months versus 16.2 months with platinum. The best treatment after progression on that pair is not defined. Options include platinum chemotherapy, or erdafitinib when an activating FGFR alteration is present. After both a platinum and a PD-1 or PD-L1 inhibitor, sacituzumab govitecan is a third-line option. It targets Trop-2 and releases SN-38, a topoisomerase inhibitor. Before the conjugate regimen, maintenance avelumab improved survival in patients whose disease had responded or stabilized on first-line platinum. Whether maintenance immunotherapy still helps after other sequences is being studied. Enfortumab vedotin neuropathy is dose-limiting, and serious rash or new diabetes can occur. Sacituzumab causes marrow suppression and diarrhea. Erdafitinib raises phosphate, changes nails, and rarely causes central serous retinopathy, so the eyes are checked.",
+        "points": [
+          "Do not start with gemcitabine and cisplatin in a patient who can receive enfortumab vedotin plus pembrolizumab.",
+          "Erdafitinib is for FGFR-altered disease after progression, not an unselected first-line drug.",
+          "Sacituzumab govitecan is positioned after both platinum and a checkpoint inhibitor.",
+          "Avelumab maintenance was proved after platinum response, not after the enfortumab regimen.",
+          "Ask about eye symptoms on an FGFR inhibitor and about skin and glucose on enfortumab vedotin."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Non-muscle-invasive bladder cancer risk after resection",
+        "caption": "Put the tumor in one risk group before choosing a single chemotherapy dose, BCG, or cystectomy.",
+        "columns": [
+          "Risk",
+          "What qualifies",
+          "Usual added treatment"
+        ],
+        "rows": [
+          [
+            "Low",
+            "First tumor, solitary, low grade, under 3 cm, no carcinoma in situ",
+            "One intravesical dose of mitomycin, epirubicin, or gemcitabine within 24 hours"
+          ],
+          [
+            "Intermediate",
+            "Neither low-risk nor high-risk features",
+            "BCG induction for 6 weeks, then maintenance"
+          ],
+          [
+            "High",
+            "Any T1, any high grade, any carcinoma in situ, or multiple large low-grade Ta tumors after age 70",
+            "BCG induction and maintenance; cystectomy if BCG-unresponsive"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating persistent hematuria as infection, especially in a woman, without cystoscopy.",
+      "Giving BCG to a low-risk first tumor, or stopping at one chemotherapy dose for carcinoma in situ.",
+      "Offering another BCG course after relapse within 6 months when cystectomy is feasible.",
+      "Using non-cisplatin neoadjuvant chemotherapy and expecting the same survival gain.",
+      "Starting metastatic treatment with platinum instead of enfortumab vedotin plus pembrolizumab.",
+      "Giving erdafitinib without an FGFR alteration, or skipping eye checks once it is started.",
+      "Missing Lynch syndrome in a young patient with a ureteral tumor."
+    ],
+    "questions": [
+      {
+        "q": "A first 1.5 cm low-grade Ta bladder tumor, without carcinoma in situ, is completely resected. What additional step matches the chapter?",
+        "choices": [
+          "Six weeks of BCG, then maintenance",
+          "One intravesical dose of gemcitabine, mitomycin, or epirubicin within 24 hours",
+          "Immediate radical cystectomy",
+          "Neoadjuvant cisplatin"
+        ],
+        "answer": 1,
+        "why": "This tumor meets every low-risk feature: first, solitary, low grade, under 3 cm, and no carcinoma in situ. A single immediate intravesical chemotherapy dose reduces early relapse by about 12 percent. BCG is for intermediate- and high-risk disease. Cystectomy and cisplatin are treatments for muscle-invasive or BCG-unresponsive cancer, not for a small low-grade papillary tumor."
+      },
+      {
+        "q": "High-grade T1 disease relapses 4 months after an adequate BCG induction. The patient is fit. What is recommended?",
+        "choices": [
+          "A third induction of BCG",
+          "Cystectomy",
+          "Enfortumab vedotin plus pembrolizumab",
+          "Observation for 1 year"
+        ],
+        "answer": 1,
+        "why": "Relapse within 6 months of initial BCG, or recurrence after a second adequate course, defines a situation in which cystectomy is recommended because progression to muscle-invasive and metastatic disease is likely. A repeat BCG course is for recurrence long after the first treatment. The metastatic conjugate regimen is not the next step for a bladder-confined BCG failure in a surgical candidate. Pembrolizumab is an alternative only if cystectomy is refused or unsafe."
+      },
+      {
+        "q": "Muscle-invasive bladder cancer is resected as far as possible. There is no carcinoma in situ and no hydronephrosis. The patient wants to keep the bladder. Which plan is supported?",
+        "choices": [
+          "Radiation alone, without chemotherapy or a maximal resection",
+          "Concurrent chemotherapy and radiation after maximal resection, with cystoscopic follow-up",
+          "BCG maintenance as the curative treatment",
+          "Partial cystectomy for a tumor on the trigone"
+        ],
+        "answer": 1,
+        "why": "Selected patients without carcinoma in situ or hydronephrosis can be cured by maximal transurethral resection plus sensitizing chemotherapy and radiation, with cure in about 65 percent. Radiation regimens in the chapter are combined with a cytotoxic drug, not given alone. BCG does not replace that program for muscle-invasive disease. Partial cystectomy is aimed at a solitary T2 tumor in the dome, not at the trigone."
+      },
+      {
+        "q": "A patient with metastatic urothelial carcinoma has an FGFR3 mutation and is about to start first-line therapy. Kidney function is normal. What is the preferred start?",
+        "choices": [
+          "Enfortumab vedotin plus pembrolizumab",
+          "Erdafitinib",
+          "Avelumab maintenance immediately, before any cytotoxic or conjugate",
+          "Gemcitabine plus carboplatin, because FGFR alteration forbids immunotherapy"
+        ],
+        "answer": 0,
+        "why": "Enfortumab vedotin plus pembrolizumab is the preferred first-line regimen and extended median survival to 31.5 months from 16.2 months with platinum. Erdafitinib is a later option for FGFR-altered progression, and it needs ophthalmologic monitoring. Avelumab maintenance was studied after a response or stable disease on platinum, not as the opening treatment. An FGFR mutation does not prohibit the conjugate-immunotherapy pair."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "090",
+      "092"
+    ]
+  },
+  {
+    "id": "092",
+    "number": 92,
+    "title": "Benign and Malignant Diseases of the Prostate",
+    "section": "neoplastic",
+    "author": "Oliver Sartor, James A. Eastham",
+    "minutes": 28,
+    "lede": "Prostate cancer is common and often indolent, so screening and treatment follow risk and life expectancy. Benign hyperplasia is a separate outflow problem treated first with drugs.",
+    "bedside": "A 61-year-old man has a PSA of 5.2 ng/mL found at a health fair. The rectal exam is smooth. He wants a prostatectomy because his uncle had prostate cancer. Multiparametric MRI shows a PI-RADS 4 lesion, and a targeted biopsy finds grade group 1 cancer in two cores, with PSA still under 10 and no extracapsular spread. The resident books surgery and mentions that a Gleason 6 is mid-scale and therefore dangerous. The attending stops him. Grade group 1 is the lowest group now assigned, no local treatment has beaten active surveillance for PSA-detected disease of this grade, and the side effects of surgery, especially continence and erections, are the harm surveillance is meant to avoid.",
+    "anchors": [
+      "In 2024, an estimated 299,010 United States men were diagnosed and 35,250 died. Prostate cancer is the most common nonskin cancer in men.",
+      "Autopsy in the eighth decade shows hyperplasia in more than 90 percent and malignant change in more than 70 percent.",
+      "One affected first-degree relative raises diagnosis risk about 2.5-fold. About 40 percent of early-onset cases and 5 to 10 percent of all cases are hereditary.",
+      "An abnormal digital rectal exam is cancer in only 20 to 25 percent of patients and is not a validated screening test.",
+      "Low-risk disease is confined, with PSA under 10 ng/mL and grade group 1. No treatment has proved superior to surveillance for PSA-detected grade group 1 cancer.",
+      "After radical prostatectomy, PSA should be undetectable by about 6 weeks. After radiation it does not become undetectable.",
+      "Noncastrate metastatic disease means testosterone above 50 ng/dL. High-volume disease is at least four bone lesions or visceral spread.",
+      "In metastatic castration-resistant cancer, germline BRCA alterations and somatic BRCA alterations each occur in about 6 percent of patients. Microsatellite instability is found in about 3 percent."
+    ],
+    "ideas": [
+      {
+        "term": "Grade group",
+        "gloss": "A five-step rewrite of Gleason scoring. Grade group 1 is Gleason 6 or less, the lowest group, not a cancer in the middle of the scale."
+      },
+      {
+        "term": "PI-RADS",
+        "gloss": "A structured MRI reading. Scores of 1 or 2 can avoid biopsy. Scores of 3 to 5 are targeted, which finds fewer indolent cancers without missing important ones."
+      },
+      {
+        "term": "PSA doubling time",
+        "gloss": "The tempo of a rising PSA. Doubling in 14 months or longer is low risk for clinical events. Doubling in 3 months or less, and often 10 months or less, pushes toward treatment."
+      },
+      {
+        "term": "Clinical state",
+        "gloss": "A man sits in one state at a time: no diagnosis, localized disease, rising PSA, or visible metastases, and each of those is split by whether testosterone is castrate."
+      },
+      {
+        "term": "Castration-resistant disease",
+        "gloss": "Cancer that progresses despite testosterone at the castrate threshold. Most of these tumors still depend on the androgen receptor."
+      },
+      {
+        "term": "Dynamic versus static hyperplasia",
+        "gloss": "Alpha blockers relax outlet tone. Five-alpha-reductase inhibitors slowly shrink the gland and lower the risk of retention and surgery."
+      }
+    ],
+    "path": [
+      {
+        "id": "detect",
+        "kicker": "Detection",
+        "title": "Who should be offered a PSA",
+        "body": "Benign and malignant prostate changes both rise with age. In the eighth decade, autopsies show hyperplasia in more than 90 percent and cancer in more than 70 percent. The 2024 United States estimates are 299,010 new cancers and 35,250 deaths. It is the most common nonskin cancer in men and the second leading cause of cancer death, yet most diagnosed men do not die of it. One affected first-degree relative raises risk about 2.5-fold, more so if that relative was diagnosed before 65. About 40 percent of early-onset cancers and 5 to 10 percent of all cases are hereditary. PSA is prostate specific, not cancer specific. It rises with prostatitis, hyperplasia, and cancer. There is no level at which risk is zero. A commonly used cutoff of 4 ng/mL misses many cancers and is normal in many men who have no cancer on biopsy. At age 60, a single PSA is strongly tied to the lifetime risk of death, and 90 percent of prostate-cancer deaths occur in the top quartile, above 2 ng/mL, although only a minority of men above that line die of the disease. Ages 55 to 69 are an individual decision. Routine screening is discouraged at 70 or older, while higher-risk men may start at 40 to 45.",
+        "points": [
+          "A PSA under 1 ng/mL can be rechecked about every 4 years, and screening may stop at 60 if it is still 1 or less.",
+          "After 70, test only selected men, such as those with a higher-than-median PSA before 70 or excellent health.",
+          "Do not give antibiotics for an asymptomatic PSA rise. Do treat symptomatic bacterial prostatitis before biopsy. The 4K score, Prostate Health Index, ExoDx, and SelectMDx further stratify an elevated PSA. Vitamins and supplements have not prevented prostate cancer.",
+          "Five-alpha-reductase inhibitors reduced mostly low-risk diagnoses. No preventive drug is approved. BRCA2, HOXB13, ATM, and PALB2 raise risk, as does African American ancestry.",
+          "An abnormal digital exam is cancer in 20 to 25 percent of men. Induration can also be hyperplasia or a stone.",
+          "Digital exam alone is inaccurate for capsular, seminal-vesicle, and nodal spread."
+        ]
+      },
+      {
+        "id": "grade",
+        "kicker": "Grade and stage",
+        "title": "MRI first, then a grade group, not a Gleason myth",
+        "body": "The most useful test after an elevated PSA is multiparametric MRI, which adds diffusion imaging and often contrast to ordinary sequences. PI-RADS 1 or 2 lesions can avoid biopsy. PI-RADS 3 to 5 lesions are biopsied under image guidance, which reduces grade-group 1 diagnoses without losing clinically important cancers. An extended 12-core biopsy samples the peripheral zone and targets the MRI lesion. A negative biopsy does not end follow-up. More than 95 percent are adenocarcinomas. Gleason patterns from 1 to 5 are summed, but totals of 2 to 5 are no longer assigned, so 6 is the lowest score in practice. Grade group 1 is Gleason 6 or lower, group 2 is 3+4, group 3 is 4+3, group 4 is 8, and group 5 is 9 or 10. Low-risk disease is organ-confined, with PSA under 10 ng/mL and grade group 1. Intermediate-risk disease is confined, with PSA of 10 to 20 or grade group 2 or 3. Grade group 2 is the favorable side. Grade group 3, or cancer in more than half the cores, is unfavorable. High-risk disease extends outside the prostate, has PSA above 20, or is grade group 4 or 5. Very high risk means seminal-vesicle or adjacent-organ invasion, or multiple high-grade cores.",
+        "points": [
+          "PSMA PET is approved for intermediate- and high-risk disease and is more sensitive than CT, MRI, or bone scan, but surgical-node sensitivity stayed under 50 percent. It cannot see a focus under about 2 mm.",
+          "Bone scan is insensitive and nonspecific. Most centers no longer use it for initial staging of suspected localized cancer.",
+          "About 80 percent of patients present with T1 or T2 disease and about 12 percent with regional T3 or T4 disease. Both of those groups had a 5-year survival of 100 percent in the staging figure. Distant disease, about 4 percent, had a 5-year survival of 30 percent.",
+          "Nomograms combine stage, Gleason score, number of positive cores, and PSA. Gleason score is required. More than 100 nomograms exist.",
+          "CT is inferior to MRI for local extent and nodes. MRI findings are now part of staging.",
+          "Invasion into the apex, or into but not beyond the capsule, is staged T2, not T3."
+        ]
+      },
+      {
+        "id": "local",
+        "kicker": "Localized",
+        "title": "Surveillance, surgery, or radiation plus hormones",
+        "body": "Localized cancer is managed by prostatectomy, radiation, or active surveillance. No trial proves one local modality superior. Surgery aims at a clear margin, a spared sphincter, and spared nerves, and is advised for a life expectancy of at least 10 years with Gleason 7 or higher. After a complete removal, PSA should be undetectable within about 6 weeks. A value above 0.1 or 0.2 ng/mL is often called failure, but any measurable PSA after total removal means persistent or recurrent cancer. Incontinence tracks with age and membranous urethral length. Erections start to return at about 6 months if the bundles were spared, and potency falls by about half if one bundle is taken. Intensity-modulated radiation can exceed 78 Gy. Proton beams have not been shown to beat it. Biochemical failure after radiation is a rise of at least 2 ng/mL above the nadir. Unfavorable intermediate-risk disease gets about 6 months of androgen deprivation with external radiation. Higher dose does not replace that. High-risk disease gets 18 to 36 months. Selected very high-risk or node-positive men benefit when abiraterone and prednisone are added to radiation and androgen deprivation. Grade group 1 disease has no treatment proved better than surveillance.",
+        "points": [
+          "ProtecT, mostly grade group 1, found similar cancer outcomes for monitoring, surgery, and radiation. Surgery harmed sex and continence most. For nonmetastatic disease with two or more of Gleason 8 to 10, T3 or T4, or PSA of at least 40, or with positive pelvic nodes, abiraterone plus prednisone added to 2 years of deprivation and radiation beat 3 years of deprivation and radiation.",
+          "Neoadjuvant hormonal therapy for 3 or 8 months before surgery did not improve clinically relevant outcomes and is not standard.",
+          "Brachytherapy is outpatient and transperineal. In one series, 5-year PSA relapse-free survival was 98, 90, and 89 percent for pretreatment PSA bands of 0 to 4, 4 to 10, and above 10. Proctitis occurred in under 2 percent. Prior transurethral resection raises complications.",
+          "Older or frail men can be surveyed with grade group 2 disease. Anxiety itself sometimes drives unnecessary treatment.",
+          "A PSA doubling time of 14 months or more is lower risk. Three months or less is high risk. At 81 Gy, a PSA nadir under 1 ng/mL occurred in 90 percent, versus 56 percent at 64.8 Gy.",
+          "Hypofractionated courses, from 5 to about 26 treatments, can control cancer without a clear rise in morbidity."
+        ]
+      },
+      {
+        "id": "relapse",
+        "kicker": "Relapse",
+        "title": "A rising PSA is not an emergency by itself",
+        "body": "After surgery or radiation, the only sign may be a rising PSA. The question is whether cancer remains in the gland or bed, has become systemic, or both. Salvage radiation after prostatectomy is more likely to help when the margin was positive, the Gleason score was lower, the interval to failure was long, the doubling time was slow, the PSA at radiation was under 0.5 ng/mL, and a PSMA or fluciclovine PET shows no distant disease. In a series that withheld systemic therapy until metastases appeared, median time to metastasis was 8 years, and 63 percent were metastasis-free at 5 years. For Gleason 8 or higher, the chance of metastasis was 37, 51, and 71 percent at 3, 5, and 7 years. If recurrence came before 2 years and doubling time exceeded 10 months, those figures were 23, 32, and 53 percent, versus 47, 69, and 79 percent when doubling time was under 10 months. Many clinicians treat once doubling time is 10 months or less. Noncastrate metastatic disease means visible metastases and testosterone above 50 ng/dL. Prognosis differs if the metastasis is seen only on molecular imaging. Agonists such as leuprolide cause a brief flare and are avoided in obstruction, severe pain, or cord compression unless a receptor blocker covers it. Degarelix, relugolix, and abiraterone do not flare.",
+        "points": [
+          "Diethylstilbestrol is not used, because of fluid retention, phlebitis, emboli, and stroke.",
+          "Androgen deprivation causes hot flashes, muscle loss, fracture, anemia, mood change, diabetes, and cardiovascular risk. Assess fracture risk and consider a bisphosphonate or denosumab plus calcium and vitamin D. Oxybutynin or venlafaxine can ease flashes.",
+          "Bicalutamide at 150 mg, three times the usual combination dose, was inferior to surgical castration in established metastases. Enzalutamide is an option for selected men without metastases whose PSA doubles in 10 months or less.",
+          "Adding docetaxel helped high-volume disease, defined as four or more bone lesions or visceral metastases. The chapter now prefers adding abiraterone or darolutamide rather than using androgen deprivation plus docetaxel alone.",
+          "Abiraterone, enzalutamide, or apalutamide combined with castration lengthened survival in metastatic hormone-sensitive disease. Intermittent therapy has not been shown to be safe with those newer hormones.",
+          "A PSA nadir above 4 ng/mL at 6 to 8 months predicts markedly worse survival."
+        ]
+      },
+      {
+        "id": "crpc",
+        "kicker": "Resistant disease",
+        "title": "The receptor usually still matters",
+        "body": "Castration-resistant disease progresses while testosterone is at the castrate level. The usual picture is a rising PSA with growing bone metastases. Nodes and viscera progress less often. Most of these cancers still express the androgen receptor and still depend on it. After deprivation alone, enzalutamide and abiraterone plus prednisone prolong life both before and after chemotherapy. Through 2010, docetaxel was the only life-prolonging approval. Since then the list has widened. Germline BRCA alterations are found in about 6 percent of patients and somatic BRCA alterations in about another 6 percent. Olaparib and rucaparib are approved as single agents. Abiraterone plus olaparib is approved for BRCA1 or BRCA2 mutation, and enzalutamide plus talazoparib is approved for BRCA and other DNA-repair mutations. Pembrolizumab and dostarlimab are approved for high microsatellite instability, mismatch-repair deficiency, or high tumor mutational burden, findings in about 3 percent of prostate cancers. Other survival-prolonging options for selected patients are sipuleucel-T, the taxane cabazitaxel, radium-223, and lutetium-177 PSMA-617. The lutetium agent extended survival after most standard options were exhausted, provided the cancer takes up a PSMA scan. Cord compression is an emergency. Radium-223 prolongs survival in symptomatic bone disease. Samarium-153 and mitoxantrone ease pain but do not extend life. Zoledronic acid and denosumab reduce skeletal events without lowering PSA.",
+        "points": [
+          "Do not stop androgen deprivation when castration-resistant disease begins. Later drugs are added to castrate testosterone, not instead of it.",
+          "First-generation antiandrogens such as bicalutamide did not convincingly improve metastatic outcomes the way enzalutamide, apalutamide, and abiraterone did.",
+          "Antiandrogen monotherapy can cause breast pain and gynecomastia as testosterone is converted to estrogen. Tamoxifen, an aromatase inhibitor, or breast irradiation can limit that.",
+          "Lineage change to a neuroendocrine phenotype appears more often after several potent androgen-pathway drugs and is highly resistant.",
+          "Abiraterone, enzalutamide, docetaxel, cabazitaxel, and lutetium PSMA-617 palliated pain in the trials that proved a survival benefit, even without a formal pain indication.",
+          "The order of these agents is not settled. Burden, symptoms, BRCA status, and PSMA uptake choose the next line."
+        ]
+      },
+      {
+        "id": "bph",
+        "kicker": "Benign growth",
+        "title": "Treat symptoms, not gland size",
+        "body": "Benign prostatic hyperplasia is the pathologic growth that contributes to lower-urinary-tract symptoms. The transition zone enlarges with age, while cancer usually starts peripherally. Obstructive symptoms include hesitancy and a weak stream. Irritative symptoms include frequency and urgency. A seven-question symptom score, graded 0 to 5, tracks severity. Asymptomatic men are not treated, whatever the gland size. Inability to urinate, gross hematuria, recurrent infection, or bladder stones require evaluation. Uroflowmetry finds men with a normal flow who will not benefit from an outlet operation. Ultrasound identifies a high postvoid residual. Pressure-flow studies detect a primary bladder problem. Cystoscopy is used for hematuria and to inspect the outlet before surgery. Image the upper tracts when there is hematuria, a stone history, or prior urinary disease. Alpha-adrenergic blockers reduce sympathetic tone and improve flow. Five-alpha-reductase inhibitors shrink the gland and reduce retention and the need for surgery, with a slower onset. The combination treats symptoms and progression together. Sildenafil, vardenafil, tadalafil, and avanafil can improve symptoms, but short-acting sildenafil should not be taken with tamsulosin. Surgery, including resection, incision, open removal, laser, stents, or hyperthermia, comes after a medication trial.",
+        "points": [
+          "Both epithelial and stromal cells express the androgen receptor. Five-alpha-reductase converts testosterone to the more potent dihydrotestosterone inside the gland.",
+          "Do not start a drug, or operate, because a scan says the prostate is large if the man has no symptoms and no complication.",
+          "A normal flow rate argues against an operation done only to weaken outlet resistance.",
+          "Separate hyperplasia from prostate cancer. A smooth large gland can still hide a peripheral cancer, which is why PSA and, when indicated, MRI are not replaced by the symptom score.",
+          "Hyperthermia, stents, and laser prostatectomy are additional ways to reduce resistance. They do not change the rule that medical therapy comes first.",
+          "PSA is made by epithelial cells of both benign and malignant glands, so a rising value still needs a cancer evaluation rather than being blamed on hyperplasia alone."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Localized prostate cancer risk groups",
+        "caption": "Use PSA, grade group, and extent together. A Gleason 6 cancer is grade group 1, not an intermediate cancer.",
+        "columns": [
+          "Risk",
+          "Definition used here",
+          "Usual posture"
+        ],
+        "rows": [
+          [
+            "Low",
+            "Confined to the prostate, PSA under 10 ng/mL, grade group 1",
+            "Active surveillance for many men"
+          ],
+          [
+            "Favorable intermediate",
+            "Confined, with grade group 2 and without a heavy core burden",
+            "Surgery or radiation; surveillance is more acceptable in older or frail men"
+          ],
+          [
+            "Unfavorable intermediate",
+            "Grade group 3 or cancer in more than half of cores",
+            "Radiation is often paired with about 6 months of androgen deprivation"
+          ],
+          [
+            "High",
+            "Outside the prostate, PSA above 20 ng/mL, or grade group 4 or 5",
+            "Longer androgen deprivation with radiation, about 18 to 36 months"
+          ],
+          [
+            "Very high",
+            "Seminal vesicle or adjacent-organ invasion, or multiple high-grade cores",
+            "Intensified local therapy; abiraterone is for a narrower high-risk definition"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Telling a man that Gleason 6 is a mid-range cancer that must be removed.",
+      "Biopsying a PI-RADS 2 lesion, or skipping MRI before most biopsies.",
+      "Screening a man over 70 with limited life expectancy, or stopping at 55 in a man with a strong family history.",
+      "Expecting PSA to fall to zero after radiation the way it should after prostatectomy.",
+      "Starting a GnRH agonist during cord compression or severe obstruction without covering the flare.",
+      "Using androgen deprivation plus docetaxel alone when abiraterone or darolutamide is the intensification the chapter now favors.",
+      "Operating on an asymptomatic large prostate, or dosing sildenafil together with tamsulosin."
+    ],
+    "questions": [
+      {
+        "q": "A 58-year-old man with a PSA of 6 ng/mL has one PI-RADS 4 lesion. Biopsy shows grade group 1 cancer in one core. The gland is confined. He is anxious but healthy. What is an evidence-based option?",
+        "choices": [
+          "Active surveillance",
+          "Immediate radical prostatectomy because Gleason 6 is intermediate risk",
+          "Docetaxel plus androgen deprivation",
+          "Radium-223"
+        ],
+        "answer": 0,
+        "why": "Grade group 1, a PSA under 10, and a confined tumor are low risk. No treatment has proved superior to active surveillance for PSA-detected disease of this grade. Calling Gleason 6 intermediate is the misunderstanding the grade groups were designed to correct. Chemotherapy and radium-223 belong to advanced, castration-resistant disease, not to a single low-grade core."
+      },
+      {
+        "q": "Six months after radical prostatectomy, PSA is 0.4 ng/mL. Testosterone is normal and scans show no metastasis. Which statement is correct?",
+        "choices": [
+          "A detectable PSA is expected because residual benign glands make it",
+          "Detectable PSA after complete removal means persistent or recurrent cancer",
+          "Start radium-223 now",
+          "The rise of 2 ng/mL above nadir is required before this is called a failure"
+        ],
+        "answer": 1,
+        "why": "If the prostate has been removed, PSA should be undetectable by about 6 weeks. Any later measurable value means persistent or recurrent disease. The rise of at least 2 ng/mL above nadir is the biochemical-failure definition after radiation, when benign prostatic tissue remains. Radium-223 is for symptomatic bone metastases, which are not present here. Salvage radiation is considered using margin, Gleason score, doubling time, and the absolute PSA."
+      },
+      {
+        "q": "A man with new back pain and leg weakness has widespread bone metastases and a PSA of 80. He has never had hormonal therapy. What is the immediate hormonal concern?",
+        "choices": [
+          "Start leuprolide alone, because the flare is clinically irrelevant",
+          "Avoid an uncovered GnRH agonist and cover or choose an antagonist, and treat the cord compression as an emergency",
+          "Start bicalutamide monotherapy at 150 mg as the preferred metastatic regimen",
+          "Stop all hormones and give only mitoxantrone"
+        ],
+        "answer": 1,
+        "why": "A GnRH agonist such as leuprolide first raises testosterone and can flare obstruction, pain, or cord compression. An androgen-receptor blocker can cover that rise, and a GnRH antagonist or abiraterone lowers testosterone without it. Neurologic loss can be permanent if radiation is delayed. High-dose bicalutamide monotherapy was inferior to castration in metastatic disease. Mitoxantrone palliates pain but does not prolong life and is not the first move."
+      },
+      {
+        "q": "A 70-year-old man has a large prostate, a symptom score of zero, a normal flow, and no infection, blood, or stones. What does the chapter recommend?",
+        "choices": [
+          "No treatment based on size alone",
+          "Immediate transurethral resection",
+          "Combined alpha blocker and five-alpha-reductase inhibitor for every large gland",
+          "Sildenafil taken at the same time as tamsulosin"
+        ],
+        "answer": 0,
+        "why": "Asymptomatic hyperplasia is not treated, regardless of gland size. Surgery is reserved for retention, gross hematuria, recurrent infection, stones, or symptoms that persist after medication. Alpha blockers and five-alpha-reductase inhibitors treat symptoms and progression, not a scan measurement. If a phosphodiesterase-5 inhibitor is used later, short-acting sildenafil should not be dosed together with tamsulosin because of hypotension."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "090",
+      "091"
+    ]
+  }
+]

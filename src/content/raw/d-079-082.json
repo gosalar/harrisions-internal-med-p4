@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "079",
+    "number": 79,
+    "title": "Infections in Patients with Cancer",
+    "section": "neoplastic",
+    "author": "Brahm H. Segal, Juan C. Gea-Banacloche",
+    "minutes": 26,
+    "lede": "Fever during neutropenia is an emergency even when no source is obvious. The broken defense, not the culture, chooses the first antibiotic.",
+    "bedside": "On day eleven of induction for acute myeloid leukemia, a woman reaches an oral temperature of 38.5 C. Her neutrophil count is 90. She is only tired. Two small mouth ulcers are present, the catheter exit is quiet, and the perianal skin is tender without a collection. A colleague wants the chest film and the first culture before any antibiotic, because she has no cough and still looks well. The night team draws blood cultures, checks every portal, and starts a single antipseudomonal agent within the hour. She is still febrile at dawn. That is a reason to reassess, not a reason to have waited.",
+    "anchors": [
+      "Neutropenic fever is one oral temperature of at least 38.3 C, or 38.0 C lasting an hour, with neutrophils under 500/uL or expected there within 48 hours.",
+      "Infection risk rises once neutrophils fall under 1000/uL; invasive molds appear with prolonged, profound neutropenia.",
+      "Routine testing documents an infection in about 40% of neutropenic fevers, and bacteremia in about 10%.",
+      "Give one antipseudomonal agent within an hour. Vancomycin is not automatic.",
+      "A fluoroquinolone is considered when neutrophils will stay under 500/uL for at least 7 days.",
+      "Posaconazole during acute myeloid leukemia induction cut invasive fungal disease and improved survival.",
+      "Pneumocystis prophylaxis is used at a prednisone equivalent of at least 20 mg daily for 4 weeks or more.",
+      "Live vaccines are withheld from the immunocompromised patient. Household children may still receive them."
+    ],
+    "ideas": [
+      {
+        "term": "Neutropenic fever",
+        "gloss": "Fever plus neutrophils under 500/uL, or a count about to fall that low, is treated as infection until proved otherwise. Local signs are often missing."
+      },
+      {
+        "term": "Mucosal barrier injury",
+        "gloss": "Cytotoxic therapy and radiation let gut and mouth flora cross damaged mucosa. Many bacteremias are translocation, not line infections."
+      },
+      {
+        "term": "Empirical versus preemptive antifungal therapy",
+        "gloss": "Empirical therapy starts a mold-active drug after several days of unexplained fever. Preemptive therapy waits for imaging or antigen tests that support invasive fungal disease."
+      },
+      {
+        "term": "Recrudescent fever",
+        "gloss": "Fever that returns after 48 to 96 afebrile hours, while neutropenia and the same antibiotics continue, usually has a new bacterial, fungal, or viral cause."
+      },
+      {
+        "term": "Differential time to positivity",
+        "gloss": "When the same organism grows from the catheter at least 2 hours before a peripheral culture, the line is the likely source."
+      },
+      {
+        "term": "Cytokine release syndrome",
+        "gloss": "Bispecific antibodies and CAR T cells can cause fever and organ injury that is treated with corticosteroids and interleukin-6 blockade, which further raise infection risk."
+      }
+    ],
+    "path": [
+      {
+        "id": "intrinsic",
+        "kicker": "The cancer itself",
+        "title": "Obstruction and missing immunity",
+        "body": "Some infections are caused by the tumor before any drug is given. A bronchus blocked by lung cancer invites postobstructive pneumonia. Pancreatic and biliary obstruction invite cholangitis. Obstructive uropathy invites urinary infection. Head and neck tumors add local infection and aspiration. Gastrointestinal masses can abscess and seed the blood with enteric flora; Streptococcus gallolyticus or Clostridium septicum bacteremia should make the clinician think of colon cancer. Hematologic cancers remove defenses directly. Acute leukemia and myelodysplasia present with too few normal neutrophils, and some patients carry mutations such as GATA2 that link marrow failure with severe viral, bacterial, and fungal infection. Myeloma and chronic lymphocytic leukemia impair immunoglobulin, so sinopulmonary infection recurs and vaccines respond poorly. Case series associate hairy-cell leukemia with nontuberculous mycobacteria. T-cell leukemias and lymphomas, including HTLV-1 disease, allow Pneumocystis, Cryptococcus, tuberculosis, and disseminated strongyloidiasis. The first question is which barrier or cell line is gone.",
+        "points": [
+          "Obstruction produces local infection even when blood counts are normal.",
+          "Colon cancer can declare itself as gallolyticus or septicum bacteremia.",
+          "Antibody failure means encapsulated bacteria and weak vaccine responses.",
+          "T-cell cancers open the door to opportunistic pathogens, not only ordinary bacteria."
+        ]
+      },
+      {
+        "id": "cytotoxic",
+        "kicker": "Cytotoxic injury",
+        "title": "Neutropenia, mucosa, steroids, and the spleen",
+        "body": "Duration and depth of neutropenia have driven infection risk for decades. Once the absolute neutrophil count is under 1000/uL, risk rises with how low and how long the count stays down. Anthracycline plus cytarabine for acute myeloid leukemia causes prolonged neutropenia and severe mucositis, so oral ulcers, typhlitis, perirectal infection, and bacteremia from viridans streptococci, enterococci, and Enterobacterales are expected. Herpes simplex reactivates on damaged oral mucosa. Candida, part of the gut flora, causes candidemia and chronic disseminated candidiasis. Neutrophils under 500/uL for about 2 weeks or longer bring invasive aspergillosis and other molds; relapsed or refractory leukemia raises that risk further. Corticosteroids hide fever and tenderness and, at a prednisone equivalent of at least 20 mg daily for 4 weeks, justify Pneumocystis prophylaxis with trimethoprim-sulfamethoxazole. Radiation injures tissue and vessels, increases surgical-site infection after rectal radiation, and can leave osteoradionecrosis of the jaw. After splenectomy, splenic irradiation, or chronic graft-versus-host disease, encapsulated bacteria can kill quickly. Fever in that setting needs immediate pneumococcal coverage, with vancomycin where high-level resistance is common.",
+        "points": [
+          "Consider levofloxacin when neutropenia under 500/uL will last at least 7 days.",
+          "Posaconazole is the usual mold prophylaxis for acute myeloid leukemia induction.",
+          "Penicillin prophylaxis is considered for the first 2 years after splenectomy when cancer or immunosuppression continues.",
+          "Asplenia also raises risk from babesia, malaria, Salmonella, and Capnocytophaga after animal bites.",
+          "High-dose steroids are used for regimen therapy, brain edema, checkpoint toxicity, graft-versus-host disease, and cytokine release."
+        ]
+      },
+      {
+        "id": "new-drugs",
+        "kicker": "Targeted therapy",
+        "title": "B cells, bispecifics, cellular therapy, and HIV",
+        "body": "Drugs that hit a tumor pathway often hit the same pathway in healthy immune cells. Rituximab depletes B cells for a long time. BTK inhibitors such as ibrutinib interrupt B-cell activation more briefly but also impair innate cells, and invasive aspergillosis rises when they are combined with corticosteroids. Either class weakens responses to influenza, SARS-CoV-2, and hepatitis B vaccines, and both are linked to more severe COVID-19. Screen for hepatitis B before B-cell depletion and treat active or resolved infection, for example with entecavir or tenofovir alafenamide. Rituximab has also been tied to progressive multifocal leukoencephalopathy and Pneumocystis, though the size of that risk is hard to measure. Bispecific antibodies such as blinatumomab deplete normal B cells along with the tumor and are given to people already heavily pretreated. Cytokine release syndrome is treated with high-dose corticosteroids and interleukin-6 blockade. CAR T-cell therapy adds lymphodepletion, usually fludarabine plus cyclophosphamide, then months to years of cytopenias. CD19-directed cells are meant to persist, so B-cell aplasia can last years. Hemophagocytic lymphohistiocytosis can extend the pancytopenia. In HIV-associated cancer, antiretroviral therapy continues beside chemotherapy, with a goal of an undetectable viral load and attention to drug interactions. Test for HIV, hepatitis B, and hepatitis C before antineoplastic therapy.",
+        "points": [
+          "After CAR T cells, common prophylaxis is levofloxacin while neutropenic, trimethoprim-sulfamethoxazole during steroids or while CD4 is under 200/uL, acyclovir, and sometimes a mold-active azole.",
+          "Prophylaxis after cellular therapy is expert opinion, tailored to prior transplant and the depth of immunosuppression.",
+          "Immune effector neurotoxicity and cytokine release can be life-threatening and are themselves immunosuppressive to treat.",
+          "Do not stop antiretroviral therapy in order to give chemotherapy."
+        ]
+      },
+      {
+        "id": "first-fever",
+        "kicker": "First fever",
+        "title": "One drug, within the hour, covering Pseudomonas",
+        "body": "Neutropenic fever is a single oral temperature of at least 38.3 C, or at least 38.0 C sustained for an hour, with neutrophils under 500/uL or expected to fall below that within 48 hours. The same urgency applies to unexplained pain, tenderness, or erythema without fever. Examine the line exit, mouth, and perianal area, draw blood cultures, and start therapy. Chest imaging is not established as useful when there are no respiratory symptoms. Stable patients receive monotherapy with ceftazidime, cefepime, imipenem, meropenem, or piperacillin-tazobactam, chosen for local resistance, ideally within an hour. These drugs cover Pseudomonas. Vancomycin is not routine. Add a glycopeptide for sepsis, clinically obvious soft-tissue infection, suspected catheter-exit infection, pneumonia, known carriage of methicillin-resistant Staphylococcus aureus or penicillin-resistant pneumococcus, or severe mucositis only when ceftazidime is the backbone, because mucositis invites viridans streptococci. Meta-analysis found no outcome benefit and more nephrotoxicity from routine vancomycin. Unstable patients need a wider regimen, for example vancomycin plus meropenem and sometimes an aminoglycoside, plus an echinocandin if candidiasis is plausible. Fever usually settles in 24 to 72 hours. If a specific infection is found, treat it for its usual duration. Whether to narrow therapy once a microbe is identified is debated.",
+        "points": [
+          "An infection is documented by routine methods in about 40% of episodes. Plasma cell-free DNA often finds flora, but that test is still investigational for routine care.",
+          "Most organisms come from the patient's own skin and bowel.",
+          "Do not wait for neutropenia to deepen if the count is expected under 500/uL within 2 days.",
+          "Monotherapy rules apply to stable fever of unclear source, not to focal or septic syndromes."
+        ]
+      },
+      {
+        "id": "later-fever",
+        "kicker": "The next fevers",
+        "title": "Persistent, recrudescent, recovery, and outpatient",
+        "body": "If fever continues and the exam is unchanged, keep the same antibacterial drug. Change it for hypotension or a new culture, not for fever alone. The longer fever lasts on broad antibiotics, the more likely invasive fungal disease becomes. After about 5 days, either start empirical antifungal therapy or test for occult fungal infection and treat only if those tests support it. Preemptive therapy uses less drug with similar outcomes. Caspofungin and liposomal amphotericin are the best-studied empirical choices. In high-risk acute myeloid leukemia already on posaconazole, many clinicians leave that prophylaxis in place when fever merely persists. Recrudescent fever is different. The first fever resolved, neutropenia continues, antibiotics were not changed, and fever returns after 48 to 96 afebrile hours. An infection is then found most of the time, so coverage widens toward resistant bacteria and fungi, and CT, sometimes CT-PET, is obtained. Fever just as neutrophils recover may unmask a silent infection, like immune reconstitution, or it may be engraftment itself. Search carefully rather than starting a new cocktail. Outpatient oral therapy fits stable solid-tumor patients with about 7 days of neutropenia or less, no focal findings, the ability to eat, no major cardiopulmonary disease, normal organ function, and a caregiver near a hospital. Use a quinolone plus amoxicillin-clavulanate only if a quinolone was not already prophylactic.",
+        "points": [
+          "Persistent stable fever is the most common unjustified reason regimens are changed.",
+          "Early antibiotic stop or de-escalation can be safe in stable patients but still needs better trials when neutropenia continues.",
+          "Do not send a quinolone-prophylaxis patient home on another quinolone.",
+          "Recovery fever deserves imaging and examination, not automatic antifungal escalation."
+        ]
+      },
+      {
+        "id": "sites",
+        "kicker": "By site",
+        "title": "Documented infection is a different disease",
+        "body": "Bacteremia occurs in only about 10% of neutropenic fevers but kills far more often, especially when gram-negative. Series split fairly evenly between gram-positive cocci, including vancomycin-resistant enterococci, and gram-negative rods such as Pseudomonas. Gut organisms without exit-site signs reflect mucosal translocation. Skin flora in one bottle that turns positive after a day may be contamination. Catheter blood growing at least 2 hours before peripheral blood supports a line source, but drawing enough volume matters more than forcing a peripheral culture in thrombocytopenia. Remove infected catheters when possible. A stable patient may keep a tunneled line or port if cultures clear. Staphylococcus aureus, mycobacteria, and Candida should come out. A 48-hour line holiday is customary and poorly proved. Endocarditis is rare, but Staphylococcus aureus bacteremia needs echocardiography. Dense nodules, a halo, or a reverse halo suggest mold. Breakthrough infection on a mold-active azole often means a switch to liposomal amphotericin while the diagnosis is pursued. Typhlitis is fever, pain, and diarrhea, sometimes bloody, usually on the right. Rest the bowel and cover anaerobes. Operate for perforation, peritonitis, or shock. Test every hospitalized neutropenic patient with diarrhea for Clostridioides. Biopsy focal skin lesions. Ecthyma may be Pseudomonas or Fusarium, and Sweet syndrome can mimic a line infection yet settle with prednisone.",
+        "points": [
+          "Sinusitis during neutropenia may be Pseudomonas, Staphylococcus aureus, or an angioinvasive mold and often needs surgery.",
+          "Pneumonia coverage adds vancomycin and a Legionella-active drug to the antipseudomonal beta-lactam. Pneumocystis coverage depends on T-cell risk, not neutropenia alone.",
+          "Central nervous system aspergillosis is treated with voriconazole; mucormycosis with liposomal amphotericin. Echinocandins do not treat brain infection.",
+          "Treat bacteriuria found during neutropenic fever, and image if the urinary tract seems to be the source.",
+          "At least half of neutropenic cholecystitis is acalculous. Drain first; remove the gallbladder after counts recover.",
+          "Prior Clostridioides disease within a year is a reason for oral vancomycin 125 mg daily while neutropenic fever antibiotics are given. Fidaxomicin is first-line treatment."
+        ]
+      },
+      {
+        "id": "prevention",
+        "kicker": "Prevention",
+        "title": "Protect the exposure that matches the defect",
+        "body": "Match prevention to the defect. Patients in remission on hormone therapy follow ordinary hygiene, food safety, and vaccines. Leukemia wards use HEPA filters, positive pressure, and no houseplants, because construction dust has caused aspergillosis. Outpatients should avoid building sites, gardening, and mulch while deeply immunocompromised. Low-microbial diets did not show a convincing benefit. Wash produce, skip raw meat, poultry, fish, and unpasteurized dairy, and heed outbreak notices. Do not acquire a pet, clean litter or cages, handle reptiles, or visit farm animals. Avoid dogs just vaccinated for kennel cough. Skip crowded indoor gatherings and people who are coughing. Add a mask when community respiratory virus is high. Keep sex monogamous, and avoid intercourse and oral or rectal contact while neutropenic. Most solid-tumor regimens need no antibacterial prophylaxis, and antibiotics may blunt checkpoint inhibitors through the microbiome. Consider a quinolone when neutrophils stay under 500/uL for at least 7 days, acyclovir against herpes simplex and zoster for most patients with hematologic cancers on treatment, posaconazole for myeloid leukemia induction or reinduction, a mold-active azole for significant graft-versus-host disease, and trimethoprim-sulfamethoxazole when T-cell immunity is severely impaired. Give indicated non-live vaccines, including influenza and COVID-19, even if titers will be weak. Vaccinate household contacts. If a child rashes after measles-mumps-rubella or varicella vaccine, limit contact until the rash fades.",
+        "points": [
+          "Solid tumors generally make higher vaccine titers than hematologic cancers, especially after rituximab or a BTK inhibitor.",
+          "Never give live vaccines to the immunocompromised patient.",
+          "Purine analogues, prolonged corticosteroids, acute lymphoblastic leukemia induction, and graft-versus-host disease are classic Pneumocystis-prophylaxis settings.",
+          "Acyclovir is part of cellular-therapy prophylaxis as well as ordinary hematologic-cancer care."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "What to do with each pattern of neutropenic fever",
+        "caption": "Use the row that matches stability and timing, then change course only for a new finding.",
+        "columns": [
+          "Pattern",
+          "First move",
+          "Do not"
+        ],
+        "rows": [
+          [
+            "First fever, stable, no focus",
+            "One antipseudomonal beta-lactam within an hour after exam and cultures",
+            "Add vancomycin only because the count is low"
+          ],
+          [
+            "Sepsis or shock",
+            "Vancomycin plus a carbapenem, sometimes an aminoglycoside; add an echinocandin if Candida is plausible",
+            "Stay on ordinary monotherapy"
+          ],
+          [
+            "Fever persists, patient stable",
+            "Keep the same antibacterial drug",
+            "Escalate antibacterials for fever alone"
+          ],
+          [
+            "Fever for about 5 days, no mold prophylaxis",
+            "Empirical caspofungin or liposomal amphotericin, or a preemptive fungal workup",
+            "Assume bacteria are still the only threat"
+          ],
+          [
+            "High-risk leukemia already on posaconazole",
+            "Continue prophylaxis unless a new diagnosis appears",
+            "Switch azoles only because fever continues"
+          ],
+          [
+            "Fever returns after 48–96 afebrile hours",
+            "Broaden toward resistant bacteria and fungi and image",
+            "Treat it as an uncomplicated first episode"
+          ],
+          [
+            "Fever as neutrophils recover",
+            "Search for unmasked infection and for engraftment fever",
+            "Start a reflexive new cocktail"
+          ],
+          [
+            "Low-risk solid tumor, short neutropenia",
+            "Oral quinolone plus amoxicillin-clavulanate if not already on a quinolone",
+            "Send home a toxic patient or one who cannot eat"
+          ]
+        ]
+      },
+      {
+        "title": "Which defect predicts which organism",
+        "caption": "Match prophylaxis and the first regimen to the missing defense, not to the cancer name alone.",
+        "columns": [
+          "Defect",
+          "Organisms to expect",
+          "Highest-risk setting"
+        ],
+        "rows": [
+          [
+            "Neutrophils under 500/uL",
+            "Ordinary gram-positive and gram-negative bacteria",
+            "Cytotoxic chemotherapy, myelodysplasia, acute leukemia"
+          ],
+          [
+            "Prolonged profound neutropenia",
+            "Those bacteria, Candida, molds, herpes simplex, respiratory viruses",
+            "Leukemia induction, myeloablative conditioning, lymphodepletion"
+          ],
+          [
+            "T-cell failure",
+            "Intracellular bacteria, Nocardia, mycobacteria, herpesviruses, Pneumocystis, endemic fungi, Cryptococcus, Strongyloides",
+            "Steroids, TNF or JAK blockade, purine analogues, alemtuzumab, graft-versus-host disease"
+          ],
+          [
+            "B-cell failure",
+            "Pneumococcus, Haemophilus, meningococcus, respiratory viruses, herpesviruses, hepatitis B, JC virus",
+            "Chronic lymphocytic leukemia, myeloma, rituximab, BTK inhibitors, CD19-directed therapy"
+          ],
+          [
+            "No functioning spleen",
+            "Encapsulated bacteria, malaria, babesia; also Capnocytophaga after bites",
+            "Splenectomy, splenic radiation, chronic graft-versus-host disease"
+          ],
+          [
+            "Broken mucosa",
+            "Oral and gut flora, often polymicrobial bacteremia",
+            "Cytotoxic mucositis; radiation to the head and neck or rectum"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Waiting for cultures in a stable-looking neutropenic patient before the first antibiotic dose.",
+      "Adding vancomycin for every fever, or for persistent fever without a gram-positive clue.",
+      "Changing a working posaconazole prophylaxis regimen only because fever has lasted another day.",
+      "Calling every gut organism in the blood a line infection and pulling access that mucosal translocation explains.",
+      "Forgetting anaerobic coverage when cefepime or ceftazidime is used for typhlitis.",
+      "Trusting an echinocandin for brain abscess or skipping Pneumocystis prophylaxis during a long steroid course.",
+      "Giving a live vaccine to the patient, or starting outpatient quinolone therapy in someone already on quinolone prophylaxis."
+    ],
+    "questions": [
+      {
+        "q": "A stable adult on acute myeloid leukemia induction has a first oral temperature of 38.4 C and 180 neutrophils, with a quiet line exit and no respiratory symptoms. What is the best initial antimicrobial plan?",
+        "choices": [
+          "Cefepime, piperacillin-tazobactam, or a carbapenem within the hour, without routine vancomycin",
+          "Vancomycin plus cefepime for every first fever",
+          "Oral levofloxacin and discharge the same day",
+          "Hold antibiotics until two sets of cultures are reported"
+        ],
+        "answer": 0,
+        "why": "A first stable neutropenic fever is treated with one antipseudomonal beta-lactam, ideally within an hour, after a focused exam and blood cultures. Vancomycin is reserved for sepsis, soft tissue or exit-site infection, pneumonia, resistant gram-positive carriage, or severe mucositis when ceftazidime is the backbone. Routine vancomycin adds kidney injury without better outcomes. Induction neutropenia is not an outpatient quinolone situation."
+      },
+      {
+        "q": "The same patient remains febrile on day 6 of cefepime, is still hemodynamically stable, and has no new localizing findings. Mold-active prophylaxis was never started. What should change?",
+        "choices": [
+          "Add vancomycin solely because fever persisted",
+          "Keep the antibacterial drug and start an empirical antifungal or a directed fungal evaluation",
+          "Stop all antibiotics because cultures are negative",
+          "Add metronidazole and nothing else"
+        ],
+        "answer": 1,
+        "why": "Persistent fever alone is not a reason to revise a stable antibacterial regimen. After several days, invasive fungal disease becomes more likely. The older path is empirical therapy, with caspofungin or liposomal amphotericin the best studied, and the newer path is preemptive testing. This patient is not already protected by posaconazole. Anaerobic coverage is for gut syndromes, not unexplained fever."
+      },
+      {
+        "q": "A man whose spleen was removed during lymphoma treatment comes to clinic febrile and looks ill. Local pneumococcal resistance to penicillin and cephalosporins is common. What is the immediate antibacterial priority?",
+        "choices": [
+          "Observe for 24 hours if no focus is found",
+          "Prompt therapy active against pneumococcus, adding vancomycin because high-level resistance is common",
+          "Fluconazole alone",
+          "A live pneumococcal vaccine before any antibiotic"
+        ],
+        "answer": 1,
+        "why": "Asplenia allows overwhelming sepsis from pneumococcus, Haemophilus, and meningococcus. Fever should trigger immediate antibiotics such as ceftriaxone, levofloxacin, or moxifloxacin. Vancomycin is added where high-level penicillin or cephalosporin resistance is common. Vaccines belong before a planned splenectomy, and live vaccines are not the emergency treatment of fever. A mold drug does not cover encapsulated bacteria."
+      },
+      {
+        "q": "Two weeks after CD19-directed CAR T cells, a patient is still neutropenic, receiving high-dose corticosteroids for cytokine release syndrome, and has a CD4 count of 120/uL. Which prophylaxis package fits the chapter's approach?",
+        "choices": [
+          "No antimicrobials, because the malignancy is refractory rather than newly diagnosed",
+          "Levofloxacin during neutropenia, trimethoprim-sulfamethoxazole while on steroids or while CD4 is under 200/uL, and acyclovir",
+          "A live varicella vaccine today",
+          "Stop mold-active prophylaxis permanently once the steroid course ends, even if neutropenia persists"
+        ],
+        "answer": 1,
+        "why": "Cellular-therapy prophylaxis is extrapolated from other deep immunosuppression. Levofloxacin covers the neutropenic period, trimethoprim-sulfamethoxazole covers Pneumocystis risk from steroids or a CD4 count under 200/uL, and acyclovir prevents herpesvirus reactivation. A mold-active azole is also reasonable while neutropenia is prolonged. Live vaccines are contraindicated. Steroid duration and neutrophil duration are separate clocks."
+      }
+    ],
+    "diagrams": [
+      "neutropenia-clock"
+    ],
+    "seeAlso": [
+      "080"
+    ]
+  },
+  {
+    "id": "080",
+    "number": 80,
+    "title": "Oncologic Emergencies",
+    "section": "neoplastic",
+    "author": "Rasim Gucalp, Janice P. Dutcher",
+    "minutes": 32,
+    "lede": "Oncologic emergencies come from mass effect, from metabolic or hormonal chaos, or from treatment itself. A patient who can still walk may be hours from paralysis, airway loss, or renal failure.",
+    "bedside": "A woman with metastatic breast cancer mentions three weeks of mid-back pain that is worse when she lies down and tightens when she coughs. She walked into clinic. Strength is nearly normal, but plantar responses are upgoing and a sensory level sits on the abdomen. The resident orders a lumbar film for next week and a nonsteroidal drug. The attending gives dexamethasone before she leaves the room and arranges magnetic resonance of the entire spine today. Pain that worsens when supine is not disk disease, and waiting for weakness to declare itself is how ambulatory patients become paraplegic.",
+    "anchors": [
+      "Device-related benign obstruction now causes at least 40% of superior vena cava syndromes. Lung cancer causes about 85% of malignant cases.",
+      "Spinal cord compression occurs in 5–10% of patients with cancer and is thoracic in about 70%.",
+      "About 25% of patients who die of cancer have intracranial metastases.",
+      "Neoplastic meningitis has a median survival of 10–12 weeks. The first cerebrospinal fluid cytology is negative in up to 40%.",
+      "Leukostasis threatens mainly myeloid leukemia once the blast count exceeds 100,000/mL.",
+      "Massive hemoptysis is more than 200–600 mL in a day. Bronchial-artery embolization controls brisk bleeding in 75–90%.",
+      "Do not alkalinize urine to prevent tumor lysis. Rasburicase is contraindicated in G6PD deficiency.",
+      "Mitomycin or gemcitabine hemolytic-uremic syndrome often starts 4–8 weeks after the last dose."
+    ],
+    "ideas": [
+      {
+        "term": "NOMS",
+        "gloss": "A cord-compression decision splits into neurologic grade, oncologic radiosensitivity, mechanical stability, and systemic fitness. The letters decide radiation, separation surgery, or both."
+      },
+      {
+        "term": "Separation surgery",
+        "gloss": "Circumferential removal of epidural tumor reconstitutes the thecal sac and leaves about a 2 mm margin so ablative radiation can be given safely."
+      },
+      {
+        "term": "Downhill varices",
+        "gloss": "Chronic superior vena cava blockage can send blood downward through esophageal veins. Bleeding is a late event and is not portal hypertension."
+      },
+      {
+        "term": "Big IGF-II",
+        "gloss": "Large mesenchymal, hepatic, or adrenocortical tumors may release incompletely processed insulin-like growth factor II and cause fasting hypoglycemia with suppressed insulin."
+      },
+      {
+        "term": "Postoperative low cardiac output",
+        "gloss": "After surgical drainage of a pericardial effusion, up to 10% of patients become more unstable rather than better, and short-term survival is poor."
+      },
+      {
+        "term": "Reversible posterior leukoencephalopathy",
+        "gloss": "Chemotherapy, targeted drugs, and immunotherapy can cause headache, visual change, hypertension, seizures, and posterior white-matter edema that is vasogenic."
+      }
+    ],
+    "path": [
+      {
+        "id": "svc",
+        "kicker": "Venous blockade",
+        "title": "Superior vena cava syndrome",
+        "body": "Superior vena cava syndrome is blocked venous return from the head, neck, and arms. Lung cancer, especially small-cell and squamous carcinoma, causes about 85% of malignant cases. Catheters and pacemaker leads now explain at least 40% of all cases. In young adults, lymphoma is a leading malignant cause, although Hodgkin lymphoma fills the mediastinum more often than it occludes the cava. A young man with a mediastinal mass needs lymphoma distinguished from a primary mediastinal germ-cell tumor. Swelling is worst around the eyes and when supine. Cerebral or laryngeal edema is uncommon and urgent. Seizures usually mean brain metastases rather than venous edema. The lethal feature of a superior mediastinal mass is tracheal compression, and sedation can precipitate arrest. Diagnosis is clinical. CT shows missing central venous opacification and collaterals. A pleural effusion occurs in about 25%, often on the right, and is usually exudative. Known cancer can be treated after chest CT. Unknown cancer still needs tissue, and skilled biopsy is generally safe. Radiation is primary therapy for non-small-cell lung cancer and many solid metastases. Chemotherapy is used for small-cell lung cancer, lymphoma, and germ-cell tumors. Stents relieve severe head or laryngeal edema quickly, but sudden venous return can flood the lungs. The syndrome recurs in 10-30%. Death follows the cancer, not the caval block itself.",
+        "points": [
+          "Diuretics, salt restriction, head elevation, and oxygen are temporary. Glucocorticoids help mainly when the mass is lymphoma.",
+          "Early catheter-related thrombosis may be lysed without removing the line. Established syndrome usually needs removal plus anticoagulation.",
+          "Stent complications include insertion hematoma, perforation, migration, fracture, embolism, and provoked heart failure.",
+          "Chronic obstruction can produce downhill esophageal varices and bilateral breast edema."
+        ]
+      },
+      {
+        "id": "pericardium",
+        "kicker": "Tamponade",
+        "title": "Malignant pericardial effusion",
+        "body": "Malignant pericardial disease is found at autopsy in 5-10% of patients with cancer, most often with lung cancer, breast cancer, leukemia, or lymphoma. Tamponade rarely announces an extrathoracic primary. About half of symptomatic pericardial disease in cancer is not malignant. Radiation, hypothyroidism, infection, autoimmunity, and drugs remain possible. All-trans retinoic acid, arsenic trioxide, imatinib, other abl-kinase inhibitors, and checkpoint inhibitors in advanced non-small-cell lung cancer are examples. Early radiation pericarditis appears within months and usually fades. A chronic effusive form can emerge up to 20 years later with a thick pericardium. Most metastases are silent. Dyspnea, cough, and chest pain dominate. Pulsus paradoxus and a rub are less common than in benign disease. The chest film and electrocardiogram are abnormal in about 90%, but half of the changes are nonspecific. Echocardiography is the useful test. Cytology is diagnostic in most patients, and marker levels in the fluid do not help. A positive cytology means very poor survival. Unstable tamponade is drained at once. Recurrence after catheter drainage is about 20%. Bleomycin, mitomycin C, or tetracycline may sclerose the sac. A subxiphoid window takes about 45 minutes under local anesthesia. Thoracoscopic fenestration recurs in about 60% of malignant effusions. Up to 10% of surgical drainages are followed by worsening low cardiac output.",
+        "points": [
+          "A cancer history does not prove the effusion is malignant. Irradiation and drugs remain in the differential.",
+          "Pericardioscopy with targeted pericardial and epicardial biopsy plus cytology gives the best yield.",
+          "Systemic chemotherapy or cardiac irradiation can control some radiosensitive or chemosensitive tumors.",
+          "Do not delay drainage of hemodynamically unstable tamponade for a long diagnostic workup."
+        ]
+      },
+      {
+        "id": "tubes",
+        "kicker": "Hollow organs",
+        "title": "Bowel, ureter, and bile duct",
+        "body": "Bowel obstruction in advanced cancer is often colorectal or ovarian, though lung cancer, breast cancer, and melanoma also seed the abdomen. Peritoneal carcinomatosis blocks several loops at once. Melanoma prefers small bowel, and an isolated lesion may be worth resecting. Pseudo-obstruction follows mesenteric invasion, celiac-plexus involvement, or a paraneoplastic neuropathy of small-cell lung cancer. Pain is colicky. Cecal diameter beyond 12-14 cm threatens rupture. Adhesions and drug ileus, including vinca alkaloids and opioids, explain 25-30% of episodes. Median survival after malignant obstruction is 3-4 months, and operations carry 10-20% mortality, so stents, decompression, a venting gastrostomy, octreotide, and glucocorticoids are often kinder. Ureteral blockage follows prostate, cervical, and other pelvic cancers, nodes, or radiation fibrosis. Flank pain, infection, or a creeping creatinine prompts ultrasound. Divert immediately for pain, sepsis, or fistula, knowing a nephrostomy invites pyelonephritis. Malignant jaundice is usually pancreatic, ampullary, biliary, or hepatic, or a metastasis from stomach, colon, breast, or lung. Pain and infection are uncommon. Stent, bypass, or radiation only for pruritus that medicines fail, severe malabsorption, or infection. Proximal versus distal level, and whether the tumor still responds, choose the method.",
+        "points": [
+          "A smooth transition and a large ascites volume favor a benign cause. A mass and an abrupt transition favor tumor.",
+          "Do not promise cure with an operation when several peritoneal sites are blocked.",
+          "Bladder-outlet obstruction from prostate or cervical cancer can be drained by suprapubic cystostomy.",
+          "Endoscopic ultrasound-guided biliary drainage is an option after failed ERCP. Photodynamic therapy and radiofrequency ablation are emerging."
+        ]
+      },
+      {
+        "id": "cord",
+        "kicker": "Spine",
+        "title": "Malignant spinal cord compression",
+        "body": "Extradural compression of cord or cauda equina occurs in 5-10% of patients with cancer, and in about 10% it is the first sign of malignancy. Lung cancer is the most common cause. Lung, breast, and prostate cancer and myeloma favor the spine. About 70% of compressions are thoracic, 20% lumbosacral, and 10% cervical. Pain comes first, lasts days to months, and worsens with cough and when supine, unlike disk pain. A band-like truncal sensation, Lhermitte sign, and a sensory level one or two segments below the block follow. Sphincter loss is late. If the examination suggests myelopathy, start dexamethasone and obtain MRI of the whole spine, because a second epidural site is present in about 25%. Plain films miss disease. Pedicle loss, the winking-owl sign, is early, but about 20% of collapsed vertebrae are osteoporotic. Radiation plus glucocorticoids is initial care for most patients. NOMS weighs neurologic grade, radiosensitivity, mechanical stability, and fitness. Radioresistant high-grade compression needs separation surgery so stereotactic radiation stays about 2 mm off the cord. Unstable bone or retropulsed fragments go to the operating room. Patients who are still walking, with intact sphincters, do best. Rapid progression and resistant histology do worst.",
+        "points": [
+          "An unknown primary is often found with a chest film, mammogram, prostate-specific antigen, and abdominal CT.",
+          "Vertebroplasty or kyphoplasty can steady a painful fracture without instability. Cement leakage causes symptoms in about 10%.",
+          "Bisphosphonates or denosumab may help prevent compression when bone is already involved.",
+          "Cauda equina syndrome is usually a primary glial or nerve-sheath tumor. Metastases there are rare.",
+          "Myelography is reserved for patients who cannot have a prompt, adequate MRI."
+        ]
+      },
+      {
+        "id": "brain",
+        "kicker": "Inside the skull",
+        "title": "Pressure, neoplastic meningitis, and seizures",
+        "body": "About a quarter of patients who die of cancer have intracranial metastases. Lung, breast, and melanoma lead, and lung cancer is the usual hidden primary. Sudden stroke-like onset often means bleeding, especially melanoma, germ-cell tumor, or renal cell carcinoma. Contrast MRI is more sensitive than CT. Dexamethasone is first therapy for symptomatic edema, but steroids may blunt immunotherapy, so bevacizumab is considered when steroids cannot be weaned or edema persists on immunotherapy. A single metastasis with disease controlled elsewhere can be removed and the cavity treated with radiosurgery. One to four lesions with reasonable systemic options also suit radiosurgery. Whole-brain radiation is used less because of cognitive harm. Targeted agents and checkpoint inhibitors are active in selected lung, breast, renal, and melanoma metastases. Neoplastic meningitis complicates 3-8% of cancers. Cytology misses up to 40% on the first tap, so repeat it. Protein is almost always high. Median survival is 10-12 weeks, although leukemia and lymphoma can be cleared if the systemic disease is controlled. Intrathecal methotrexate, cytarabine, or thiotepa is used after blocked spinal fluid flow is corrected. Seizures are treated with levetiracetam, lacosamide, or lamotrigine, not with enzyme-inducing drugs, and not with prophylaxis just because metastases exist.",
+        "points": [
+          "Breast cancer responds best among solid tumors with leptomeningeal spread.",
+          "Seizures are more common from primary brain tumors than from metastases, and from frontal, temporal, or parietal lesions.",
+          "Rare convulsant cytotoxics include etoposide, busulfan, ifosfamide, and chlorambucil. Bispecific antibodies and CAR T cells also cause neurotoxicity.",
+          "Withdraw postcraniotomy seizure prophylaxis during the first 2 weeks.",
+          "About 10% of patients with brain metastases eventually have a seizure. Prophylactic anticonvulsants are not recommended."
+        ]
+      },
+      {
+        "id": "airway-blood",
+        "kicker": "Blood and airway",
+        "title": "Leukostasis, hemoptysis, and obstruction",
+        "body": "Leukostasis threatens when blasts exceed 100,000/mL, mainly in acute myeloid leukemia. Hyperleukocytosis occurs in 5-13% of myeloid and 10-30% of lymphoid leukemias, but lymphoid blasts rarely sludge. Brain and lung are the targets. The chest film may be normal. Arterial blood gas falsely lowers oxygen because leukocytes consume it in the syringe, so use pulse oximetry. Hydroxyurea lowers the count during workup. Symptomatic patients get leukapheresis and then induction chemotherapy. Avoid dehydration and needless transfusion. In acute promyelocytic leukemia, tretinoin or arsenic can cause leukostasis as cells mature, so cytotoxic chemotherapy is given with the differentiating agent. Hemoptysis occurs sometime in up to 20% of lung cancers. Any volume that threatens life is treated as massive. The cited range is more than 200-600 mL in a day. Lay the bleeding side down. Bronchial-artery embolization is first-line control and succeeds in 75-90%, though 20-50% rebleed without later surgery. Bevacizumab and ramucirumab can cause fatal bleeding, especially in squamous tumors, cavities, or after recent hemoptysis of at least 2.5 mL. Airway blockage at a main bronchus or above is usually local lung, esophageal, thyroid, or mediastinal tumor. Helium-oxygen buys time. Tracheostomy saves a block above the larynx. Distal intrinsic tumor is debulked or stented.",
+        "points": [
+          "Leukostasis is rarely a feature of the high counts of chronic lymphocytic or chronic myeloid leukemia.",
+          "Aspergillus cavities that open after neutrophils return can bleed massively. Correct platelets and coagulation.",
+          "A postembolization syndrome of pain, fever, dysphagia, and leukocytosis lasts 5–7 days.",
+          "Myelomonocytic subtype, 11q13 changes involving MLL, and FLT3 mutations are overrepresented when myeloid counts are extreme.",
+          "Resectable primary airway tumors, including carcinoid and adenoid cystic carcinoma, should go to surgery."
+        ]
+      },
+      {
+        "id": "metabolic",
+        "kicker": "Metabolic",
+        "title": "Acid, glucose, and the adrenal",
+        "body": "Hypercalcemia is the most common paraneoplastic endocrine syndrome, and inappropriate antidiuretic hormone is the most common cause of hyponatremia in cancer. Both are treated in their own chapters. Lactic acidosis without shock is rare. Leukemia, lymphoma, and solid tumors overproduce lactate, often with a liver too replaced to clear it. Levels reach 10-20 mmol/L, sometimes with hypoglycemia. Bicarbonate is reserved for very severe or rapidly worsening acid. Dialysis and thiamine are other options, and prognosis is poor unless the cancer responds. Non-islet hypoglycemia usually means a large mesenchymal mass, hepatoma, or adrenocortical carcinoma releasing incompletely processed IGF-II. Insulin and C-peptide are suppressed. Glucose, glucocorticoids, growth hormone, or glucagon may bridge an unresectable tumor. Extreme leukocytosis can also eat glucose in the tube and fake hypoglycemia. Adrenal failure hides in nausea and orthostasis. Both glands may be replaced by metastases or suppressed by mitotane, ketoconazole, aminoglutethimide, a rapid steroid taper, or megestrol. Ipilimumab hypophysitis appears on average 6-12 weeks after the start. Pituitary loss is usually permanent. PD-1 blockade causes hypophysitis in about 1%. Suspected crisis is treated as soon as cortisol and ACTH are drawn.",
+        "points": [
+          "High-dose glucocorticoids do not clearly restore pituitary function after checkpoint hypophysitis.",
+          "Pituitary or hypothalamic metastases are found at autopsy in up to 5%, but secondary adrenal failure from them is rare.",
+          "Childhood cranial irradiation can leave secondary adrenal insufficiency years later.",
+          "Do not attribute every low glucose in leukemia to tumor hormone. Ask whether the sample sat with a vast white-cell count.",
+          "Megestrol can suppress cortisol and ACTH and can also act like a glucocorticoid. In HIV, lactate may come from lymphoma or from a nucleoside reverse-transcriptase inhibitor."
+        ]
+      },
+      {
+        "id": "tls",
+        "kicker": "Cell breakdown",
+        "title": "Tumor lysis and infusion reactions",
+        "body": "Tumor lysis dumps potassium, phosphate, and nucleic acids, so uric acid climbs, calcium falls, and the kidney fails. Burkitt lymphoma, lymphoblastic and myeloid leukemias, and other fast lymphomas are classic, and venetoclax raises the risk further. Glucocorticoids, letrozole, tamoxifen, and several monoclonal antibodies can also trigger it, usually within 1-5 days. A urine uric acid to creatinine ratio above 1 supports urate nephropathy. LDH above 1500 U/L tracks burden in Burkitt lymphoma. Prevention is saline, about 3000 mL per square meter daily, plus allopurinol 300 mg per square meter. Do not alkalinize the urine. Febuxostat replaces allopurinol in allergy or kidney disease. If after a day or two uric acid remains above 8 mg/dL or creatinine above 1.6 mg/dL, rasburicase 0.2 mg/kg daily is used once obstruction is excluded, unless G6PD deficiency is present. Cool the specimen or the drug keeps destroying urate in the tube. Dialyze for potassium above 6 meq/L, uric acid or phosphate above 10 mg/dL, creatinine above 10 mg/dL, rising phosphate, or tetany. The first infusion of rituximab, trastuzumab, alemtuzumab, and related antibodies causes fever and chills in up to half of patients and bronchospasm or hypotension in about 1%. Severe cytokine release is supported and treated with tocilizumab. CAR T-cell release can add cardiac dysfunction and neurotoxicity.",
+        "points": [
+          "High leukocyte or platelet counts can cause pseudohyperkalemia. Check plasma potassium and the electrocardiogram.",
+          "Rasburicase is also appropriate prophylaxis for patients already at high risk, not only rescue.",
+          "Spontaneous necrosis of a bulky tumor can cause lysis before chemotherapy.",
+          "Hemophagocytic lymphohistiocytosis can ride along with severe cytokine release.",
+          "Siltuximab or anakinra are alternatives when interleukin-6 blockade is needed. Hemodialysis is preferred over hemofiltration if replacement is required."
+        ]
+      },
+      {
+        "id": "treatment-injury",
+        "kicker": "After the drug",
+        "title": "Microangiopathy, lung, gut, bladder, and allergy",
+        "body": "Mitomycin and gemcitabine lead the drug causes of hemolytic-uremic syndrome. Onset is often 4-8 weeks later, and cancer need not still be visible. Schistocytes, platelets usually under 100,000/uL, and renal failure define it. The Coombs test is negative. Transfusion can worsen pressure, lung edema, hemolysis, and kidney function. Plasma exchange works poorly. Eculizumab and ravulizumab treat atypical disease and need meningococcal vaccination first. Diffuse infiltrates are often drug injury. Use the lowest oxygen fraction that holds saturation. Checkpoint pneumonitis, cited around 10%, is treated by holding the drug and giving high-dose glucocorticoids. Radiation pneumonitis appears 2-6 months later, and steroids are tapered slowly. Neutropenic enterocolitis is fever, right-sided pain, and diarrhea with a thick wall. Thickness above 10 mm predicts higher mortality. Operate for perforation, gangrene, peritonitis, or bleeding that will not stop. Cyclophosphamide and ifosfamide injure the bladder through acrolein. Mesna, three doses each 20% of the ifosfamide dose, plus brisk urine flow, prevents most of it. Late transplant bleeding is often BK virus or adenovirus. Taxane allergy usually hits the first or second dose and is blunted by antihistamines plus a glucocorticoid. Platinum allergy follows many cycles. A high tryptase means mast-cell activation, and selected IgE reactions can be desensitized in intensive care.",
+        "points": [
+          "Bleomycin-related microangiopathy can include Raynaud phenomenon.",
+          "Osimertinib may cause transient ground-glass opacities that clear even if the drug continues.",
+          "Radiation cystitis occurs in up to 5% after pelvic radiotherapy. Hyperbaric oxygen has been used for viral and radiation bleeding.",
+          "Neutropenia and infection themselves are covered as their own emergency in the infections chapter.",
+          "Skin testing can flag patients at high risk before further carboplatin.",
+          "Unlike mitomycin, gemcitabine has no clear cumulative-dose link. Gefitinib pneumonitis was about 4.5% in Japan and 0.5% in the United States."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Immediate moves in oncologic emergencies",
+        "caption": "Stabilize the failing organ first, then choose cancer-directed therapy that the tumor can still answer.",
+        "columns": [
+          "Emergency",
+          "Do now",
+          "Then decide"
+        ],
+        "rows": [
+          [
+            "Superior vena cava syndrome with airway threat",
+            "Oxygen, head up, and protect the trachea. Avoid casual sedation.",
+            "Radiate many solid tumors. Use chemotherapy for small-cell lung cancer, lymphoma, or germ-cell tumor. Stent severe cerebral or laryngeal edema."
+          ],
+          [
+            "Unstable tamponade",
+            "Drain the pericardium immediately.",
+            "Expect recurrence near 20% after a catheter. A window, sclerosis, irradiation, or systemic therapy follows."
+          ],
+          [
+            "Back pain with myelopathy",
+            "Dexamethasone at once and MRI of the whole spine.",
+            "Use NOMS. Unstable or radioresistant high-grade compression often needs separation surgery before ablative radiation."
+          ],
+          [
+            "Life-threatening hemoptysis",
+            "Bleeding side down, oxygen, and intubate if the airway fails.",
+            "Bronchial-artery embolization first. Correct platelets and coagulation. Reassess antiangiogenic drugs."
+          ],
+          [
+            "Proximal airway obstruction",
+            "Humidified oxygen, glucocorticoid, and helium-oxygen. Tracheostomy if the block is above the larynx.",
+            "Bronchoscopic debulking or a stent for distal intrinsic tumor. Resect a primary airway tumor if operable."
+          ],
+          [
+            "Suspected adrenal crisis",
+            "Draw cortisol and ACTH, then give glucocorticoid without waiting for the result.",
+            "Look for bilateral metastases, a rapid steroid taper, megestrol, mitotane, ketoconazole, aminoglutethimide, or hypophysitis."
+          ],
+          [
+            "High-risk tumor lysis",
+            "Hydrate and start allopurinol or febuxostat. Do not alkalinize urine.",
+            "Rasburicase if urate or creatinine stays high and G6PD is normal. Dialyze dangerous potassium, phosphate, urate, or creatinine."
+          ],
+          [
+            "Neutropenic enterocolitis",
+            "Broad antibiotics, bowel rest, and suction. Cover Clostridioides if colitis is possible.",
+            "Operate for perforation, peritonitis, gangrene, or bleeding that continues after coagulation is corrected."
+          ],
+          [
+            "Hemorrhagic cystitis",
+            "Force urine flow. Mesna should already have accompanied ifosfamide.",
+            "Irrigate if bleeding persists. Late posttransplant bleeding is often BK virus or adenovirus."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Sedating a patient with a mediastinal mass before the airway is secure.",
+      "Ordering a lumbar spine film next week for cancer back pain that is worse when the patient lies flat.",
+      "Starting phenytoin for a brain metastasis and then wondering why the chemotherapy level collapsed.",
+      "Alkalinizing urine during tumor lysis, or sending a rasburicase uric-acid sample at room temperature.",
+      "Transfusing a patient with drug-induced hemolytic-uremic syndrome without expecting the hemolysis and pressure to worsen.",
+      "Blaming every pericardial effusion on cancer and skipping drug, radiation, and thyroid causes.",
+      "Weaning radiation-pneumonitis steroids abruptly, or flooding bleomycin-injured lungs with extra oxygen."
+    ],
+    "questions": [
+      {
+        "q": "A man with known non-small-cell lung cancer develops facial plethora and laryngeal edema that worsen when he lies flat. He can still protect his airway. Which plan matches the chapter?",
+        "choices": [
+          "Sedation for a long MRI, then elective biopsy next week",
+          "Urgent attention to the airway, with early stenting reasonable for laryngeal edema and radiation as primary tumor treatment",
+          "Immediate anticoagulation alone as definitive therapy of malignant caval occlusion",
+          "High-dose glucocorticoids as the main treatment because every mediastinal mass is lymphoma"
+        ],
+        "answer": 1,
+        "why": "Tracheal obstruction is the life-threatening part of a superior mediastinal mass. Cerebral or laryngeal edema is a reason to stent early, accepting a risk of pulmonary edema from sudden venous return. Radiation is the primary treatment when non-small-cell lung cancer or another metastatic solid tumor is the cause. Chemotherapy is preferred for small-cell lung cancer, lymphoma, and germ-cell tumors. Steroids have a limited role outside lymphoma. Anticoagulation alone does not treat malignant compression."
+      },
+      {
+        "q": "A patient with breast cancer has three weeks of thoracic pain that is worse supine, a new sensory level, and early leg weakness, but she is still walking. What is the correct first sequence?",
+        "choices": [
+          "Oral analgesic and plain films within a week",
+          "Dexamethasone immediately and MRI of the entire spine",
+          "Lumbar puncture to look for leptomeningeal disease before any steroid",
+          "A single-level lumbar CT only"
+        ],
+        "answer": 1,
+        "why": "Pain that worsens when supine, plus early myelopathy, is cord compression until MRI says otherwise. Give dexamethasone once the exam suggests it, and image the whole spine because a second epidural site occurs in about a quarter of patients. Plain films miss disease. Patients who can still walk are the ones most likely to keep function. Lumbar puncture looks for meningitis. It is not the first step in epidural compression."
+      },
+      {
+        "q": "A teenager with bulky Burkitt lymphoma has received hydration and allopurinol. A day later the uric acid is 9.2 mg/dL and creatinine is 1.8 mg/dL. There is no urinary obstruction and G6PD testing is normal. What is the next uric-acid step?",
+        "choices": [
+          "Sodium bicarbonate infusion to alkalinize the urine",
+          "Rasburicase",
+          "Observation until the patient is anuric, then dialysis only",
+          "Stop intravenous fluids to avoid pulmonary edema"
+        ],
+        "answer": 1,
+        "why": "If uric acid is still above 8 mg/dL or creatinine above 1.6 mg/dL after a day or two, give rasburicase once obstruction is excluded and G6PD activity is normal. The figure dose is 0.2 mg/kg daily. Alkalinization is no longer used because xanthine and calcium phosphate can precipitate. Dialysis is for worse values, such as potassium above 6, uric acid or phosphate above 10, or creatinine above 10, not for this threshold alone."
+      },
+      {
+        "q": "Six weeks after gemcitabine, a patient develops schistocytes, a platelet count of 70,000/uL, and a rising creatinine. Cancer is not radiographically evident. A colleague wants to transfuse packed red cells for dyspnea. What is the most accurate counseling?",
+        "choices": [
+          "The timing fits drug-related hemolytic-uremic syndrome, cancer need not be visible, and transfusion can worsen hemolysis, pressure, and renal function",
+          "This cannot be drug toxicity because gemcitabine risk depends on a strict cumulative dose",
+          "Plasma exchange is as effective as it is in ADAMTS13-deficient purpura",
+          "Heparin is first-line therapy before any other measure"
+        ],
+        "answer": 0,
+        "why": "Gemcitabine and mitomycin are the common drug causes, and gemcitabine has no clear cumulative-dose cutoff. Onset is often 4-8 weeks later. About 35% of one series had no visible cancer. Transfusion can worsen hypertension, pulmonary edema, hemolysis, and renal function. Plasma exchange, useful when ADAMTS13 is deficient, generally fails here. Eculizumab treats atypical hemolytic-uremic syndrome, which is related but not the same diagnosis."
+      }
+    ],
+    "diagrams": [
+      "svc",
+      "cord",
+      "tls"
+    ],
+    "seeAlso": [
+      "079",
+      "098"
+    ]
+  },
+  {
+    "id": "081",
+    "number": 81,
+    "title": "Cancer of the Skin",
+    "section": "neoplastic",
+    "author": "Brendan D. Curti, John T. Vetto, Sancy A. Leachman",
+    "minutes": 28,
+    "lede": "Melanoma causes most skin-cancer deaths, but thickness, nodes, and a few mutations now decide who is cured by excision alone. Keratinocyte cancers are far more common and usually less lethal.",
+    "bedside": "A 68-year-old man asks about a mole on his back that his partner says has darkened and itched over two months. He has fair skin, a history of blistering sunburns, and dozens of ordinary nevi. The lesion is asymmetric, with an irregular border and three colors, and it looks different from every other mole on him. A colleague suggests freezing it in clinic. Instead it is excised with a narrow margin so the pathologist can measure thickness, ulceration, and mitoses. Those three facts, not the color alone, decide the width of the next excision and whether a sentinel node is worth mapping.",
+    "anchors": [
+      "About 100,640 invasive melanomas and 99,700 in situ lesions were estimated in the United States in 2024.",
+      "Median age at diagnosis is 66. Men are affected slightly more than women, about 1.4 to 1.",
+      "One-year relative survival rose from 42% to 55% after ipilimumab and vemurafenib were approved in 2011.",
+      "CDKN2A causes 20-40% of hereditary melanomas, which are only 0.2-2% of all melanomas.",
+      "Breslow thickness, then ulceration, are the dominant prognostic factors. More than 80% present with skin-only disease.",
+      "BRAF is mutated in 40-50% of cutaneous melanomas and NRAS in about 20%.",
+      "Nonmelanoma skin cancers exceed 5.3 million US cases a year. Squamous cell carcinoma causes about 2400 deaths.",
+      "Merkel cell carcinoma, about 2600 cases a year, carries polyomavirus in about 80% of tumors."
+    ],
+    "ideas": [
+      {
+        "term": "Breslow thickness",
+        "gloss": "The deepest measurement of a primary melanoma, from the granular layer or the base of an ulcer to the bottom of the tumor. It outweighs every other local prognostic factor."
+      },
+      {
+        "term": "Ugly duckling",
+        "gloss": "A nevus that does not match the patient's other moles is suspicious even if it is small. Change over time matters as much as the ABCDE checklist."
+      },
+      {
+        "term": "Sentinel node",
+        "gloss": "The first draining node, mapped with blue dye and radioisotope. It stages clinically negative basins and selects patients for adjuvant therapy without a full dissection."
+      },
+      {
+        "term": "Tumor mutation burden",
+        "gloss": "A high load of somatic mutations, typical of sun-damaged melanoma, predicts checkpoint-inhibitor response more reliably than PD-L1 staining."
+      },
+      {
+        "term": "AEIOU",
+        "gloss": "A bedside reminder for Merkel cell carcinoma: asymptomatic, expanding rapidly, immunosuppression, older than 50, and an ultraviolet-exposed site."
+      },
+      {
+        "term": "Paradoxical MAP kinase activation",
+        "gloss": "A BRAF inhibitor can stimulate MAP kinase in cells that still have wild-type BRAF, which is why squamous skin tumors appear during monotherapy and fade when a MEK inhibitor is added."
+      }
+    ],
+    "path": [
+      {
+        "id": "epidemiology",
+        "kicker": "How common",
+        "title": "Who develops melanoma",
+        "body": "Melanoma causes more than half of skin-cancer deaths even though keratinocyte cancers are far more common. Where skin eumelanin is high, incidence is about 1 per 100,000 each year. Where it is low, incidence reaches about 27. Men outnumber women about 1.4 to 1, and the median age is 66. For 2024 it ranked fifth in men, about 59,170 cases with a lifetime probability of 1 in 28, and sixth in women, about 41,460 cases and 1 in 41. Invasive melanomas were estimated at 100,640, with another 99,700 in situ. Deaths start rising at age 55 and are highest in men older than 65, yet US mortality has been falling. One-year relative survival moved from 42% in 2008-2010 to 55% in 2013-2015 after ipilimumab and vemurafenib were approved in 2011. From 2013 to 2017 mortality fell about 7% a year at ages 20-64 and 5-6% a year after 65. Globally, 2 to 3 million people develop nonmelanoma skin cancer each year, and 324,635 melanomas were counted in 2020. Dark-skinned populations have rates 10-20 times lower than white populations, but their melanomas are more often acral or mucosal, diagnosed later, and less likely to answer immunotherapy. In China, mortality is still rising.",
+        "points": [
+          "Risk clusters in sun-sensitive skin, many or atypical nevi, and immunosuppression.",
+          "Indoor tanning raises risk, especially in younger women.",
+          "A personal history of melanoma carries a relative risk of 8.2-13.4, and a CDKN2A carrier 14-28.",
+          "Non-sun-exposed melanomas have different biology and a poorer outlook than ordinary cutaneous disease."
+        ]
+      },
+      {
+        "id": "genes",
+        "kicker": "Risk and prevention",
+        "title": "Inherited brakes and ultraviolet injury",
+        "body": "Only 0.2-2% of melanomas are hereditary, and 20-40% of those come from germline CDKN2A on 9p21. That locus encodes p16, which stops CDK4/6 from switching off RB, and ARF, which keeps MDM2 from destroying p53. Losing it disables two brakes, and these families also face more pancreatic cancer. CDK4 mutations are rarer and hit the same RB pathway. MITF, BAP1, POT1, and TERT add further high-penetrance risk. MC1R has about 80 variants. Loss of signaling shifts pigment toward pheomelanin, producing red hair, freckles, and oxidative injury even without ultraviolet light. Known predisposition genes explain about 50-60% of inherited risk, and CDKN2A explains about 40% of that known share. Prevention is behavioral and starts in childhood. Use a broad-spectrum sunscreen of SPF at least 30, clothing, and shade, and avoid burns, midday sun, and tanning beds. Zinc oxide and titanium dioxide are less sensitizing than chemical filters. Offer genetic testing after three or more primary melanomas, or when one invasive melanoma plus two related cancers, including pancreas, eye, mesothelioma, or kidney, cluster on one side of a family. Excise atypical nevi and melanoma in situ with at least a 5 mm margin. High-risk patients need a dermatologist, photographs, and dermoscopy. Population skin screening still lacks sufficient evidence.",
+        "points": [
+          "Early sunburns may matter more than years of tanning.",
+          "Compulsive tanning has a reward-pathway biology, including beta-endorphin release after ultraviolet exposure.",
+          "Australian sun-protection programs reduced incidence. One analysis returned 3.85 dollars per dollar spent.",
+          "About 70% of cutaneous melanomas have some CDKN2A alteration, germline or somatic. An ultraviolet signature is present in 76% of primaries and 84% of metastases."
+        ]
+      },
+      {
+        "id": "staging",
+        "kicker": "Diagnosis",
+        "title": "Thickness, subtype, and stage",
+        "body": "Use asymmetry, border, color, diameter over 6 mm, and evolution, plus the ugly-duckling comparison. Examine scalp, nails, and mucosa. Excise with 1-3 mm of normal skin so thickness is measured from the granular layer, or the ulcer base, to the deepest cell. On the face, hands, or feet, a deep shave or punch through the darkest nodule is acceptable. Incisional biopsy does not appear to spread melanoma. The report needs thickness, mitotic rate, ulceration, vascular or neural invasion, regression, microsatellites, and both margins. Genomics sorts tumors by BRAF, RAS, NF1, or triple wild type. BRAF mutations occur in 40-50% of cutaneous melanomas, often V600E on intermittently sun-exposed skin of younger adults. NRAS is mutated in about 20% and NF1 loss in 10-15%. Acral and mucosal tumors more often carry KIT. Uveal tumors carry BAP1, GNAQ, or GNA11. Thickness, then ulceration, make the T stage. Forearm and leg are favorable sites. Scalp, hands, feet, and mucosa are not. Women with early-stage disease do better than men, and men older than 60 do worse. More than 80% have skin-only disease and a negative exam, so imaging is unnecessary. Image thick ulcerated primaries, stages IIB and IIC, or neurologic symptoms. LDH is part of stage IV. A 31-gene profile estimates relapse but has not replaced surgical stage.",
+        "points": [
+          "Brain, liver, and bone metastases, microsatellites, and in-transit disease all worsen stage.",
+          "V600E is less common in chronically sun-damaged skin of older patients.",
+          "Desmoplastic melanoma often lacks pigment and BRAF or NRAS mutations and carries a high mutation burden.",
+          "Initial blood tests rarely find silent metastases, but anemia or abnormal liver tests should be chased."
+        ]
+      },
+      {
+        "id": "local",
+        "kicker": "Curable disease",
+        "title": "Margins, the sentinel node, and adjuvant therapy",
+        "body": "Trial margins are 0.5-1 cm for melanoma in situ, 1 cm up to 1 mm thick, 1-2 cm from just over 1 mm through 2 mm, and 2 cm beyond 2 mm. Take fascia for T4 tumors. Face, hands, feet, and genitalia may need narrower margins or Mohs surgery. Map a sentinel node when nodal risk is at least 10%: thicker than 1 mm, or an ulcerated T1b tumor. Discuss the procedure for a 5-10% risk, including thickness 0.75-1 mm, a transected base, regression, or lymphovascular invasion. Omit it at 5% or less, such as 0.75 mm or thinner without high-risk features. Stage IIB and IIC melanomas still carry a 13-18% chance of death at 5 years after a negative sentinel node, so a year of pembrolizumab or nivolumab is standard. A positive node needs CT or PET to exclude distant disease, then adjuvant PD-1 blockade or, for a BRAF V600 mutation, BRAF plus MEK inhibition. Completion dissection improves relapse-free survival but not overall survival and is not routine. Examine and image the basin every 4-6 months for about 3 years. Satellites lie within 2 cm of the scar and in-transit metastases beyond 2 cm. Neoadjuvant immunotherapy for bulky nodes produced pathologic complete responses in more than half of patients in phase II trials.",
+        "points": [
+          "Radiation after node dissection lowers local recurrence for nodes larger than 3-4 cm, four or more nodes, or extranodal spread. It does not improve overall survival.",
+          "Talimogene laherparepvec, an oncolytic herpes virus, is injected into unresectable skin, soft-tissue, or nodal deposits.",
+          "Adjuvant therapy is also considered after resection of stage IV disease.",
+          "Mohs surgery does not prevent a sentinel-node biopsy, which can be done first. Node stains include S100, HMB-45, MART-1, and Melan-A."
+        ]
+      },
+      {
+        "id": "metastatic",
+        "kicker": "Stage IV",
+        "title": "Immunotherapy before targeted drugs",
+        "body": "About 84% of patients are stage I or II at diagnosis and 4% already have metastases, yet 60% of melanoma deaths occur in people who started with stage I or II disease. Skin, soft tissue, and distant nodes (M1a) do better than lung (M1b). Other viscera are M1c, and brain is M1d. Any elevated LDH is staged as M1c. Before 2010, 15-year survival with stage IV disease was under 10%. It is now near 50% for M1a and M1b disease, and freedom from progression beyond 2 years predicts a high chance of living past 5. Test a metastasis, or any available sample, for BRAF and c-KIT. BRAF wild-type tumors start with immunotherapy. In BRAF-mutant disease, a randomized sequence study found better 2-year survival when combined checkpoint blockade came first and BRAF/MEK inhibition was saved for progression. Relatlimab plus nivolumab matches combined CTLA-4 and PD-1 activity with fewer side effects and is approved first-line. Mutation burden predicts benefit better than PD-L1. Paired BRAF and MEK inhibitors replaced BRAF monotherapy because resistance reactivates MAP kinase and because BRAF inhibitors alone cause squamous skin cancers in up to 25%. KIT-mutant acral or mucosal melanoma responds to imatinib about 29% of the time, usually briefly. Tebentafusp is reserved for metastatic uveal melanoma when HLA-A*02:01 is present. Cytotoxic chemotherapy does not extend survival.",
+        "points": [
+          "Immune toxicity can hit skin, colon, pituitary, thyroid, liver, kidney, lung, heart, or nerve. Steroids do not erase the anticancer effect.",
+          "Severity runs from combined CTLA-4 plus PD-1, to CTLA-4 alone, to LAG-3 plus PD-1, to PD-1 alone.",
+          "Oligometastases can be resected or treated with stereotactic radiation, then considered for adjuvant therapy.",
+          "High-dose interleukin-2 still produces durable remission in a few patients. Dacarbazine and taxanes do not improve survival.",
+          "Most patients are not cured. Trials and timely palliative care both belong in the plan."
+        ]
+      },
+      {
+        "id": "keratinocyte",
+        "kicker": "Keratinocyte cancers",
+        "title": "Basal cell and squamous cell carcinoma",
+        "body": "Basal and squamous cell carcinomas exceed 5.3 million US cases a year, about 80% squamous and 18% basal cell. Four tanning sessions a year raise basal cell risk about 15% and squamous risk about 11%. Transplant immunosuppression multiplies squamous cancer about 65-fold and basal cell cancer about 10-fold. Basal cell carcinoma usually follows PTCH1 loss and unrestrained smoothened signaling. Squamous carcinoma more often involves p53 and NRAS. Basal cell carcinoma is a pink plaque, a pearly nodule, or a scar-like morpheaform plaque wider than it looks. Squamous carcinoma is an ulcer or rough plaque. Lip, ear, scar, and mucosal sites metastasize more. Keratoacanthomas are treated as squamous carcinoma and arise in 15-25% of patients on BRAF-inhibitor monotherapy. Basal cell metastasis is about 0.1% when immunity is intact, yet a new nonmelanoma cancer appears in about 40% over 5 years. Squamous carcinoma metastasizes in 0.3-5.2% overall, about 13% from the lower lip and 11% from the ear, and about 30% after recurrence. Mohs surgery cures more than 98% of suitable basal cell carcinomas. Advanced basal cell carcinoma receives vismodegib or sonidegib, with regression near 50% that is not a cure, then cemiplimab after progression. Cemiplimab is preferred for advanced squamous carcinoma, with regression in 47%, and neoadjuvant therapy produces a pathologic complete response in more than half of very high-risk cases.",
+        "points": [
+          "Superficial basal cell carcinoma can be mistaken for eczema, psoriasis, or an actinic keratosis.",
+          "Electrodesiccation, topical fluorouracil, imiquimod, and photodynamic therapy suit low-risk superficial disease. Aggressive subtypes need excision or Mohs.",
+          "Hedgehog responses last a median of 9-12 months in metastatic basal cell carcinoma and about 2 years in locally advanced disease.",
+          "Squamous cancers and keratoacanthomas caused by a BRAF inhibitor are excised, and the inhibitor can continue.",
+          "Nicotinamide 500 mg twice daily, and field treatment of sun-damaged skin, reduce new squamous lesions. Untreated actinic keratoses transform in 0.25-20%."
+        ]
+      },
+      {
+        "id": "merkel",
+        "kicker": "Rare skin cancers",
+        "title": "Merkel cell, Paget disease, and Kaposi sarcoma",
+        "body": "Merkel cell carcinoma has tripled over 20 years to about 2600 US cases annually, with incidence rising about 8% a year. Polyomavirus is in about 80%. Outcome is better with virus, RB protein, and CD8 T cells, and worse with p63, vascular invasion, or immunosuppression. Sentinel nodes are positive in about 25%, versus 12-19% in melanoma, and 3-year mortality approaches 33%. Cure is about 90% when local, survival about 52% with nodes, and about 10% with distant disease. Early tumors are excised and sentinel-node staged. Radiation often follows and may allow a margin under the traditional 2 cm, except near eyelids and hands. A positive sentinel node is radiated or observed rather than routinely dissected. Metastatic disease gets immunotherapy, not platinum first. Avelumab responses were 33%, most of them durable. Pembrolizumab responses exceed 50%. A virus-antibody titer that falls after treatment can monitor relapse. The remaining 1-2% of nonmelanoma cancers include adnexal tumors and soft-tissue sarcomas. Cutaneous lymphoma can mimic eczema. Extramammary Paget disease is a moist red groin or axillary patch in older adults. Localized 5-year disease-specific survival is about 95%, but subclinical spread makes Mohs the most reliable excision, as it is for dermatofibrosarcoma. Kaposi sarcoma is driven by HHV-8, and its incidence fell about tenfold with effective antiretroviral therapy.",
+        "points": [
+          "Merkel cell carcinoma does not secrete measurable hormones, unlike small-cell lung cancer.",
+          "Synaptophysin and chromogranin support the diagnosis.",
+          "Radiation or topical imiquimod is considered when Paget disease is too extensive to excise.",
+          "Advanced age and extensive Paget disease worsen prognosis.",
+          "Field therapy and lower immunosuppression are the practical prevention tools once many keratinocyte cancers have already appeared."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "How the common skin cancers differ",
+        "caption": "Use the growth pattern and the driver, not only the color, before choosing surgery or a drug.",
+        "columns": [
+          "Cancer",
+          "Usual look",
+          "Spread",
+          "Drug when surgery fails"
+        ],
+        "rows": [
+          [
+            "Melanoma",
+            "Changing or ugly-duckling pigmented lesion. Nodular, spreading, lentigo, acral, or amelanotic forms occur.",
+            "Causes most skin-cancer deaths. Brain, liver, and bone are ominous sites.",
+            "PD-1 blockade first for most patients, including many with BRAF V600. Add MEK inhibition if a BRAF inhibitor is used."
+          ],
+          [
+            "Basal cell",
+            "Pearly nodule, pink plaque, or scar-like morpheaform patch, often with telangiectasia.",
+            "Metastasis about 0.1% if immunity is intact. Local recurrence and new tumors are the real problem.",
+            "Vismodegib or sonidegib, then cemiplimab if the hedgehog inhibitor fails."
+          ],
+          [
+            "Cutaneous squamous",
+            "Ulcer, rough plaque, or keratoacanthoma on sun-damaged skin. Lip, ear, scar, and mucosa are higher risk.",
+            "Metastasis in roughly 0.3-5.2%, higher after recurrence or on the lip or ear.",
+            "Cemiplimab. Neoadjuvant therapy can clear more than half of very high-risk tumors."
+          ],
+          [
+            "Merkel cell",
+            "Fast nontender flesh-colored, red, or blue nodule in an older or immunosuppressed person.",
+            "Sentinel node positive in about a quarter. Distant disease survives in about 10%.",
+            "Avelumab or pembrolizumab. Platinum chemotherapy is no longer first."
+          ]
+        ]
+      },
+      {
+        "title": "Melanoma margins and when to map a sentinel node",
+        "caption": "Margin width follows thickness. Node mapping follows the chance the basin is involved.",
+        "columns": [
+          "Primary tumor",
+          "Radial margin",
+          "Sentinel-node decision"
+        ],
+        "rows": [
+          [
+            "Melanoma in situ",
+            "0.5-1 cm",
+            "Not used"
+          ],
+          [
+            "Up to 1 mm, no ulceration or other high-risk feature",
+            "1 cm",
+            "Usually omit if 0.75 mm or thinner. Discuss 0.75-1 mm."
+          ],
+          [
+            "Up to 1 mm with ulceration",
+            "1 cm",
+            "Recommended. This is T1b."
+          ],
+          [
+            "Greater than 1 mm through 2 mm",
+            "1-2 cm",
+            "Recommended"
+          ],
+          [
+            "Thicker than 2 mm",
+            "2 cm",
+            "Recommended. Take fascia if the tumor is T4."
+          ]
+        ]
+      },
+      {
+        "title": "Melanoma survival by stage group",
+        "caption": "Use these chapter estimates to frame adjuvant therapy, not as a promise to an individual patient.",
+        "columns": [
+          "Stage",
+          "Sketch",
+          "Survival estimate"
+        ],
+        "rows": [
+          [
+            "0",
+            "In situ",
+            "Over 99% at 10 years"
+          ],
+          [
+            "IA to IB",
+            "Thin, node negative",
+            "About 98% then 94% at 10 years"
+          ],
+          [
+            "IIA to IIC",
+            "Thicker, still node negative",
+            "About 88%, 81-83%, then 75% at 10 years"
+          ],
+          [
+            "IIIA to IIID",
+            "Regional nodes or satellites",
+            "About 71-88% down to 24-30% at 10 years"
+          ],
+          [
+            "IV M1a to M1b",
+            "Skin, nodes, or lung",
+            "About 50%, and 35-50%, at 5 years"
+          ],
+          [
+            "IV M1c to M1d",
+            "Other viscera, or brain",
+            "About 25%, and under 5%, at 5 years"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Freezing or superficially shaving a changing mole so that Breslow thickness can never be measured.",
+      "Skipping sentinel biopsy for an ulcerated thin melanoma, or doing a completion dissection that will not improve survival.",
+      "Starting a BRAF inhibitor alone and missing the squamous skin cancers that MEK inhibition largely prevents.",
+      "Giving targeted therapy first to every BRAF-mutant metastasis when the sequence trial favored immunotherapy first.",
+      "Using tebentafusp for ordinary cutaneous melanoma, or expecting checkpoint drugs to work as well in uveal, acral, and mucosal disease.",
+      "Treating a keratoacanthoma as harmless, or a morpheaform basal cell carcinoma as a small scar.",
+      "Ordering surveillance scans forever in an asymptomatic survivor who has been disease free for 5 years."
+    ],
+    "questions": [
+      {
+        "q": "A melanoma is 0.9 mm thick and ulcerated. The nodes are clinically negative. What does the chapter support regarding a sentinel-node biopsy?",
+        "choices": [
+          "No biopsy, because every melanoma under 1 mm is observed",
+          "Recommend biopsy, because ulceration makes this a T1b tumor with a high enough nodal risk",
+          "Biopsy only if a BRAF mutation is present",
+          "Proceed directly to a complete regional dissection"
+        ],
+        "answer": 1,
+        "why": "Sentinel biopsy is recommended when nodal risk is at least 10%, which includes tumors thicker than 1 mm and ulcerated T1b melanomas. A nonulcerated tumor of 0.75 mm or less, without other high-risk features, is usually treated with excision alone. Thickness of 0.75-1 mm without ulceration is a discussion, not an automatic no. Completion dissection is no longer routine even after a positive sentinel node, because it does not improve overall survival."
+      },
+      {
+        "q": "A fit patient has symptomatic metastatic cutaneous melanoma with a BRAF V600E mutation and no autoimmune disease. Which initial strategy matches the randomized sequence comparison?",
+        "choices": [
+          "Dabrafenib plus trametinib first, and checkpoint blockade only at progression",
+          "Combined checkpoint immunotherapy first, with BRAF and MEK inhibition reserved for progression",
+          "Dacarbazine for three cycles before any antibody",
+          "Tebentafusp, regardless of HLA type"
+        ],
+        "answer": 1,
+        "why": "The sequence trial in advanced BRAF-mutant melanoma found better overall survival at 2 years when CTLA-4 plus PD-1 blockade preceded BRAF/MEK inhibition, rather than the reverse. Toxicities were similar. BRAF wild-type disease also starts with immunotherapy. Tebentafusp is for metastatic uveal melanoma in HLA-A*02:01 patients, not for unselected cutaneous disease. Dacarbazine does not improve survival."
+      },
+      {
+        "q": "A kidney transplant recipient has had several skin cancers. Which statement about risk is accurate?",
+        "choices": [
+          "Squamous cell carcinoma risk rises far more than basal cell carcinoma risk",
+          "Basal cell carcinoma increases about 65-fold and squamous carcinoma does not",
+          "Immunosuppression protects against keratinocyte cancer",
+          "Only melanoma is increased after transplantation"
+        ],
+        "answer": 0,
+        "why": "Chronic transplant immunosuppression is associated with about a 65-fold increase in squamous cell carcinoma and about a 10-fold increase in basal cell carcinoma. Those squamous tumors recur, metastasize, and kill more often than squamous cancers in immunocompetent skin. Risk scales with the intensity and duration of immunosuppression and with sun exposure before and after the transplant. The practical response is lower immunosuppression when possible, strict photoprotection, and early biopsy of odd lesions."
+      },
+      {
+        "q": "A 74-year-old man has a 1.5 cm rapidly growing, nontender nodule on the forehead. Biopsy shows Merkel cell carcinoma and the nodes feel normal. What is an appropriate initial plan?",
+        "choices": [
+          "Wide excision, sentinel-node staging, and consideration of adjuvant radiation, with a baseline polyomavirus antibody titer",
+          "Platinum chemotherapy before any surgery",
+          "Vismodegib as the first treatment",
+          "Observation, because Merkel cell carcinoma rarely leaves the skin"
+        ],
+        "answer": 0,
+        "why": "Early Merkel cell carcinoma is excised and staged with a sentinel node. Radiation is often added and may allow a margin under 2 cm except near eyelids and hands. A positive node is usually radiated or observed, not routinely dissected. Immunotherapy, not platinum, is used once disease is metastatic. Vismodegib is a hedgehog inhibitor for basal cell carcinoma. A falling virus-antibody titer can later mark relapse."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "080",
+      "082"
+    ]
+  },
+  {
+    "id": "082",
+    "number": 82,
+    "title": "Head and Neck Cancer",
+    "section": "neoplastic",
+    "author": "Everett E. Vokes",
+    "minutes": 20,
+    "lede": "Most head and neck carcinomas are mucosal squamous cancers driven by tobacco and alcohol or, in the oropharynx, by HPV. Site and nodal stage decide whether surgery, radiation, or both can still cure.",
+    "bedside": "A 52-year-old man who has never smoked notices a firm left neck node and a mild sore throat that three weeks of antibiotics did not touch. He has no hoarseness. Examination shows a subtle tonsil asymmetry and no skin primary. The node is high in the neck, not supraclavicular. Fine-needle aspiration shows squamous carcinoma. The next step is not more antibiotics and not a neck dissection alone. He needs HPV testing, imaging, and panendoscopy with biopsies of the tonsil, tongue base, nasopharynx, and pyriform sinus, because a small HPV-related primary often hides while the node declares itself.",
+    "anchors": [
+      "About 66,920 US cases and 15,400 deaths were estimated for 2023. Worldwide incidence exceeds half a million a year.",
+      "HPV causes more than half of oropharyngeal cancers in the United States. HPV-16 is the dominant type.",
+      "Tobacco and alcohol are synergistic. Smokeless tobacco is a cause of oral cancer.",
+      "Overt distant metastases are present in fewer than 10% at diagnosis.",
+      "Nearly one-third have localized disease, with 5-year survival of 60-90%. More than half present with regional disease.",
+      "Adding concomitant chemotherapy improves 5-year survival by about 8% over radiation alone.",
+      "About half of treated patients develop hypothyroidism.",
+      "Single-agent EGFR antibodies or kinase inhibitors help only about 10-15% of patients."
+    ],
+    "ideas": [
+      {
+        "term": "Field cancerization",
+        "gloss": "The whole upper aerodigestive mucosa shares the tobacco and alcohol exposure, so a second primary in the head and neck, lung, or esophagus can be more lethal than recurrence of the first tumor."
+      },
+      {
+        "term": "Unknown primary",
+        "gloss": "A squamous node high in the neck with no visible mass is still usually a mucosal head and neck cancer, often a small HPV-related tonsil or tongue-base tumor."
+      },
+      {
+        "term": "Concomitant chemoradiation",
+        "gloss": "Chemotherapy given during radiotherapy sensitizes locoregional tumor. It is the best-supported combined approach and the usual organ-preserving strategy for advanced larynx cancer."
+      },
+      {
+        "term": "PD-L1 score",
+        "gloss": "Expression on tumor cells sorts recurrent disease. A score above 20% supports pembrolizumab alone. Lower expression benefits more from adding platinum and fluorouracil."
+      },
+      {
+        "term": "Perineural adenoid cystic carcinoma",
+        "gloss": "This salivary cancer recurs along nerves and can metastasize 10-20 years later, so a long disease-free interval is not the same as cure."
+      }
+    ],
+    "path": [
+      {
+        "id": "causes",
+        "kicker": "Causes",
+        "title": "Tobacco, HPV, and EBV make different diseases",
+        "body": "These carcinomas arise on mucosa and are usually squamous, involving the sinuses, oral cavity, nasopharynx, oropharynx, hypopharynx, or larynx. Salivary cancers are biologically separate. In 2023 the United States expected about 66,920 oral, pharyngeal, and laryngeal cases, about 6% of adult cancers, and 15,400 deaths. Worldwide there are more than half a million cases a year. Western tumors favor the mouth, oropharynx, and larynx, and oropharyngeal cancer is rising. Nasopharyngeal cancer is endemic in East Asia and parts of the Mediterranean and is linked to Epstein-Barr virus, salted fish, and indoor pollution. Antibody titers can screen high-risk people. Tobacco and alcohol are synergistic. Smokeless tobacco causes oral cancer. Nickel, textile fibers, and wood dust are occupational risks. HPV causes more than half of US oropharyngeal cancers, and HPV-16 dominates. Patients are younger and do better if they do not smoke. The nine-valent vaccine may prevent later cases, but latency delays any fall in incidence for decades. Sparse fruit and vegetables raise risk. Retinoid supplements do not prevent these cancers and may harm continuing smokers. HPV-negative tumors commonly mutate p53 and alter Notch or the cell cycle. HPV itself shuts off p53 and RB. HRAS is mutated in 4-8% of recurrent disease. EGFR overexpression marks a worse outlook, but those drugs help only about 10-15% of patients as single agents.",
+        "points": [
+          "Most parotid tumors are benign. About half of submandibular and sublingual tumors, and most minor salivary tumors, are malignant.",
+          "Mucoepidermoid carcinoma, adenoid cystic carcinoma, and adenocarcinoma are the main salivary malignancies.",
+          "Nasopharyngeal undifferentiated carcinoma, or lymphoepithelioma, is rich in lymphocytes and linked to EBV.",
+          "HPV-positive tumors more often alter PI3K and occasionally KRAS, even though the overall mutation rate resembles carcinogen-driven disease.",
+          "A treated early tobacco-related cancer may kill through a second primary in the head and neck, lung, or esophagus rather than through local relapse.",
+          "Poorly differentiated squamous cancers have a worse prognosis than well-differentiated tumors."
+        ]
+      },
+      {
+        "id": "presentation",
+        "kicker": "Recognition",
+        "title": "Symptoms, the hidden primary, and stage",
+        "body": "Tobacco-related cancers usually appear after 60. HPV-related cancers appear in the forties or fifties, and EBV-related nasopharyngeal cancer can occur in adolescence. Men are affected more often. Symptoms beyond 2-4 weeks need a specialist examination. Nasopharyngeal cancer starts quietly, then causes unilateral serous otitis, nasal blockage, or epistaxis, and later cranial-nerve loss at the skull base. Oral cancers are nonhealing ulcers, denture changes, or painful masses. Oropharyngeal disease causes sore throat or ear pain and, when HPV-related, often presents as a neck node. Persistent hoarseness is laryngeal cancer until laryngoscopy says otherwise. Do not simply refill an antibiotic. A high squamous neck node with no visible primary is still probably mucosal. Tonsillectomy and tongue-base biopsies often find a tiny HPV tumor. A supraclavicular node may arise in the chest or abdomen. Biopsy leukoplakia and erythroplakia. CT or MRI maps the primary. Node-positive patients need chest and upper-abdominal imaging, which also screens heavy smokers for a second lung cancer. PET looks for distant disease. Endoscopy under anesthesia with laryngoscopy, esophagoscopy, bronchoscopy, and directed biopsies is definitive staging. T category rises with size, and T4 means invasion of bone, muscle, or tongue root. Overt metastases are present in fewer than 10%. HPV-related oropharyngeal cancer has its own eighth-edition system, so advanced nodal disease can still be an early overall stage.",
+        "points": [
+          "The illustrated oral-cavity pattern uses 2 cm and 4 cm, with depth of invasion of 5 mm and 10 mm.",
+          "A single ipsilateral node up to 3 cm is N1. Nodes are also split at 6 cm. N3 is a node larger than 6 cm or overt extranodal extension.",
+          "T4b in the figure reaches skull base, pterygoid plates, or the carotid artery.",
+          "For a squamous unknown primary, sample the nasopharynx, tonsil, tongue base, and pyriform sinus.",
+          "Fine-needle aspiration is appropriate. Excise a solitary node if aspiration will not answer the question."
+        ]
+      },
+      {
+        "id": "curative",
+        "kicker": "Curative treatment",
+        "title": "One modality early, both modalities late",
+        "body": "Nearly one-third of patients have T1 or T2 tumors without nodes or metastases. Surgery or radiation can cure them, and 5-year survival is 60-90%. Most recurrences are local and come within 2 years. Radiate many laryngeal cancers to save the voice. Operate small oral-cavity cancers to avoid dry mouth, dental decay, and osteoradionecrosis, and add a staging neck dissection. More than half present with a large primary or positive nodes and need combined treatment. Concomitant chemotherapy and radiation has the best evidence. Five-year survival exceeds 50% in many series, partly from HPV-related tumors. Test every oropharyngeal cancer for HPV. Use concomitant therapy for unresectable disease, for laryngeal preservation, and after resection when margins or nodes are adverse. Induction docetaxel, cisplatin, and fluorouracil for three cycles shrinks most tumors and clears up to half. Weekly cisplatin during 6-7 weeks of radiation causes grade 3 or 4 mucositis in 70-80% and, in meta-analysis, adds about 8% absolute 5-year survival. It also improves larynx preservation. Advanced nasopharyngeal cancer now gets chemotherapy before concomitant chemoradiation, with 5-year survival above 80% in one Southeast Asian study. After surgery, chemoradiation beats radiation alone for extracapsular spread, multiple nodes, or a positive margin. Cetuximab with radiation is for patients who cannot take cisplatin. Adding it to full chemoradiation does not help. Replacing cisplatin with cetuximab worsened survival.",
+        "points": [
+          "Three cycles of induction docetaxel, cisplatin, and fluorouracil preserve the larynx and hypopharynx better than radiation alone.",
+          "Recurrence after concomitant treatment is still usually locoregional, which is why radiation sensitization is the goal.",
+          "HPV-related tumors also do well with cisplatin-based chemoradiation. Checkpoint inhibitors have not yet improved that curative setting.",
+          "De-escalation trials are trying lower radiation doses and robotic resection of the tonsil or tongue base.",
+          "Guidelines for HPV-positive disease are still the same as for carcinogen-related disease.",
+          "Many patients with several involved nodes still need postoperative chemoradiation even after robotic surgery, which cancels the hoped-for de-escalation."
+        ]
+      },
+      {
+        "id": "metastatic",
+        "kicker": "When cure is unlikely",
+        "title": "PD-L1 now sorts palliative systemic therapy",
+        "body": "Five to 10% of patients already have metastases, and 30-50% of those with locoregional disease later recur, often outside the neck. Treatment is palliative except in rare cases. Radiation can still control pain. The older first-line regimen was cisplatin, fluorouracil, and cetuximab, called EXTREME. PD-1 blockade changed the sequence. Nivolumab improved 1-year survival versus chemotherapy in previously treated recurrent or metastatic disease, with less severe toxicity, and some responses lasted long enough to push survival well past the old median of under a year. Pembrolizumab did likewise. In the first-line comparison, pembrolizumab alone and pembrolizumab plus cisplatin and fluorouracil both beat chemotherapy that included cetuximab. Benefit tracked PD-L1. A score above 20%, meaning expression on more than 20% of tumor cells, brought a marked gain from pembrolizumab alone. Lower expression still favored pembrolizumab, but adding chemotherapy mattered more. Current practice is immunotherapy alone when PD-L1 is high and the burden is limited, and chemoimmunotherapy when PD-L1 is low. Tumors with no PD-L1 expression may still receive EXTREME. After progression, single-agent or combination chemotherapy remains. EGFR antibodies and kinase inhibitors such as erlotinib or gefitinib have about 10% single-agent activity. The kinase inhibitors mainly cause rash and diarrhea. Tipifarnib can shrink HRAS-driven tumors. Until trials confirm a lower dose, do not withhold cisplatin-based treatment just because the tumor is HPV positive.",
+        "points": [
+          "Patients who progress after first-line immunotherapy can still receive chemotherapy.",
+          "Cetuximab during radiation, without chemotherapy, remains an option only when cisplatin cannot be given.",
+          "A limited tumor burden plus high PD-L1 is the setting for pembrolizumab monotherapy.",
+          "Historical median survival of recurrent disease was under a year. Long immunotherapy responses changed that tail."
+        ]
+      },
+      {
+        "id": "aftermath",
+        "kicker": "Aftermath",
+        "title": "Toxicity and salivary cancers",
+        "body": "Acute radiation injury is mucositis and dysphagia. Later come dry mouth, lost taste, a stiff tongue, neck fibrosis, and second cancers. Chemotherapy adds marrow suppression, nausea, mucositis, and, with cisplatin, kidney injury. The mucosal injury causes malnutrition. Address teeth before treatment starts, and place a feeding tube when hydration cannot be maintained. About half of patients become hypothyroid, so check thyroid function. Surgery can be limited, or replaced, by chemoradiation, but that trades a scar for these late effects. Salivary tumors are managed differently. Benign masses are excised. Invasive cancers receive surgery and radiation and can recur in the region. Adenoid cystic carcinoma creeps along nerves. Distant metastases may wait 10-20 years. Once metastatic, treatment is palliative, usually doxorubicin, a platinum, or both, sometimes with a taxane. No specific environmental cause is known. Genomic studies are the hope for better drugs. Rarely, prior radiotherapy for a mucosal cancer produces a sarcoma in the field. Heavy smokers who have already had a head and neck cancer should be considered for CT screening of the lung, because a second primary there is part of the same carcinogen field and is not usually caused by the original treatment.",
+        "points": [
+          "Hypothyroidism is common enough that thyroid tests belong in routine follow-up.",
+          "Xerostomia, osteoradionecrosis, and dental decay are why small oral-cavity cancers are often operated rather than irradiated.",
+          "Voice preservation is why many laryngeal cancers are irradiated rather than removed.",
+          "Salivary cancers are histologically diverse. Do not apply a mucosal squamous regimen by habit."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Which head and neck presentation gets which treatment",
+        "caption": "Choose the row by stage and site, then adjust for HPV testing and surgical margins.",
+        "columns": [
+          "Situation",
+          "Usual treatment",
+          "What changes it"
+        ],
+        "rows": [
+          [
+            "T1-T2, no nodes",
+            "Surgery or radiation alone, with curative intent",
+            "Radiate many laryngeal cancers to save voice. Operate small oral-cavity cancers to protect saliva, teeth, and bone. Add a staging neck dissection."
+          ],
+          [
+            "Large primary or positive neck",
+            "Concomitant cisplatin and radiation",
+            "Induction docetaxel, cisplatin, and fluorouracil can preserve the larynx or hypopharynx. After surgery, chemoradiation for extracapsular spread, many nodes, or a positive margin."
+          ],
+          [
+            "Advanced nasopharynx",
+            "Chemotherapy, then concomitant chemoradiation",
+            "Often EBV-related. Cranial neuropathies mean skull-base invasion. A Southeast Asian study reported 5-year survival above 80%."
+          ],
+          [
+            "HPV-positive oropharynx",
+            "The same guideline treatment used for carcinogen-related disease",
+            "Prognosis is better and staging is separate. Lower-dose and robotic strategies are still trials."
+          ],
+          [
+            "Recurrent or metastatic",
+            "PD-L1 decides pembrolizumab alone versus pembrolizumab plus platinum and fluorouracil",
+            "No PD-L1 expression may still justify cetuximab, cisplatin, and fluorouracil. Nivolumab improved 1-year survival after prior therapy."
+          ],
+          [
+            "Salivary malignancy",
+            "Excise benign tumors. Operate and radiate invasive ones.",
+            "Adenoid cystic carcinoma tracks nerves and can metastasize a decade or two later. Metastatic care is palliative chemotherapy."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Refilling antibiotics for hoarseness or a sore throat that has already lasted a month.",
+      "Dissecting a neck node and never looking for an HPV-related tonsil or tongue-base primary.",
+      "Replacing cisplatin with cetuximab during curative radiation because the side-effect list looks kinder.",
+      "Adding cetuximab to cisplatin-based chemoradiation out of a belief that more EGFR blockade must help.",
+      "Offering a lower radiation dose for HPV disease before a trial has proved it safe.",
+      "Forgetting thyroid tests, dental care, and lung-cancer screening after a tobacco-related cure.",
+      "Treating adenoid cystic carcinoma like a routine squamous cancer and discharging the patient after a short follow-up."
+    ],
+    "questions": [
+      {
+        "q": "A 63-year-old smoker has been hoarse for five weeks. A course of antibiotics did not help. The neck has no obvious mass. What is the appropriate next step?",
+        "choices": [
+          "A second antibiotic for another month",
+          "Referral for laryngoscopy, because persistent hoarseness can be early laryngeal cancer",
+          "Start weekly cisplatin before any biopsy",
+          "Chest CT only, with no look at the larynx"
+        ],
+        "answer": 1,
+        "why": "Hoarseness can be the first symptom of laryngeal cancer, and symptoms that persist beyond 2-4 weeks need a specialist examination rather than another antibiotic. Indirect laryngoscopy or imaging should not wait for a huge node. Systemic therapy has no role before a tissue diagnosis and stage. The chest is relevant in heavy smokers, but it does not replace inspection of the larynx."
+      },
+      {
+        "q": "An oral-cavity squamous cancer is resected. Pathology shows a positive mucosal margin and extracapsular spread in a node. Which adjuvant plan is supported?",
+        "choices": [
+          "Observation, because the tumor was removed",
+          "Radiation alone is enough for these features",
+          "Postoperative concomitant chemoradiation rather than radiation alone",
+          "Cetuximab must be added to chemoradiation"
+        ],
+        "answer": 2,
+        "why": "Extracapsular spread, involvement of multiple nodes, and a positive margin are the postoperative features for which concomitant chemoradiation improves outcome over radiation alone. Observation is not appropriate. Cetuximab can be added to radiation when a patient cannot tolerate cisplatin, but adding it on top of standard chemoradiation failed to improve survival and is not recommended. Substituting cetuximab for cisplatin has produced inferior survival."
+      },
+      {
+        "q": "A patient with recurrent oropharyngeal cancer has PD-L1 expressed on more than 20% of tumor cells and a modest burden of disease. He has not had systemic therapy for metastases. Which first-line choice fits current practice in the chapter?",
+        "choices": [
+          "Pembrolizumab alone",
+          "EXTREME chemotherapy is the only acceptable first treatment",
+          "Tipifarnib for every histology",
+          "The nine-valent HPV vaccine as primary treatment"
+        ],
+        "answer": 0,
+        "why": "Pembrolizumab alone improved survival most clearly when the PD-L1 score was above 20%. Limited tumor burden further supports immunotherapy without chemotherapy. Lower PD-L1 expression gains more from adding platinum and fluorouracil. Absent PD-L1 expression may still be treated with the older cetuximab, cisplatin, and fluorouracil regimen. Tipifarnib is for HRAS-mutant disease, not for unselected tumors. Vaccination is preventive and will not treat an established cancer."
+      },
+      {
+        "q": "A nonsmoker with HPV-positive oropharyngeal cancer and several involved nodes asks to skip chemotherapy and most of the radiation because the virus means a good prognosis. What should you say?",
+        "choices": [
+          "Guidelines already use a much lower radiation dose than for smokers",
+          "Prognosis is better, but current guidelines match carcinogen-related disease, and multi-node disease often still needs postoperative chemoradiation",
+          "Cetuximab should replace cisplatin because survival is higher",
+          "EBV antibody titers should set the HPV radiation dose"
+        ],
+        "answer": 1,
+        "why": "HPV-related oropharyngeal cancer has a better outlook and its own staging system, in which heavy nodal disease can still be an early stage. De-escalation and robotic resection are under study specifically to reduce fibrosis, swallowing trouble, and osteoradionecrosis. They are not yet the guideline. Patients with multiple nodes often still need postoperative chemoradiation. Replacing cisplatin with cetuximab worsened survival. EBV serology belongs to nasopharyngeal cancer, not to HPV oropharynx cancer."
+      }
+    ],
+    "diagrams": [
+      "tnm"
+    ],
+    "seeAlso": [
+      "080",
+      "081"
+    ]
+  }
+]

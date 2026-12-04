@@ -1,0 +1,455 @@
+[
+  {
+    "id": "078",
+    "number": 78,
+    "title": "Principles of Cancer Treatment",
+    "section": "neoplastic",
+    "author": "Edward A. Sausville, Dan L. Longo",
+    "minutes": 48,
+    "lede": "Treatment is chosen by whether cure is still realistic, then matched to local control, systemic therapy, or both, while planning for a narrow therapeutic index.",
+    "bedside": "A 62-year-old man with a new colon cancer asks why surgery, radiation, and drug therapy are being discussed as one plan. Imaging shows a resectable primary and two right-lobe liver lesions, with no extrahepatic disease. He still works and walked onto the ward. The useful question is not which specialty owns him, but whether the goal is cure. A limited liver burden is not the same problem as widespread metastases, and a fit performance status changes how much toxicity is acceptable. The resident has to say that aloud before anyone orders a drug.",
+    "anchors": [
+      "Surgery cures at least 40% of people with cancer; an R0 resection leaves no tumor at the margin.",
+      "A solid tumor is usually detectable near 10^9 cells (about 1 cm3) and lethal near 10^12 cells (about 1 kg).",
+      "At a diagnostic burden of 1–5 × 10^9 cells, many solid tumors have a growth fraction of only 1–4%.",
+      "Curative external-beam courses are often once daily, five days a week, in 150- to 200-cGy fractions; 1 Gy equals 100 cGy.",
+      "Second tumors in or beside a radiation field occur at about 1% per year from the second decade after treatment.",
+      "A RECIST partial response is a 30% fall in summed unidimensional target lesions; older criteria used a 50% fall in bidimensional area.",
+      "Only ECOG performance status 0–2 is generally accepted for noncurative systemic therapy.",
+      "Mismatch-repair deficiency or a tumor mutational burden of at least 10 mutations per megabase can justify checkpoint blockade regardless of organ.",
+      "Cumulative doxorubicin above 550 mg/m2 is linked to about a 10% risk of chronic cardiomyopathy; bleomycin lung injury rises beyond 300 units.",
+      "Without extra bleeding risk, platelets are usually transfused at 10,000/μL or lower; chemotherapy-related anemia is not routinely transfused until hemoglobin is below 80 g/L."
+    ],
+    "ideas": [
+      {
+        "term": "Therapeutic index",
+        "gloss": "The gap between a dose that helps and a dose that harms. Cytotoxics have a narrow gap because DNA and microtubules are shared by tumors and normal tissues."
+      },
+      {
+        "term": "Gompertzian growth",
+        "gloss": "Tumor growth fraction is highest while the mass is still undetectable and slows as the burden rises. The fastest growth rate occurs near 37% of maximum size."
+      },
+      {
+        "term": "R0, R1, and R2",
+        "gloss": "R0 means a complete excision with a negative margin. R1 leaves microscopic tumor and R2 leaves visible tumor at the margin."
+      },
+      {
+        "term": "Adjuvant versus neoadjuvant",
+        "gloss": "Adjuvant systemic therapy follows removal of all evident disease and aims at micrometastases. Neoadjuvant therapy is given before local treatment to improve both local and distant results."
+      },
+      {
+        "term": "Synthetic lethality",
+        "gloss": "A drug becomes lethal only because the tumor already lacks a backup pathway. PARP inhibition in homologous-recombination failure, and kinase blockade in an addicted oncogene, are the chapter’s examples."
+      },
+      {
+        "term": "Oncogene addiction",
+        "gloss": "A tumor may depend on one mutated kinase for survival. Inhibiting that kinase can collapse the clone even when normal cells also express a related protein."
+      },
+      {
+        "term": "RECIST response",
+        "gloss": "Current solid-tumor criteria treat a 30% decrease in summed unidimensional target lesions as a partial response. Immunotherapy may inflate a lesion with inflammation before it shrinks, so clinical stability still matters."
+      },
+      {
+        "term": "Tumor mutational burden",
+        "gloss": "More mutations create more proteins the immune system can see as foreign. A burden of at least 10 mutations per megabase, or defective mismatch repair, supports tissue-agnostic checkpoint therapy."
+      }
+    ],
+    "path": [
+      {
+        "id": "diagnosis",
+        "kicker": "Diagnosis",
+        "title": "Prove the cancer, then profile it",
+        "body": "Cancer belongs in the differential of persistent complaints, not only of a lump. Leukemia often presents as marrow replacement, with dyspnea from anemia and no discrete mass. A lung primary may start as cough, biliary obstruction as jaundice, and a glioma as a neurologic deficit. Bleeding can arise from a hollow viscus or from low platelets or disordered clotting. A paraneoplastic syndrome is a clue when the tumor secretes an active product. Examination, radiographs, magnetic resonance, ultrasound, and endoscopy locate the lesion, but proof is almost always tissue. Excision of the whole mass with a rim of normal tissue is preferred. An incisional wedge should cross most of the diameter, because a small bite misses the diagnosis and cutting into tumor can seed it. Core biopsy yields less tissue yet can plan treatment. A positive fine-needle aspirate may start systemic therapy; a negative aspirate does not clear the patient. Rarely, as with a likely brainstem glioma, imaging alone is accepted because biopsy would injure. Typical imaging plus alpha-fetoprotein or prostate-specific antigen sometimes suffices in hepatocellular or prostate cancer. Use the same specimen for the studies that choose drugs. Sequencing every expressed gene has not itself been shown to improve survival.",
+        "points": [
+          "A negative fine-needle aspirate is not evidence that the mass is benign.",
+          "Prefer excision with a normal-tissue margin; if impossible, sample across most of the mass.",
+          "Mutational burden, microsatellite instability, and homologous-recombination status are considered across solid tumors.",
+          "Site-specific studies include hormone receptors and HER2 in breast cancer, EGFR and fusions in nonsquamous lung cancer, and KRAS plus BRAF in metastatic colorectal cancer.",
+          "Leukemia workups add cytogenetics, flow cytometry, and treatment-defining lesions such as BCR-ABL, t(15;17), inversion 16, and t(8;21)."
+        ]
+      },
+      {
+        "id": "stage-goal",
+        "kicker": "Staging",
+        "title": "Extent sets the goal",
+        "body": "Defining extent decides whether the first treatment is local, combined, or systemic. Clinical stage uses imaging. Pathologic stage requires tumor in a sampled node or metastasis. T records size or invasion, N the involved node groups, and M distant or nonresectable local spread. Those elements collapse into stages with similar survival after stage-matched treatment. Stage I is generally a small T1 tumor, N0 or N1, and M0, and local therapy is usually curative. Stage IV has distant spread or unresectable visceral invasion and is treated with palliative intent unless chemotherapy or immunotherapy is exceptionally active. TNM does not fit leukemia, because marrow disease is never localized, or primary brain tumors, where histology and how much can be resected drive prognosis. Node sampling matters in breast cancer, melanoma, lung, head and neck, colon, and other abdominal primaries. Growth is Gompertzian. The dividing fraction peaks before the tumor is visible and is only about 1–4% at the usual diagnostic burden of 1–5 × 10^9 cells. Fastest growth is near 37% of maximum size. Detection is around 10^9 cells, about 1 cm3, and a lethal burden is around 10^12 cells, about 1 kg. When cure is realistic, severe toxicity may be accepted. When the goal is palliation, minimizing harm becomes part of the prescription.",
+        "points": [
+          "Stage I disease is the usual setting for curative local treatment.",
+          "Stage IV disease is palliative unless the histology is highly sensitive to systemic therapy.",
+          "Do not force TNM onto leukemia or primary central nervous system tumors.",
+          "Most of a solid tumor’s rapid growth happens before it can be imaged.",
+          "Cure and palliation are different contracts with the patient about acceptable toxicity."
+        ]
+      },
+      {
+        "id": "surgery",
+        "kicker": "Surgery",
+        "title": "The oldest curative tool",
+        "body": "Surgery remains the most effective cancer treatment and cures at least 40% of patients, yet many solid tumors cannot be cleared. A curative operation seeks an R0 resection: the mass removed with a margin of normal tissue, the width set by tumor and anatomy. R1 and R2 mean microscopic and gross tumor at the margin and may justify reoperation when a better margin is feasible and useful. Draining nodes add prognosis and, at some sites, survival. A sentinel node, the first to take up dye or isotope, can spare the lymphedema and lymphangiosarcoma of a full regional dissection. Adjuvant therapy has shrunk operations. Breast conservation with radiation matches modified radical mastectomy, and limb-sparing surgery with radiation and chemotherapy has replaced amputation for most childhood rhabdomyosarcoma and osteosarcoma. Limited resection also preserves larynx and bladder. In bulky testicular cancer and stage III breast cancer, drugs, radiation, or both may precede removal of residual mass. Some metastases are still curable: limited osteosarcoma lung lesions, and colon cancer with fewer than five liver metastases in one lobe and no disease outside the liver. In that selected group, lobectomy has produced long-term disease-free survival in about 25%. Oophorectomy or orchiectomy can remove the hormonal drive. Surgery also places lines, controls effusions, bypasses obstruction, decompresses cord, and removes organs to prevent cancer in inherited syndromes.",
+        "points": [
+          "R0 is the curative margin; R1 is microscopic residue and R2 is visible residue.",
+          "Sentinel-node biopsy seeks staging information without a complete regional dissection.",
+          "Neoadjuvant therapy is drugs or radiation given before the definitive local operation.",
+          "Fewer than five unilobar liver metastases and no extrahepatic disease is the colon-cancer setting linked to about 25% long-term disease-free survival after lobectomy.",
+          "Laparoscopic removal is used for some abdominal and pelvic primaries, but its role in uterine and cervical cancer is controversial.",
+          "Choose a center that does a high volume of the operation being planned."
+        ]
+      },
+      {
+        "id": "radiation",
+        "kicker": "Radiation",
+        "title": "Dose, fractions, and beam",
+        "body": "Therapeutic radiation is ionizing. It breaks DNA and splits water into radicals that injure membranes, proteins, and organelles. Oxygen augments the damage, so hypoxic cells resist it. Dose is energy absorbed by tissue, not energy leaving the machine. One gray is 1 joule per kilogram and equals 100 centigray; the older rad equals 1 centigray. Effect depends on total dose, number of fractions, and overall time. A typical prescription is 4500 cGy to a target such as the mediastinum over 5 weeks in 180-cGy fractions. Most curative programs are once daily, 5 days a week, at 150–200 cGy, so more cells are caught as they enter division. Nondividing cells are harder to kill. Low-energy x-rays, 150–400 kV, scatter into adjacent tissue. Megavoltage beams above 1 MeV spare skin, spread energy more evenly, and deposit more dose in the target. Many beams converging on one volume, as in gamma-knife planning, raise tumor dose while sparing normal tissue. Teletherapy aims an external beam. Protons deposit energy over a narrow range. Electrons penetrate poorly and suit skin tumors. Brachytherapy places a sealed source in or beside the tumor. Systemic isotopes exploit biology: iodide in thyroid cancer, and samarium or radium at the bone-matrix interface of prostate metastases. Halogenated pyrimidines and cisplatin can sensitize squamous cancers of the head and neck, cervix, and rectum.",
+        "points": [
+          "Report dose as absorbed centigray or gray, with fraction size and overall time.",
+          "Fractionation exists to irradiate cells as they enter cycle, not only to spare normal tissue.",
+          "Hypoxia and a nondividing state both reduce radiation kill.",
+          "Megavoltage photons spare skin; electrons are for superficial tumors; protons have a tight deposition range.",
+          "Iodide isotopes treat thyroid cancer; samarium and radium palliate prostate-cancer bone metastases."
+        ]
+      },
+      {
+        "id": "radiation-harm",
+        "kicker": "Radiation",
+        "title": "Acute injury and late cost",
+        "body": "A local field can still cause fatigue, anorexia, nausea, and vomiting. The risk scales with irradiated volume, fractionation, field arrangement, and the person, because injured tissue releases cytokines that act at a distance. Bone is among the most resistant organs; in children the main bony harm is early fusion of the growth plate. Testis, ovary, and marrow are the most sensitive, and any marrow inside a therapeutic field is ablated. Heart, skeletal muscle, and nerve resist immediate injury, but their endothelium is the vulnerable part. Acute mucositis, skin erythema that can ulcerate, and marrow suppression often ease if treatment is paused. Chronic injury is more serious. Head and neck fields can abolish thyroid function, scar the lens or retina to the point of blindness, and stop saliva, after which teeth decay. Mediastinal radiation accelerates coronary disease and can cause constrictive pericarditis. Other late lesions include lung fibrosis, hollow-viscus stricture, spinal cord transection, and radiation cystitis or enteritis. A second hematologic or solid tumor in or next to the field appears at about 1% per year beginning in the second decade. That risk is a reason to keep the treated volume small, not a reason to withhold curative radiation when it is the best local therapy.",
+        "points": [
+          "Systemic symptoms after local radiation are real and related to treated volume.",
+          "Marrow in the field is erased; testis and ovary are similarly radiosensitive.",
+          "Late vascular injury explains heart disease, cord damage, stricture, and pericardial constriction.",
+          "Dry mouth after salivary injury is a dental emergency in slow motion.",
+          "Second cancers accrue at about 1% per year starting in the second decade after treatment."
+        ]
+      },
+      {
+        "id": "other-local",
+        "kicker": "Local therapy",
+        "title": "Ablation, light, and stents",
+        "body": "Not every local problem needs a large incision or a fractionated beam. Endoscopic stents reopen a blocked gut or bile duct and can palliate obstruction without claiming to cure the cancer. Radiofrequency ablation uses microwave, nonionizing energy to heat a defined volume. It is particularly useful for liver metastases that threaten biliary drainage. Cryosurgery freezes very early prostate or kidney lesions and can avoid the morbidity of resection. Some porphyrins and phthalocyanines concentrate in cancer cells. Laser light then generates free radicals and kills those cells. Photodynamic therapy is used for cancers of skin, ovary, lung, colon, rectum, and esophagus, and palliation of locally recurrent disease can last many months. Catheters can also deliver a drug, a biologic, or isotope-coated glass spheres into a single organ. In selected patients that regional approach has held truly localized disease for a long time. None of these tools stages the patient or treats occult metastases. They are chosen when the threat is anatomic and when the harm of a larger operation would be greater. If imaging shows disease beyond the treated volume, a systemic plan is still required. Coordination with the surgeon matters, because a biopsy track or an ablation zone can change a later curative resection.",
+        "points": [
+          "Stents palliate luminal obstruction; they do not replace staging or systemic therapy.",
+          "Radiofrequency ablation is a thermal tool, especially for liver lesions threatening bile ducts.",
+          "Cryotherapy can treat very early prostate or kidney lesions.",
+          "Photodynamic therapy needs both a photosensitizer taken up by tumor and laser light.",
+          "Regional infusion or isotope spheres are for disease confined to the treated territory."
+        ]
+      },
+      {
+        "id": "development",
+        "kicker": "Trials",
+        "title": "How a cancer drug earns a dose",
+        "body": "Practice now uses three families. Cytotoxics are usually small molecules, under about 1500 daltons, aimed at DNA or the mitotic spindle. Targeted agents hit a defined driver of the malignant state. Biologics are antibodies, cells, or viruses that need the tumor or the host immune system to participate. Cytotoxics have a narrow index because their targets also live in normal tissue. Targeted drugs can injure the same protein in healthy organs, and immunotherapies can attack host tissues. After animal activity, safety testing in two species sets the human start, usually one-sixth to one-tenth of the dose that caused easily reversible toxicity in the more sensitive species. Phase 1 escalates to a maximum tolerated dose just below dose-limiting toxicity, or to an optimal biologic concentration if toxicity never appears. Phase 2 tests a fixed schedule in one tumor type. Phase 3 asks whether survival or time to progression improves against a real control. A partial response once meant at least a 50% drop in bidimensional area. RECIST uses a 30% drop in summed unidimensional target lesions. Prose in the chapter calls progression growth above 25% from baseline or best response, or any new lesion; development plots also mark a 20% increase. Complete response means all tumor is gone. For immunotherapy, transient enlargement is allowed if the patient is clinically stable.",
+        "points": [
+          "Grade 1 toxicity needs no treatment; grade 2 needs symptom care; grade 3 is life-threatening if untreated; grade 4 is life-threatening; grade 5 is death.",
+          "A failed targeted drug either missed the target or hit a target the tumor does not depend on.",
+          "Some approvals are now tied to a molecular feature across organs, not to one primary site.",
+          "Useful drugs either kill cells and shrink tumor or push cells into differentiation or dormancy.",
+          "Waterfall, swimmer, and survival plots answer different questions: size change, time on treatment, and comparative outcome."
+        ]
+      },
+      {
+        "id": "chemo-uses",
+        "kicker": "Strategy",
+        "title": "Cure, adjuvant, or palliation",
+        "body": "Cytotoxic chemotherapy can still cure some disseminated cancers. The chapter’s list includes acute leukemias, Hodgkin lymphoma, selected other lymphomas, germ-cell tumors and gestational trophoblastic neoplasia, several pediatric solid tumors, small-cell lung cancer, and ovarian carcinoma. Chemotherapy combined with radiation, with or without surgery, may cure advanced squamous cancers of the head and neck and anus, and carcinomas of bladder, breast, cervix, esophagus, stage III non-small-cell lung, and small-cell lung. Adjuvant chemotherapy after all visible disease is gone targets micrometastases and has curative potential in breast, colorectal, osteosarcoma, and soft-tissue sarcoma. Rectal adjuvant treatment adds radiation. High-dose chemotherapy with autologous or matched allogeneic stem cells, or with a pharmacologic rescue, has curative potential in relapsed leukemias and lymphomas, chronic myeloid leukemia, and myeloma, at the cost of life-threatening toxicity. If cure is impossible, chemotherapy is justified only by better symptoms, longer progression-free survival, or longer overall survival. Advanced pancreas, biliary, thyroid, vulvar, prostate, melanoma, hepatocellular, and salivary cancers are listed as poorly responsive. Noncurative treatment is generally limited to ECOG performance status 0–2: asymptomatic, ambulatory but restricted, or up at least half the day but unable to work. Patients confined to bed or capable of only limited self-care are usually spared palliative regimens. A poor score from a chemosensitive tumor may still be treated, but the outlook is worse.",
+        "points": [
+          "Adjuvant therapy assumes micrometastases remain after a locally complete operation or radiation course.",
+          "Neoadjuvant therapy is given before local treatment to improve both the local procedure and systemic control.",
+          "High-dose regimens are a different category because marrow rescue is part of the prescription.",
+          "ECOG 3 is limited self-care and active less than half the day; ECOG 4 is bed- or chair-bound.",
+          "No comorbidity score is standard, although a geriatric assessment of physiologic reserve can help.",
+          "Routine cytotoxic doses aim for reversible marrow suppression with or without nausea, not for irreversible organ loss."
+        ]
+      },
+      {
+        "id": "antibodies",
+        "kicker": "Immunotherapy",
+        "title": "Antibodies that retarget immunity",
+        "body": "Biologic therapy tries to tilt the host–tumor balance, sometimes at an optimal biologic dose rather than the maximum tolerated dose. Naked antibodies against CD20, including rituximab, ofatumumab, and glycoengineered obinutuzumab, both disturb lymphoma signaling and recruit immunity. Alemtuzumab against CD52 activates complement and is used in chronic lymphocytic leukemia and T-cell neoplasms. These drugs can deepen immunosuppression, reactivate hepatitis, and provoke infusion reactions, so viral status is checked and tumor-lysis precautions are considered. Cetuximab and panitumumab help chemotherapy-refractory colorectal cancer and radiosensitize head and neck cancer, with an acneiform rash and photosensitivity. Trastuzumab and pertuzumab interrupt HER2 and can weaken the left ventricle, especially after anthracyclines, so function is checked before and during treatment. Blinatumomab binds CD19 and CD3, pulling T cells onto leukemic B cells. Cytokine release and a change in handwriting are warnings to pause and consider steroids. Bevacizumab, against vascular endothelial growth factor, is used in renal cancer and with chemotherapy in colorectal and nonsquamous lung cancer. It may lower interstitial pressure and, in glioma, vascular leak. Hypertension, thrombosis, proteinuria, bleeding, and perforation mirror the harms of small-molecule VEGF-receptor inhibitors. Checkpoint antibodies release inhibited T cells. Ipilimumab blocks CTLA-4. Nivolumab and pembrolizumab block PD-1, atezolizumab blocks PD-L1, and relatlimab blocks LAG-3. Pembrolizumab can replace first-line chemotherapy in metastatic non-small-cell lung cancer that expresses PD-L1.",
+        "points": [
+          "Four antibody strategies are direct tumor targeting, bispecific T-cell engagement, checkpoint release, and drug or isotope conjugates.",
+          "Premedicate antibody infusions; antihistamines and glucocorticoids manage hypersensitivity.",
+          "Check hepatitis B and C before B-cell antibodies, and coordinate HIV therapy with an infectious-diseases clinician.",
+          "Mismatch-repair deficiency or at least 10 mutations per megabase is a tissue-agnostic checkpoint indication.",
+          "Immune injury of liver, heart, glands, skin, nerve, and gut can appear late and is treated with glucocorticoids without an apparent loss of response rate."
+        ]
+      },
+      {
+        "id": "cellular-immuno",
+        "kicker": "Immunotherapy",
+        "title": "Cells, cytokines, and vaccines",
+        "body": "Allogeneic T cells, given with a transplant, as a later infusion, or after reduced-intensity conditioning, recognize tumor through minor histocompatibility differences. The same difference causes graft-versus-host disease, so the tactic is used mainly for refractory hematologic cancers. Autologous chimeric-antigen-receptor T cells are the patient’s own T cells, redirected ex vivo and returned. They have produced sustained benefit in refractory diffuse large B-cell lymphoma, myeloma, and mantle-cell lymphoma. Cytokine-release syndrome and neurologic toxicity dominate the early course. Intravesical BCG, sipuleucel-T, and talimogene laherparepvec injected into melanoma are approved vaccine-type products. Sipuleucel-T pulses leukapheresis cells with prostatic acid phosphatase fused to GM-CSF for minimally symptomatic metastatic prostate cancer. Trials showed no objective responses but about a 4-month gain in median survival. Hepatitis B vaccine prevents hepatocellular carcinoma in an epidemiologic sense, and a tetravalent human papillomavirus vaccine covers types causing about 70% of cervical cancers, but neither treats an established virus-driven cancer. High-dose interleukin-2 produced durable complete remission in about 2–5% of selected patients with metastatic melanoma or renal cancer, with intensive-care toxicity that usually reverses in 3–6 days, but checkpoint antibodies have largely replaced it. Interferon-alfa is not curative. The immunomodulatory drugs thalidomide, lenalidomide, and pomalidomide alter myeloma stroma and angiogenesis, with thrombosis, neuropathy, and teratogenicity. Nadofaragene firadenovec is a nonreplicating adenovirus that makes bladder cells produce interferon.",
+        "points": [
+          "Graft-versus-tumor effect and graft-versus-host disease are two readings of the same allogeneic recognition.",
+          "CAR-T toxicities to anticipate are fever with hypotension and neurologic change, including altered handwriting with bispecifics.",
+          "BCG, sipuleucel-T, and talimogene laherparepvec are the approved cancer vaccine-type products named in the chapter.",
+          "High-dose glucocorticoids kill lymphoid and plasma cells and are a backbone of those diseases, but Pneumocystis can appear days after a pulse.",
+          "Imids warrant thought about clot prophylaxis and are strictly teratogenic."
+        ]
+      },
+      {
+        "id": "dna-drugs",
+        "kicker": "Cytotoxics",
+        "title": "Drugs that break DNA",
+        "body": "Alkylators are phase-nonspecific. After spontaneous breakdown or metabolism they covalently modify DNA, cross-link strands, and trigger apoptosis. Shared toxicities include marrow suppression, mucositis, infertility, lung scarring, and late leukemia. Cyclophosphamide is inert until the liver makes the active species and acrolein, which burns the bladder unless hydration is excellent and, when the dose requires it, mesna is added. Ifosfamide always needs mesna and can cause somnolence, confusion, or psychosis when body-surface area or creatinine clearance is low. Temozolomide is oral and nonenzymatically activated; brain tumors lacking alkylguanine alkyltransferase are selectively sensitive. Cisplatin forms platinum cross-links and needs forced diuresis. It still often injures kidney, wastes magnesium, causes a stocking-glove neuropathy, is fiercely emetogenic, and causes hearing loss in about half of patients at conventional doses. Carboplatin spares kidney, ear, and nerve somewhat but is more myelosuppressive and is dosed to creatinine clearance. Anthracyclines intercalate, poison topoisomerase II, and generate radicals. Doxorubicin’s chronic cardiomyopathy reaches about 10% above a cumulative 550 mg/m2, is worse with high peaks and with trastuzumab, and is reduced by dexrazoxane. Cut the dose by about half to three-quarters if the liver is failing, and treat it as a vesicant. Bleomycin spares marrow but fibrosis rises beyond 300 cumulative units, and a high inspired oxygen fraction can unmask injury even years later.",
+        "points": [
+          "Mesna and hydration are bladder protection for cyclophosphamide and are mandatory with ifosfamide.",
+          "Cisplatin toxicity is kidney, magnesium, nerve, ear, and vomiting; oxaliplatin can cause a reversible laryngopharyngeal spasm.",
+          "Follow diffusing capacity on bleomycin and keep perioperative oxygen as low as oxygenation allows.",
+          "Irinotecan is a prodrug of SN-38 cleared by UGT1A1; delayed secretory diarrhea is treated with loperamide or octreotide, and early cramping with atropine.",
+          "Etoposide myelosuppresses and can drop blood pressure if infused too fast; topotecan is used in gynecologic tumors and small-cell lung cancer.",
+          "All DNA-interactive agents carry embryofetal risk and a theoretical late risk of second neoplasms."
+        ]
+      },
+      {
+        "id": "metabolite-spindle",
+        "kicker": "Cytotoxics",
+        "title": "Antimetabolites and the spindle",
+        "body": "Antimetabolites hurt cells in S phase, and longer exposure usually means more injury. Methotrexate blocks dihydrofolate reductase, so the cell dies for lack of thymidine. Leucovorin bypasses that block. High-dose methotrexate with leucovorin rescue is part of curative adjuvant osteosarcoma and of some childhood and adult hematopoietic regimens. Clearance is renal, by filtration and secretion, so salicylates, probenecid, and nonsteroidal drugs raise toxicity. High doses can crystallize in tubules unless urine is alkaline and flow is high, and drug trapped in a third-space collection leaks back later. Leucovorin rescue is scaled to kidney function and the methotrexate level. Pemetrexed hits several folate enzymes, needs folate and vitamin B12, and is omitted when creatinine clearance is below 45 mL/min. Fluorouracil inhibits thymidylate synthase and is misincorporated into nucleic acid. A short infusion hits marrow; a long infusion hits mucosa. Dihydropyrimidine dehydrogenase deficiency exaggerates toxicity, and leucovorin tightens the ternary complex with the enzyme. Capecitabine is an oral prodrug. Cytarabine is an S-phase nucleoside used in leukemia; gemcitabine leaves harder-to-repair lesions and has solid-tumor activity. Vinca alkaloids disassemble microtubules. Vincristine is a vesicant that causes neuropathy, ileus, and inappropriate antidiuretic hormone secretion but little marrow suppression, and it needs a liver-based dose cut. Taxanes freeze microtubules in the polymerized state, need vehicle premedication unless albumin-bound, and are broadly active in solid tumors.",
+        "points": [
+          "Phase-specific drugs kill only cells that reach the vulnerable part of the cycle.",
+          "Do not start methotrexate without a plan for renal function, third-space fluid, and interacting drugs.",
+          "Give pemetrexed with folate and B12, and hold it below a creatinine clearance of 45 mL/min.",
+          "Fluorouracil can also cause cerebellar toxicity and arterial thrombosis, including coronary events.",
+          "Vincristine constipation is prevented with stool softeners; myelosuppression is the vinblastine problem.",
+          "Paclitaxel premedication uses a steroid plus H1 and H2 blockade; nab-paclitaxel lowers the hypersensitivity risk."
+        ]
+      },
+      {
+        "id": "conjugates-hormones",
+        "kicker": "Targeted therapy",
+        "title": "Warheads and hormone receptors",
+        "body": "Antibody-drug conjugates tie a humanized antibody to a toxin through a linker. The linker should not dump the payload in the blood. Release after internalization kills the target cell; extracellular release can also kill neighbors. Payloads in current use damage DNA, microtubules, or topoisomerase I. Calicheamicin conjugates such as gemtuzumab ozogamicin and inotuzumab ozogamicin treat CD33-positive acute myeloid leukemia and CD22-positive B-lymphoblastic leukemia, and both can cause hepatic veno-occlusive disease. Auristatin and maytansine conjugates, including brentuximab vedotin and ado-trastuzumab emtansine, add neuropathy and cytopenias; the HER2 conjugate still requires cardiac and lung vigilance. Deruxtecan and govitecan conjugates deliver camptothecin-class toxins to HER2-expressing and Trop2-expressing tumors. Cough or dyspnea on a deruxtecan conjugate needs prompt evaluation for interstitial lung disease, and govitecan diarrhea is treated like irinotecan diarrhea. Hormone receptors were the first molecular targets. Breast cancer needs a demonstrated estrogen receptor. Androgen receptor in prostate cancer and glucocorticoid receptor in lymphoid neoplasms are treated as always present. Tamoxifen antagonizes estrogen-driven breast cancer yet raises clot risk and, usually after more than 5 years, endometrial cancer. Aromatase inhibitors, irreversible exemestane or reversible anastrozole and letrozole, are preferred adjuvant endocrine therapy for postmenopausal estrogen-receptor-positive disease. They trade that gain for bone loss, fatigue, and lipid change. Fulvestrant degrades the receptor.",
+        "points": [
+          "Choose a conjugate for antigen selectivity and know which normal tissue shares the antigen.",
+          "Anastrozole is superior to tamoxifen as adjuvant therapy in postmenopausal estrogen-receptor-positive breast cancer.",
+          "ESR1 mutations become more common after aromatase-inhibitor resistance; a later hormonal maneuver can still work.",
+          "Orchiectomy responds in about 80% of metastatic prostate cancers; do not add a luteinizing-hormone-releasing hormone agonist on top of castration.",
+          "Block the androgen receptor before an agonist so the first luteinizing-hormone surge does not flare the cancer.",
+          "Abiraterone blocks CYP17 androgen synthesis; enzalutamide antagonizes the androgen receptor by a different mechanism."
+        ]
+      },
+      {
+        "id": "kinases",
+        "kicker": "Targeted therapy",
+        "title": "Kinases, RAS, and the cycle",
+        "body": "Non-receptor and receptor kinases are inhibited only after the driver is documented, on a new biopsy or on circulating tumor DNA. Imatinib blocks the ATP site of BCR-ABL and also selected KIT and platelet-derived growth factor receptor mutants, which is why it treats chronic myeloid leukemia and many gastrointestinal stromal tumors. Fluid retention and rare cardiac dysfunction matter. The T315I mutant resists imatinib, nilotinib, bosutinib, and dasatinib. Ponatinib covers T315I but adds serious clotting risk. Asciminib binds the myristoyl pocket rather than the ATP site and also covers T315I. Irreversible Bruton tyrosine kinase inhibitors—ibrutinib, acalabrutinib, and zanubrutinib—help selected B-cell neoplasms, with arrhythmia, bleeding, and infection; a C481S mutation may respond to noncovalent pirtobrutinib. Activating EGFR mutations, not histology alone, explain responses to erlotinib or gefitinib. Later kinase mutations are treated with later-generation drugs such as osimertinib. ALK, RET, ROS1, MET exon 14 skipping, FGFR, FLT3, and NTRK fusions each have their own inhibitors, some used across histologic diagnoses. FGFR blockade causes an on-target phosphate rise and needs eye monitoring. KRAS G12C inhibitors sotorasib and adagrasib do not cover wild-type RAS or other mutants. BRAF V600E or V600K inhibitors are usually paired with a MEK inhibitor. VEGF-receptor multikinase drugs share bevacizumab’s vascular harms plus hand-foot skin change. CDK4/6 inhibitors are used with continued endocrine therapy in hormone-receptor-positive breast cancer.",
+        "points": [
+          "A kinase inhibitor is a diagnostic test as much as a drug: no driver, no expectation of benefit.",
+          "Imatinib response quality helps decide who with chronic myeloid leukemia should be considered for transplant.",
+          "EGFR, ALK, ROS1, RET, NTRK, FGFR, and FLT3 choices are mutation- or fusion-specific.",
+          "Doublet BRAF plus MEK blockade is the usual way to shut the pathway in V600-mutant melanoma.",
+          "VEGF-pathway drugs cause hypertension, proteinuria, bleeding, clotting, poor wound healing, and sometimes posterior reversible encephalopathy.",
+          "Palbociclib, abemaciclib, and ribociclib target CDK4/6 in estrogen-receptor-positive breast cancer, often alongside endocrine suppression."
+        ]
+      },
+      {
+        "id": "epigenetic-repair",
+        "kicker": "Targeted therapy",
+        "title": "Metabolism, chromatin, and repair",
+        "body": "Several targeted drugs do not block a surface kinase. Proteasome inhibitors let misfolded immunoglobulin pile up in myeloma and some lymphomas, triggering apoptosis or autophagy. Bortezomib and ixazomib cause neuropathy, gut toxicity, and low platelets. Carfilzomib causes less neuropathy but more infusion reactions and cardiopulmonary events. Selinexor blocks exportin 1, trapping nuclear proteins, and is used in myeloma and some large-cell lymphomas, with cytopenias and hyponatremia. Azacitidine and decitabine hypomethylate DNA at doses that differentiate myeloid cells with less host injury than cytarabine. Histone deacetylase inhibitors are used in cutaneous and peripheral T-cell lymphomas and, for panobinostat, myeloma. All-trans retinoic acid and arsenic trioxide target the PML-RARA fusion of acute promyelocytic leukemia. Differentiation syndrome, with fever and organ infiltration, is treated with dexamethasone and sometimes hydroxyurea. Arsenic lengthens QT, so potassium, magnesium, and calcium are corrected. Belzutifan blocks HIF-2 alpha in von Hippel–Lindau–related tumors and sporadic clear-cell renal cancer; anemia and hypoxia occur. Hedgehog inhibitors treat basal-cell carcinoma. mTOR inhibitors and isoform-specific PI3K inhibitors rewire growth metabolism. Everolimus also helps hormone-resistant estrogen-receptor-positive breast cancer and selected neuroendocrine tumors. IDH1 and IDH2 inhibitors treat mutant leukemias and cholangiocarcinomas that make 2-hydroxyglutarate, and they can cause a differentiation syndrome. PARP inhibitors are synthetically lethal when homologous recombination, including BRCA, has already failed, and they are also used to extend a platinum response.",
+        "points": [
+          "Proteasome inhibition fits cells overloaded with immunoglobulin; tazemetostat, an EZH2 inhibitor, is used in epithelioid sarcoma and some follicular lymphomas.",
+          "Differentiation syndrome after tretinoin, arsenic, or an IDH inhibitor is a steroid-responsive emergency.",
+          "mTOR inhibitors cause stomatitis, about 10% hyperlipidemia, about 10% myelosuppression, and rare noninfectious pneumonitis.",
+          "Alpelisib, for PIK3CA-mutant hormone-receptor-positive breast cancer, commonly raises glucose and can cause rash.",
+          "Olaparib and related PARP inhibitors are paired with BRCA or other homologous-recombination defects, or with prior platinum sensitivity.",
+          "Lutetium-177 ligands target somatostatin-receptor neuroendocrine tumors or PSMA-positive prostate cancer, and tagraxofusp delivers diphtheria toxin to CD123. Hedgehog inhibitors are teratogenic, including through semen. Nirogacestat, a gamma-secretase inhibitor, is used for desmoid tumors."
+        ]
+      },
+      {
+        "id": "resistance",
+        "kicker": "Resistance",
+        "title": "Why a response ends",
+        "body": "Resistance was first mapped as a failure of drug handling. Tumor cells may take up less drug, metabolize it differently, or pump it out. P-glycoprotein exports many natural-product drugs, and no pump modulator is clinically useful. Other tumors amplify the target, as with dihydrofolate reductase after methotrexate stops working, or mutate topoisomerase II after a topoisomerase II poison. A second class of resistance is loss of the death program the drug was supposed to trigger. Low alkylguanine alkyltransferase marks glioblastomas more likely to benefit from temozolomide, but that marker does not predict benefit in epithelial cancers. Platinum-resistant ovarian cancers may underexpress the proapoptotic protein BAX. Kinase-inhibitor resistance is often a mutation in the drug’s own target. T315I in BCR-ABL is the prototype, and it appears because tumors are mixtures of subclones. A useful targeted drug has to hit a driver present in every subclone. After sotorasib, sequencing can show new KRAS mutations plus changes in other pathways. Melanomas progressing on a BRAF inhibitor may reactivate RAF signaling through a variant isoform. HER2 blockade can be bypassed by alternate activation of PI3 kinase. Checkpoint-inhibitor resistance is less well mapped. Early studies of tumors that progress on nivolumab or ipilimumab show defects in antigen presentation, which fits the way those antibodies are thought to work.",
+        "points": [
+          "Ask whether the drug never engaged the target or the target was never essential.",
+          "Pump-mediated multidrug resistance has no proven antidote; upregulated cytidine deaminase is one rationale for high-dose cytarabine.",
+          "A marker can be useful in one histology and useless in another, as with alkylguanine alkyltransferase and temozolomide.",
+          "Retest at progression when a kinase inhibitor stops working; the resistance mutation may have a different drug.",
+          "Subclones explain short responses when the treated mutation is not the founding driver."
+        ]
+      },
+      {
+        "id": "marrow-support",
+        "kicker": "Support",
+        "title": "Marrow failure is scheduled",
+        "body": "Most cytotoxics hit marrow in order of circulating half-life: neutrophils at 6–8 hours, platelets at 5–7 days, and red cells at about 120 days. After anthracyclines, antifolates, and antimetabolites the neutrophil nadir is usually 6–14 days. Nitrosoureas, dacarbazine, temozolomide, and procarbazine may not suppress counts until about 6 weeks later. Febrile neutropenia is fever with fewer than 1500 granulocytes per microliter. Primary growth-factor support is not routine. Use it on cycle one when febrile-neutropenia risk is at least 20%, when neutropenia or infection is already present, in people older than 65 on curative lymphoma-type regimens, or with poor performance status, heavy prior treatment, or a proven dose-dense schedule. Secondary prophylaxis follows a prior fever or a nadir that delays treatment. Growth factors do not help afebrile neutropenia and are unproven as routine treatment of febrile neutropenia. In acute myeloid leukemia, granulocyte colony-stimulating factor helps little or not at all, and the macrophage factor may be harmful. Start support 24–72 hours after chemotherapy, never during chemotherapy or radiation, and continue to an absolute neutrophil count of 10,000 per microliter. Pegfilgrastim is a single 6 mg dose 24 hours after chemotherapy. In a stable solid-tumor patient, do not transfuse platelets above the usual trigger of 10,000 per microliter. Serious bleeding rises below 20,000 in leukemia and below 10,000 in solid tumors.",
+        "points": [
+          "Time the nadir from the drug class: days 6–14 for many cytotoxics, about 6 weeks for nitrosoureas and temozolomide.",
+          "Primary colony-stimulating factor is for a febrile-neutropenia risk of at least 20% or a high-risk host, not for every regimen.",
+          "Never give growth factor on the same days as chemotherapy or radiation.",
+          "Transfuse red cells for hemoglobin below 80 g/L, end-organ compromise, or coronary disease that needs a level above 90 g/L.",
+          "Erythropoietin has been linked, in randomized trials in some tumors, to the possibility of promoting tumor survival.",
+          "Stop nonsteroidal drugs and keep coagulation near normal; bleeding is prevalent below 5,000/μL."
+        ]
+      },
+      {
+        "id": "nausea",
+        "kicker": "Support",
+        "title": "Match the antiemetic to the drug",
+        "body": "Nausea, with or without vomiting, is the most common chemotherapy side effect. It is acute within 24 hours, delayed after that, or anticipatory before the next dose. Risk is a property of the regimen. Above 90% are dacarbazine, cyclophosphamide above 1500 mg/m2, and cisplatin. Between 30 and 90% are carboplatin, cytarabine above 1 g/m2, ifosfamide, conventional-dose cyclophosphamide, and anthracyclines. Between 10 and 30% are fluorouracil, taxanes, etoposide, and bortezomib. Below 10% are antibodies, bleomycin, busulfan, fludarabine, and vinca alkaloids. High-risk days need a serotonin 5-HT3 antagonist, a neurokinin-1 antagonist, and dexamethasone, repeated in lower doses for delayed nausea. The chapter’s example pairs dolasetron and dexamethasone with aprepitant on the treatment day. Ondansetron, palonosetron, and granisetron are alternate 5-HT3 blockers. Moderately emetogenic regimens usually need a 5-HT3 antagonist plus dexamethasone, but doxorubicin plus cyclophosphamide still needs the neurokinin antagonist. Low-risk regimens may be covered with dexamethasone alone or with an older agent. Phenothiazines and haloperidol act at the chemoreceptor trigger zone. Metoclopramide speeds gastric emptying and, at high dose, is used for highly emetogenic treatment. Dronabinol is a weak antiemetic for nausea that persists. Olanzapine helps refractory nausea, and some guidelines add it early for highly emetogenic adult regimens. Prevent the first cycle; anticipatory nausea is learned and resists rescue dosing.",
+        "points": [
+          "Name the emetic tier before choosing the antiemetic, and cover delayed as well as acute nausea.",
+          "Cisplatin, high-dose cyclophosphamide, and dacarbazine are the chapter’s high-risk drugs.",
+          "Doxorubicin plus cyclophosphamide is treated like a higher-risk combination even though each drug alone is moderate.",
+          "Do not rely on a phenothiazine alone for cisplatin.",
+          "Olanzapine is the add-on for nausea that breaks through a modern three-drug regimen."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "What the treatment is being asked to do",
+        "caption": "Use the row to name the goal before comparing regimens.",
+        "columns": [
+          "Job",
+          "When it applies",
+          "What counts as success"
+        ],
+        "rows": [
+          [
+            "Local cure",
+            "Small, node-limited disease, or a mass that can be encompassed",
+            "Surgery and/or radiation removes all evident tumor; surgery itself cures at least 40% of patients"
+          ],
+          [
+            "Combined modality",
+            "Locally advanced disease still inside a treatable field",
+            "Chemotherapy is interleaved with radiation and sometimes surgery, as in selected head and neck, anal, bladder, breast, cervix, esophagus, and lung cancers"
+          ],
+          [
+            "Adjuvant",
+            "Every visible deposit has already been treated locally",
+            "Drugs aimed at micrometastases; breast, colorectal cancer, and sarcomas are the chapter’s examples, with radiation added for rectum"
+          ],
+          [
+            "Neoadjuvant",
+            "A bulky primary where a smaller or safer local procedure is the goal",
+            "Drugs and/or radiation come first, as in bulky testicular cancer and stage III breast cancer"
+          ],
+          [
+            "High-dose rescue",
+            "Relapsed leukemia or lymphoma, chronic myeloid leukemia, or myeloma in defined settings",
+            "Greater kill is accepted only because stem cells or a pharmacologic rescue protect marrow"
+          ],
+          [
+            "Palliation",
+            "No realistic cure, and ECOG performance status 0–2",
+            "Better symptoms, longer time without progression, or longer survival—not a scan change alone"
+          ]
+        ]
+      },
+      {
+        "title": "Toxicity patterns that change the next order",
+        "caption": "Match the harm to the mechanism so the safeguard is specific.",
+        "columns": [
+          "Pattern",
+          "Where it shows up",
+          "Safeguard before the next dose"
+        ],
+        "rows": [
+          [
+            "Shared cytotoxic targets",
+            "Alkylators, platins, anthracyclines, antimetabolites, spindle poisons",
+            "Expect reversible marrow and gut injury; do not use a palliative regimen in a bed-bound patient"
+          ],
+          [
+            "Delayed nadir",
+            "Nitrosoureas, dacarbazine, temozolomide, procarbazine",
+            "Recount about 6 weeks later; an early normal count is not clearance"
+          ],
+          [
+            "Cumulative organ dose",
+            "Doxorubicin and heart; bleomycin and lung; cisplatin and kidney, ear, nerve",
+            "Track lifetime dose, ejection fraction, diffusing capacity, magnesium, and creatinine; avoid high inspired oxygen after bleomycin"
+          ],
+          [
+            "On-target kinase effect",
+            "VEGF, EGFR, FGFR, HER2, and BCR-ABL drugs",
+            "Hypertension, rash, phosphate rise, ventricular dysfunction, and fluid retention are mechanism clues"
+          ],
+          [
+            "Immune release",
+            "CTLA-4, PD-1, PD-L1, and LAG-3 antibodies; T-cell engagers and CAR-T cells",
+            "Organ inflammation can be late; glucocorticoids for severe toxicity do not appear to erase responses"
+          ],
+          [
+            "Emetic tier",
+            "Cisplatin, cyclophosphamide above 1500 mg/m2, dacarbazine",
+            "Use a 5-HT3 antagonist, a neurokinin-1 antagonist, and dexamethasone, including delayed doses"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating a negative fine-needle aspirate as proof that cancer is absent.",
+      "Applying TNM logic to leukemia or a primary brain tumor, where marrow is never localized and histology plus resectability matter more.",
+      "Offering noncurative chemotherapy to an ECOG 3 or 4 patient as if the tradeoff matched that of an ambulatory patient.",
+      "Calling immunotherapy a failure because a lesion enlarged once, while the patient remains clinically stable.",
+      "Giving high inspired oxygen years after bleomycin, or skipping diffusing-capacity checks during treatment.",
+      "Starting a luteinizing-hormone-releasing hormone agonist in prostate cancer without prior androgen-receptor blockade.",
+      "Transfusing platelets far above 10,000/μL in a stable patient, or giving growth factor on the same day as chemotherapy or radiation."
+    ],
+    "questions": [
+      {
+        "q": "A fit patient with colon cancer has four liver metastases, all in the right lobe, and no disease outside the liver. Which statement matches the treatment principles in this chapter?",
+        "choices": [
+          "Any distant metastasis makes resection futile, so only palliative chemotherapy is appropriate.",
+          "In selected patients with fewer than five unilobar liver metastases and no extrahepatic disease, hepatic lobectomy can produce long-term disease-free survival in about 25%.",
+          "Radiation to the liver is required before any systemic therapy can be discussed.",
+          "Stage IV colon cancer is treated with curative chemotherapy alone and never with an operation."
+        ],
+        "answer": 1,
+        "why": "Widespread stage IV disease is usually palliative, but the chapter carves out limited metastases that surgery can still cure. For colon cancer, fewer than five liver lesions confined to one lobe, without extrahepatic spread, is the setting in which lobectomy produced long-term disease-free survival in about a quarter of selected patients. Extrahepatic disease or a diffuse bilobar burden removes that rationale. The decision is anatomic and selective, not a blanket ban on operating once any metastasis exists."
+      },
+      {
+        "q": "A postmenopausal woman with estrogen-receptor-positive breast cancer has had the visible disease removed and is choosing adjuvant endocrine therapy. Which comparison is supported here?",
+        "choices": [
+          "Tamoxifen is preferred because it lowers endometrial-cancer risk with long use.",
+          "Anastrozole is superior to tamoxifen in this adjuvant setting, with bone loss among its tradeoffs.",
+          "Orchiectomy-level androgen deprivation is the standard adjuvant endocrine step.",
+          "Fulvestrant should replace surgery because the receptor is assumed present in every breast cancer."
+        ],
+        "answer": 1,
+        "why": "Adjuvant endocrine therapy requires a demonstrated estrogen receptor in breast cancer; it is not assumed the way the androgen receptor is assumed in prostate cancer. In postmenopausal women with receptor-positive tumors, anastrozole is superior to tamoxifen. Aromatase inhibitors can cause osteoporosis, fatigue, and lipid changes. Tamoxifen, a partial antagonist, instead raises thromboembolism risk and a small risk of endometrial carcinoma, usually after more than 5 years. That is the trade being offered, not a reason to skip endocrine therapy."
+      },
+      {
+        "q": "Four months after the last dose of a PD-1 antibody, a patient with controlled melanoma develops severe colitis. Scans still show tumor control. What should guide the next step?",
+        "choices": [
+          "Immune toxicity only occurs during the infusion, so this colitis is unrelated.",
+          "High-dose glucocorticoids will cancel any antitumor effect and are contraindicated.",
+          "Checkpoint toxicity can be late, and glucocorticoids for serious organ injury do not appear to compromise response rates.",
+          "The enlargement of symptoms means the melanoma is progressing and steroids must be avoided."
+        ],
+        "answer": 2,
+        "why": "CTLA-4 and PD-pathway antibodies cause autoimmune injury of gut, liver, skin, endocrine organs, heart, and nerve. The chapter specifically warns that these events can appear late, even while tumor control continues. Emergency glucocorticoids are appropriate for severe toxicity. Although steroids might theoretically blunt immunity, observed response rates do not appear to fall when they are used to stop serious organ damage. Waiting because the last dose was months ago misses the diagnosis."
+      },
+      {
+        "q": "A stable patient with a solid tumor, normal coagulation, and no bleeding has a platelet count of 18,000/μL after chemotherapy. There is no fever and no plan to operate. What is the appropriate platelet plan?",
+        "choices": [
+          "Transfuse now, because every count under 20,000/μL requires platelets regardless of tumor type.",
+          "Start granulocyte colony-stimulating factor to raise the platelet count.",
+          "Hold transfusion; without an added bleeding risk the usual trigger is 10,000/μL or lower.",
+          "Transfuse red cells to a hemoglobin of 10 g/dL, which will also protect against bleeding."
+        ],
+        "answer": 2,
+        "why": "The chapter separates bleeding risk by disease. Serious bleeding becomes more common below 20,000/μL in acute leukemia, but below 10,000/μL in solid tumors, and it is prevalent below 5,000/μL. The transfusion trigger it endorses, absent a comorbidity that raises bleeding risk, is 10,000/μL or less. An uncomplicated solid-tumor count of 18,000/μL does not meet that trigger. Extra transfusions add alloimmunization and transfusion reactions. Colony-stimulating factors support neutrophils, not platelets."
+      }
+    ],
+    "diagrams": [
+      "tnm",
+      "cell-cycle",
+      "neutropenia-clock",
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "073",
+      "074",
+      "079",
+      "080",
+      "100",
+      "119"
+    ]
+  }
+]

@@ -1,0 +1,1590 @@
+[
+  {
+    "id": "109",
+    "number": 109,
+    "title": "Acute Myeloid Leukemia",
+    "section": "hematopoietic",
+    "author": "William Blum",
+    "minutes": 28,
+    "lede": "AML is a clonal marrow neoplasm whose genetic class, not blast percentage alone, now drives diagnosis, risk, and the choice between intensive chemotherapy, targeted drugs, and transplant.",
+    "bedside": "A 71-year-old man is sent from clinic after two weeks of fatigue, gum bleeding, and a low-grade fever. His hemoglobin is 8.4 g/dL, platelets 18,000/μL, and the leukocyte count 42,000/μL with blasts that contain a single Auer rod. He had breast-cancer chemotherapy with an alkylating agent six years earlier. Before anyone starts anthracycline, the team sends cytogenetics and a myeloid mutation panel, checks coagulation, and asks whether he is fit for intensive induction or for a lower-intensity venetoclax combination.",
+    "anchors": [
+      "About 20,380 new U.S. cases were estimated in 2023; median age at diagnosis is 69 years, and registry 5-year survival is 32%.",
+      "AML is 1% of cancers and 31% of new acute leukemias, yet it causes 62% of leukemic deaths.",
+      "CHIP is found in 5–6% of people older than 70, most often DNMT3A, TET2, or ASXL1, and raises hematologic-cancer risk about tenfold.",
+      "WHO 2022 drops the blast-count requirement for defined genetic lesions, including PML::RARA, CBF fusions, KMT2A rearrangement, and NPM1 mutation.",
+      "Cure is about 85% in APL, about 55% with t(8;21) or inv(16), and about 40% with a normal karyotype; TP53, complex karyotype, t(6;9), inv(3), and monosomy 7 are rarely cured without transplant.",
+      "Standard intensive induction is cytarabine 100–200 mg/m2 for 7 days plus daunorubicin 60–90 mg/m2 or idarubicin 12 mg/m2 on days 1–3.",
+      "Complete remission requires neutrophils at least 1000/μL, platelets at least 100,000/μL, marrow blasts under 5%, and no extramedullary disease; hemoglobin is not part of the definition.",
+      "Low-risk APL is treated with ATRA plus arsenic; a presenting leukocyte count above 10,000/μL is high-risk and needs immediate cytoreduction."
+    ],
+    "ideas": [
+      {
+        "term": "CHIP",
+        "gloss": "Age-related clonal hematopoiesis with a leukemia-associated mutation but without a blood cancer. It marks higher risk of later myeloid disease and of cardiovascular death, yet most carriers never develop AML."
+      },
+      {
+        "term": "AML with defining genetics",
+        "gloss": "Recurrent fusions and mutations that establish AML even when blasts are below 20%. Morphology still matters, but the genetic lesion now outranks the old blast threshold."
+      },
+      {
+        "term": "ELN risk",
+        "gloss": "A genetics-at-diagnosis grouping, excluding APL, that sorts patients into favorable, intermediate, and adverse categories used to choose consolidation and transplant."
+      },
+      {
+        "term": "7+3",
+        "gloss": "Seven days of continuous cytarabine plus three days of an anthracycline. It remains the intensive induction backbone for fit patients who do not have APL."
+      },
+      {
+        "term": "Measurable residual disease",
+        "gloss": "Leukemia still detectable by flow cytometry, karyotype, or a sensitive molecular assay after morphologic remission. Persistent MRD is unfavorable, but how to act on it is settled only for selected lesions such as NPM1 and PML::RARA."
+      },
+      {
+        "term": "APL differentiation syndrome",
+        "gloss": "Fever, fluid retention, pulmonary infiltrates, and effusions in the first three weeks of tretinoin or, less often, arsenic. It reflects adhesion of maturing blasts to pulmonary endothelium and can be fatal if missed."
+      }
+    ],
+    "path": [
+      {
+        "id": "etiology",
+        "kicker": "Origins",
+        "title": "Most cases are idiopathic, but age, therapy, and germline hits matter",
+        "body": "Most AML has no named cause, and viruses are not established drivers. Genome studies instead show a small number of mutations accumulating with age. Clonal hematopoiesis of indeterminate potential is present in up to 5–6% of healthy people older than 70, usually in the epigenetic regulators DNMT3A, TET2, or ASXL1. That state raises the risk of a later hematologic malignancy about tenfold compared with matched people without it, but further hits are required. The same clones are linked to cardiovascular death, perhaps because proinflammatory monocytes accelerate plaque and alter cardiac remodeling. Anticancer drugs are the leading cause of therapy-related AML. After alkylating agents, disease often appears in four to six years with multilineage dysplasia, chromosome 5 or 7 loss, TP53 mutation, and a poor outlook. After topoisomerase II inhibitors it appears in one to three years, often monocytic and involving KMT2A at 11q23. Radiation plus alkylator chemotherapy raises risk further. Benzene, chloramphenicol, phenylbutazone, and ionizing radiation can also precede marrow failure that evolves to AML. Germline predisposition is uncommon but growing and includes CEBPA, DDX41, TP53, RUNX1, ANKRD26, ETV6, and GATA2, plus marrow-failure and telomere syndromes. Down syndrome AML under age four is typically megakaryoblastic with GATA1 mutation, highly curable, and unusually toxic, so doses are reduced.",
+        "points": [
+          "CHIP is not itself leukemia; additional mutations are required.",
+          "Alkylator-related AML is late, dysplastic, and TP53- or chromosome 5/7–associated.",
+          "Topoisomerase II–related AML is earlier and often KMT2A-rearranged.",
+          "Germline testing matters when family history, marrow failure, or a named syndrome is present.",
+          "Modify cardiovascular risk in CHIP; mutation-erasing prevention is not yet a routine therapy."
+        ]
+      },
+      {
+        "id": "classification",
+        "kicker": "Classification",
+        "title": "Genetics now define the disease, with blast count as a backup",
+        "body": "A marrow or blood myeloid blast count of at least 20% used to be required. The 2022 WHO classification instead leads with defining genetic abnormalities and no longer demands that blast threshold when a specified lesion is present. Those lesions include PML::RARA, RUNX1::RUNX1T1, CBFB::MYH11, DEK::NUP214, RBM15::MRTFA, BCR::ABL1, KMT2A, MECOM, NUP98, NPM1, and CEBPA. Some of those diagnoses, including BCR::ABL1 AML and CEBPA-mutated AML, still require at least 20% blasts. Cases below 20% that remain AML include t(15;17), t(8;21), inv(16) or t(16;16), many KMT2A rearrangements, and NPM1 mutation. WHO and the International Consensus Classification disagree at the margins about blast percentage; the practical point is that a targetable lesion should not be ignored because the blast count is low. NPM1 is the most common mutated subtype, about 30% of AML and about 60% of cytogenetically normal AML. In-frame CEBPA mutations in the basic leucine zipper are favorable whether monoallelic or biallelic. FLT3 is activated in about 30% of adults, usually by an internal tandem duplication with adverse impact; tyrosine-kinase-domain point mutations have uncertain prognosis. Menin inhibitors are emerging for KMT2A rearrangement, NPM1 mutation, and possibly NUP98 rearrangement. Flow cytometry separates AML from ALL and identifies minimally differentiated AML by CD13 or CD117 and megakaryoblastic AML by CD41 or CD61, but genetics, not immunophenotype, assign the WHO subtype.",
+        "points": [
+          "Auer rods, when present, establish myeloid rather than lymphoid leukemia.",
+          "t(15;17) is APL; inv(16) brings abnormal marrow eosinophils; t(8;21) brings slender Auer rods and often CD19.",
+          "KMT2A and monocytic disease favor extramedullary sites, including gingival hypertrophy.",
+          "NPM1 with FLT3 often shows cup-shaped nuclei and a high leukocyte count.",
+          "Myeloid sarcoma can precede marrow disease and is not cured by local therapy alone."
+        ]
+      },
+      {
+        "id": "risk",
+        "kicker": "Prognosis",
+        "title": "ELN genetics, age, and antecedent cytopenias set the ceiling",
+        "body": "Chromosomes and mutations at diagnosis are the strongest predictors. Patients with t(15;17) are cured about 85% of the time, those with t(8;21) or inv(16) about 55%, and those with a normal karyotype about 40%. NPM1 without FLT3-ITD, and an in-frame CEBPA bZIP mutation, are favorable. Adverse lesions with almost no chance of cure without transplantation include TP53, complex or monosomal karyotype, t(6;9), inv(3) or MECOM rearrangement, and monosomy 7. The 2022 ELN system excludes APL. It places NPM1 with FLT3-ITD and t(9;11) in the intermediate group, and BCR::ABL1, most other KMT2A rearrangements, loss of chromosome 5, 7, or 17p, and myelodysplasia-related mutations in the adverse group. Those mutations are not called adverse when they sit inside an otherwise favorable subtype. TP53 counts at a variant allele fraction of at least 10%. More than 80% of patients carry at least two prognostic mutations. Age is the dominant clinical factor: comorbidities make induction dangerous, and each decade brings more resistant genetics. Cytopenias lasting more than three months, prior MDS or a myeloproliferative neoplasm, therapy-related disease, poor performance status, and a leukocyte count above 100,000/μL all worsen outcome. Early death with hyperleukocytosis comes from pulmonary leukostasis and central nervous system bleeding.",
+        "points": [
+          "Favorable core-binding-factor AML stays favorable even if KIT or FLT3 is also mutated.",
+          "NPM1 with adverse cytogenetics is reassigned to adverse risk.",
+          "t(9;11) takes precedence over rare concurrent adverse mutations.",
+          "Older patients less often have t(8;21), inv(16), or NPM1 and more often have complex karyotype, ASXL1, or TP53.",
+          "IDH1 or IDH2 mutations produce 2-hydroxyglutarate; blocking the mutant enzyme can restore marrow function, but monotherapy is not usually curative."
+        ]
+      },
+      {
+        "id": "presentation",
+        "kicker": "Presentation",
+        "title": "Cytopenias, not a mass, bring most patients in",
+        "body": "Symptoms usually build over weeks, and nearly half of patients have been ill for three months or less. Fatigue is the common first complaint, followed by anorexia and weight loss. Fever, with or without a proven infection, opens the illness in about 10%. Bleeding and bruising are frequent; bone pain, nodes, cough, headache, or sweats are less so. The examination is dominated by fever, infection, and hemorrhage rather than bulky organs. Anemia is usually normocytic and not severe, with a low reticulocyte count. The median leukocyte count is about 15,000/μL. Between 25 and 40% of patients are below 5,000/μL, 20% exceed 100,000/μL, and fewer than 5% have no circulating blasts. Platelets are under 100,000/μL in about 75% and under 25,000/μL in about 25%, and they may function poorly. Retinal hemorrhages occur in 15%. APL classically presents with disseminated intravascular coagulation, including gut, lung, or intracranial bleeding and, less often, thrombosis. Monocytic disease and extreme leukocytosis can disturb coagulation as well. Gingival, skin, soft-tissue, or meningeal infiltration points toward monocytic or KMT2A leukemia. About half of patients have mild or moderate hyperuricemia, and 10% have marked elevation. Hydration and allopurinol start at diagnosis; rasburicase is reserved for severe hyperuricemia or kidney injury and is avoided in glucose-6-phosphate dehydrogenase deficiency.",
+        "points": [
+          "Auer rods make the diagnosis myeloid.",
+          "Pretreatment includes organ function, coagulation, viral serologies, HLA typing, echo or MUGA, and cryopreservation of blasts.",
+          "Transfuse platelets for bleeding even when the count is only moderately low, because function may be poor.",
+          "Lumbar puncture is for symptomatic central nervous system disease, not a routine screen.",
+          "Back pain or leg weakness, especially with t(8;21), should prompt spinal imaging for granulocytic sarcoma."
+        ]
+      },
+      {
+        "id": "induction",
+        "kicker": "Induction",
+        "title": "Fitness and genetics choose intensive chemotherapy or venetoclax",
+        "body": "Fit adults, generally under 60–65 years, receive cytarabine, an S-phase antimetabolite, at 100–200 mg/m2 by continuous infusion for seven days, plus daunorubicin 60–90 mg/m2 or idarubicin 12 mg/m2 on days 1–3. Gemtuzumab ozogamicin may be added, especially in core-binding-factor AML, often beside daunorubicin 60 mg/m2. A failed first induction can be repeated with the same or a slightly modified regimen. Complete remission occurs in 60–80% of younger patients and in 33–60% of older patients still fit for intensive therapy. Induction death rises with age and comorbidity, but resistant leukemia is the usual reason treatment fails. Fit patients around 60–65 and older use the same pattern, with daunorubicin held at 60 mg/m2; 90 mg/m2 is too toxic after 65. Liposomal cytarabine plus daunorubicin is an option in fit myelodysplasia-related AML. Above age 75, or whenever intensive therapy is unsafe, repeated cycles of azacitidine, decitabine, or low-dose cytarabine plus daily venetoclax produce remission rates around 60%. Frail patients with IDH1 or IDH2 mutations may start an inhibitor of that enzyme, alone or with low-intensity chemotherapy. Every eligible patient under 75 needs an early donor search. Primary refractory disease in a fit younger patient still has roughly a 15–20% chance of cure with allogeneic transplant after myeloablative conditioning.",
+        "points": [
+          "Treatment beats supportive care alone, including in infirm older adults.",
+          "Venetoclax plus a hypomethylating agent is continued in repeated cycles after remission, often shortened for myelotoxicity.",
+          "In the largest azacitidine–venetoclax experience, median survival was under 15 months and median remission duration was 17.5 months.",
+          "Favorable-risk older patients are the clearest beneficiaries of intensive therapy.",
+          "Clinical trials should be considered at diagnosis for both young and old patients."
+        ]
+      },
+      {
+        "id": "consolidation",
+        "kicker": "After remission",
+        "title": "Cytarabine for favorable risk, transplant for everyone else who can have it",
+        "body": "Postremission therapy follows age, fitness, and genetic risk, because remission without further treatment almost always relapses. Younger patients receive intermediate- or high-dose cytarabine for two to four cycles. High-dose cytarabine at 3 g/m2 every 12 hours on days 1, 3, and 5 has not clearly beaten 1–1.5 g/m2, which is preferred every 12 hours on days 1–3 for favorable- and intermediate-risk younger patients. Doses below 1 g/m2 worsen results in younger favorable-risk disease. Intermediate- and adverse-risk patients should go to allogeneic transplant in first remission when fitness and a donor allow. Favorable-risk older adults get attenuated cytarabine, 0.5–1 g/m2. Intensive consolidation has no clear value in older non-favorable disease. Transplant up to age 75, or a trial, is preferred, and oral azacitidine maintenance helps older nonfavorable patients who remit after intensive therapy but cannot be transplanted. The graft-versus-leukemia effect is offset by graft-versus-host disease. One large series found similar results if younger intermediate-risk patients were transplanted only in second remission, but first remission is the usual recommendation. Haploidentical donors and posttransplant cyclophosphamide mean nearly any patient with a healthy parent or child has a donor. Autologous transplant has about 5% mortality, a higher relapse rate, and no role in adverse risk. Midostaurin or quizartinib through induction and consolidation improves FLT3-mutated survival, yet most of those patients are still transplanted.",
+        "points": [
+          "Transplant can clear a needle in a haystack, not a stack of needles: do it in remission.",
+          "Persistent abnormal karyotype in morphologic remission predicts poor outcome.",
+          "NPM1 PCR negativity after two chemotherapy courses predicts a favorable course without transplant, even with coexisting FLT3.",
+          "Transplanting NPM1 MRD-positive patients improves outcome rather than merely labeling them.",
+          "Undetectable MRD does not mean relapse risk is zero."
+        ]
+      },
+      {
+        "id": "support",
+        "kicker": "Support",
+        "title": "The weeks of cytopenia decide who survives induction",
+        "body": "Patients should be treated where transfusion and infection support are routine. A multilumen central catheter goes in once the patient is stable and is then used for drugs, transfusions, and blood draws. Keep the platelet count at or above 10,000/μL, and higher during fever, active bleeding, or disseminated intravascular coagulation. Poor increments may improve with ABO-matched or HLA-matched platelets. Hold the hemoglobin above 7–8 g/dL unless bleeding, coagulopathy, or heart failure requires a higher level. Leukodepleted products delay alloimmunization and febrile reactions; irradiated products prevent transfusion-associated graft-versus-host disease. Neutropenia below 500/μL, or below 1000/μL and falling, is expected. Antibacterial prophylaxis such as a quinolone, antifungal prophylaxis such as posaconazole when mucositis is likely, and acyclovir or valacyclovir for herpes-seropositive patients reduce complications. Most patients become febrile, but infection is documented in only about half. At the first fever, examine the catheter and the perirectal area, culture, and start an antipseudomonal beta-lactam. Add vancomycin for catheter infection, gram-positive bacteremia, shock, or known resistant pneumococci or MRSA. If fever persists four to seven days, add an echinocandin, voriconazole, isavuconazonium, or liposomal amphotericin. Myeloid growth factors have a limited role and are not recommended during induction or as palliation outside remission. They may be useful after remission is achieved.",
+        "points": [
+          "Acceptable first antibiotics include imipenem-cilastatin, meropenem, piperacillin-tazobactam, cefepime, or ceftazidime.",
+          "Avoid aminoglycosides when renal function is already poor.",
+          "Prophylaxis and broad empiric therapy raise the risk of C. difficile and resistant nosocomial infection.",
+          "Linezolid or daptomycin is considered when vancomycin cannot be used.",
+          "Liposomal amphotericin is kept for high-risk or documented mold infection, especially after an azole fails."
+        ]
+      },
+      {
+        "id": "apl-relapse",
+        "kicker": "APL and relapse",
+        "title": "Differentiate promyelocytic leukemia, and transplant other relapsed disease",
+        "body": "APL is highly curable, with about 85% long-term survival. Cytarabine and daunorubicin can clear it, but historically they triggered fatal disseminated intravascular coagulation by releasing granule contents. Tretinoin forces differentiation of t(15;17) blasts and lowers that risk; arsenic was then added. In low-risk disease, ATRA 45 mg/m2 daily plus arsenic 0.15 mg/kg daily beat ATRA plus idarubicin and is standard, with remission rates approaching 100%. High-risk APL, a leukocyte count above 10,000/μL, needs immediate chemotherapy because the count can rise quickly and differentiation syndrome or hemorrhage can kill during induction. That syndrome, in the first three weeks, brings fever, fluid retention, dyspnea, chest pain, infiltrates, and effusions. Glucocorticoids, cytoreduction, and support help. Stop ATRA temporarily for renal failure or intensive-care respiratory failure. Unrecognized, mortality is about 10%. Arsenic causes the syndrome less often. After the final cycle, PML::RARA PCR should be negative; persistence or return predicts relapse, so serial PCR is standard at least in high-risk patients. Outside APL, the length of first remission predicts salvage success. Remission longer than 12 months often remains drug-sensitive, even to the original drugs. Shorter remissions and primary refractory disease are rarely cured by chemotherapy alone, so a second remission should be followed by allogeneic transplant. After transplant relapse, no consensus regimen exists and outcomes are poor. FLT3, IDH1, IDH2, and menin inhibitors are the targeted tools for the matching genotypes, including gilteritinib in relapsed FLT3-mutated disease.",
+        "points": [
+          "Confirm PML::RARA, but do not delay ATRA when the smear and coagulopathy are typical.",
+          "Low-risk APL no longer needs routine anthracycline induction.",
+          "A first remission under 12 months marks high risk of salvage failure.",
+          "Approved targeted options include gilteritinib, quizartinib, ivosidenib, olutasidenib, enasidenib, and gemtuzumab ozogamicin.",
+          "Menin inhibition is aimed at KMT2A-rearranged and NPM1-mutant leukemia with HOXA upregulation."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "2022 ELN genetic risk at diagnosis, excluding APL",
+        "caption": "Use this at the first marrow result to decide whether chemotherapy consolidation or early transplant is the plan.",
+        "columns": [
+          "Risk",
+          "Lesions that place the patient here",
+          "What it changes"
+        ],
+        "rows": [
+          [
+            "Favorable",
+            "t(8;21) or RUNX1::RUNX1T1; inv(16) or t(16;16)/CBFB::MYH11; NPM1 without FLT3-ITD; in-frame CEBPA bZIP mutation",
+            "Intermediate-dose cytarabine consolidation; transplant not routine in first remission"
+          ],
+          [
+            "Intermediate",
+            "NPM1 with FLT3-ITD; wild-type NPM1 with FLT3-ITD and no adverse lesion; t(9;11); other lesions not favorable or adverse",
+            "Allogeneic transplant in first remission is generally recommended, with more debate in younger patients"
+          ],
+          [
+            "Adverse",
+            "t(6;9), most KMT2A rearrangements, BCR::ABL1, MECOM/inv(3), loss of 5, 7, or 17p, complex or monosomal karyotype, TP53, and listed myelodysplasia-related mutations",
+            "Transplant in first remission; chemotherapy alone almost never cures"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Calling a case MDS solely because blasts are under 20% when PML::RARA, a core-binding-factor fusion, KMT2A, or NPM1 is present.",
+      "Giving daunorubicin 90 mg/m2 to patients older than 65.",
+      "Starting rasburicase without asking about glucose-6-phosphate dehydrogenase deficiency.",
+      "Treating high-risk APL with ATRA and arsenic alone and omitting immediate cytoreduction.",
+      "Missing differentiation syndrome and continuing ATRA through respiratory failure.",
+      "Using myeloid growth factors to try to rescue induction failure or to palliate disease that is not in remission.",
+      "Declaring cure because MRD is undetectable, or withholding transplant from adverse-risk disease because the marrow looks empty."
+    ],
+    "questions": [
+      {
+        "q": "A 58-year-old woman has newly diagnosed AML with inv(16) and a KIT mutation. She enters complete remission after 7+3. Which postremission plan best matches her risk?",
+        "choices": [
+          "Allogeneic transplant in first remission because KIT reclassifies core-binding-factor AML as adverse",
+          "Intermediate-dose cytarabine for several cycles, without routine first-remission transplant",
+          "Venetoclax plus azacitidine maintenance because she is over 55",
+          "Observation, because favorable genetics do not relapse after remission"
+        ],
+        "answer": 1,
+        "why": "Inv(16) is favorable-risk core-binding-factor AML. Concurrent KIT or FLT3 does not change that ELN category. Younger favorable-risk patients are consolidated with intermediate-dose cytarabine, and doses below 1 g/m2 are inferior. Transplant is reserved for non-favorable disease. Remission without further therapy almost always relapses, so observation is wrong, and venetoclax combinations are for unfit or lower-intensity pathways, not this fit favorable-risk remission."
+      },
+      {
+        "q": "A 44-year-old man presents with pancytopenia, promyelocytes full of granules, and a fibrinogen of 80 mg/dL. His leukocyte count is 28,000/μL. What is the immediate priority beyond supportive transfusions?",
+        "choices": [
+          "ATRA plus arsenic alone, because every APL is low risk if arsenic is used",
+          "ATRA plus prompt chemotherapy cytoreduction, because the leukocyte count defines high-risk disease",
+          "Wait for PML::RARA PCR before any differentiating agent",
+          "Single-agent arsenic, which does not cause differentiation syndrome"
+        ],
+        "answer": 1,
+        "why": "High-risk APL is defined by a presenting leukocyte count above 10,000/μL. These patients need immediate cytoreductive chemotherapy because ATRA can drive a rapidly rising count, differentiation syndrome, and fatal hemorrhage. ATRA plus arsenic is the new standard for low-risk disease and is superior to ATRA plus idarubicin there, but it is not sufficient by itself in high-risk disease. Arsenic can also cause differentiation syndrome, though less often than ATRA."
+      },
+      {
+        "q": "A 76-year-old woman with NPM1-mutated AML and FLT3-ITD is too frail for anthracyclines. She has a normal karyotype. Which statement about her initial therapy is most accurate?",
+        "choices": [
+          "Supportive care only is preferred because age over 75 precludes any disease-directed treatment",
+          "A hypomethylating agent or low-dose cytarabine plus venetoclax is a reasonable first treatment",
+          "High-dose cytarabine at 3 g/m2 is safer than 7+3 at this age",
+          "FLT3-ITD with NPM1 makes her favorable risk, so transplant is unnecessary even if she remits"
+        ],
+        "answer": 1,
+        "why": "Patients older than 75 or medically unfit for intensive therapy may receive azacitidine or decitabine, or low-dose cytarabine, plus venetoclax, with remission rates around 60%. Treatment is better than supportive care alone. High-dose cytarabine is a consolidation strategy for fitter patients, not a gentler induction. NPM1 with FLT3-ITD is intermediate, not favorable, risk. If she later became a transplant candidate, non-favorable disease would still be considered for allogeneic transplant up to about age 75."
+      },
+      {
+        "q": "During 7+3, a patient with AML has a temperature of 38.6°C and a neutrophil count of 200/μL. Blood pressure is stable, the catheter site is quiet, and he is not known to carry MRSA. What is the appropriate first antibiotic step?",
+        "choices": [
+          "Observe for 24 hours unless a culture turns positive",
+          "Start monotherapy with an antipseudomonal beta-lactam such as cefepime or piperacillin-tazobactam",
+          "Start vancomycin alone because fever in AML is usually gram-positive",
+          "Start liposomal amphotericin on the first day of fever"
+        ],
+        "answer": 1,
+        "why": "Fever in neutropenia is treated immediately after cultures and examination, including the catheter and the perirectal area. Acceptable monotherapy includes imipenem-cilastatin, meropenem, piperacillin-tazobactam, cefepime, or ceftazidime. Empiric vancomycin is added for catheter infection, gram-positive bacteremia before susceptibilities, shock, or known resistant pneumococci or MRSA, none of which are present here. Mold-active antifungals are considered if fever persists for four to seven days, not at the first temperature."
+      }
+    ],
+    "diagrams": [
+      "tls",
+      "neutropenia-clock",
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "107",
+      "108",
+      "110",
+      "111"
+    ]
+  },
+  {
+    "id": "110",
+    "number": 110,
+    "title": "Chronic Myeloid Leukemia",
+    "section": "hematopoietic",
+    "author": "Hagop Kantarjian, Elias Jabbour",
+    "minutes": 26,
+    "lede": "CML is a myeloproliferative stem-cell neoplasm driven by BCR::ABL1. Tyrosine kinase inhibitors have turned a once fatal chronic phase into a disease with near-normal survival and, for some, treatment-free remission.",
+    "bedside": "A 52-year-old man has a leukocyte count of 86,000/μL found on an insurance blood test. He feels well except for early satiety. The smear shows a left shift with myelocytes, a few blasts, and extra basophils. The spleen tip is palpable. Marrow cytogenetics show t(9;22). Before the first tablet, the team records the BCR::ABL1 transcript type, asks about diabetes, lung disease, and vascular events, and decides whether the goal is simply survival or a later attempt to stop therapy.",
+    "anchors": [
+      "CML is about 15% of leukemia, with roughly 2 cases per 100,000 people each year and a median age of 55–65 years.",
+      "The Philadelphia chromosome, t(9;22)(q34.1;q11.2), is present in more than 90% of classical cases and encodes p210 BCR::ABL1 in typical chronic-phase disease.",
+      "Before TKIs, median survival was 3–7 years. With imatinib, estimated 10-year survival exceeds 85%, and annual mortality has fallen to about 1–2%.",
+      "About 90% of patients present in chronic phase. Blastic phase is at least 30% blasts or sheets of blasts outside the marrow; lymphoid blast phase is about 25% of transformations.",
+      "A complete cytogenetic response is roughly BCR::ABL1 IS of 1% or less. Major molecular response is 0.1% or less. MR4 is 0.01% or less.",
+      "Frontline choices are imatinib 400 mg daily, dasatinib 100 mg or 50 mg daily, bosutinib 400 mg daily, and nilotinib 300 mg twice daily on an empty stomach.",
+      "T315I resists imatinib and the second-generation inhibitors and is treated with ponatinib or asciminib, with transplant strongly considered.",
+      "A durable deep molecular response for more than 2 years is associated with treatment-free remission in about half of attempts; five or more years raises that rate above 80%."
+    ],
+    "ideas": [
+      {
+        "term": "Philadelphia chromosome",
+        "gloss": "The minute chromosome 22 created by a balanced t(9;22) that fuses BCR to ABL1. The fusion is in hematopoietic cells, not stroma, and constitutively activates kinase signaling."
+      },
+      {
+        "term": "p210, p190, and p230",
+        "gloss": "Breakpoint position changes the protein. p210 is typical CML, p190 is usual in Ph-positive ALL and uncommon but adverse in CML, and p230 is rare and more indolent."
+      },
+      {
+        "term": "Major molecular response",
+        "gloss": "BCR::ABL1 transcripts at or below 0.1% on the International Scale. It lowers the risk of relapse and transformation but, once a complete cytogenetic response exists, does not by itself extend survival."
+      },
+      {
+        "term": "Treatment-free remission",
+        "gloss": "Planned stopping of a TKI after a long deep molecular response, with close PCR follow-up and restart if transcripts rise above 0.1% on two checks."
+      },
+      {
+        "term": "T315I",
+        "gloss": "The gatekeeper ABL1 kinase-domain mutation that blocks imatinib, dasatinib, nilotinib, and bosutinib. Ponatinib and asciminib retain activity."
+      },
+      {
+        "term": "Asciminib",
+        "gloss": "A STAMP inhibitor that binds the ABL1 myristoyl pocket and restores the autoinhibition lost when BCR fuses to ABL1, rather than competing at the ATP site."
+      }
+    ],
+    "path": [
+      {
+        "id": "biology",
+        "kicker": "Biology",
+        "title": "One fusion kinase is necessary, and usually sufficient, to start CML",
+        "body": "CML is defined by BCR::ABL1 in a myeloproliferative picture. The translocation joins ABL1 on 9q34 to BCR on 22q11 and is found in myeloid, erythroid, megakaryocytic, and monocytic cells, sometimes in mature B cells, rarely in mature T cells, and not in stroma. Breaks in the major BCR region produce e13a2 or e14a2 transcripts and the 210-kDa oncoprotein of ordinary CML. A more centromeric minor break yields e1a2 and p190, the protein in about two-thirds of Ph-positive ALL and a rare, worse form of CML. A telomeric micro break yields e19a2 and p230, which is indolent. Atypical ABL breaks such as e13a3 or e14a3 still make p210 but can be missed by routine PCR, so a negative PCR with a visible Philadelphia chromosome should prompt a search for an unusual transcript. The kinase autophosphorylates and drives RAS, MAP kinase, STAT, PI3K, and MYC signaling. Most inhibitors occupy the ATP pocket. Asciminib instead binds the myristoyl site that normally restrains ABL1 and is lost in the fusion. BCR::ABL1 can be detected at very low levels in many healthy adults and some infants, but not in cord blood, yet overt CML develops in only about 2 per 100,000 people each year. Ionizing radiation is the only established external risk and peaks 5–10 years after a large dose.",
+        "points": [
+          "Masked or complex variant Philadelphia chromosomes behave like a standard Ph chromosome if BCR::ABL1 is present.",
+          "Ph-negative, BCR::ABL1-positive disease responds to TKIs and follows a similar course.",
+          "Atypical CML, CMML, and MDS/MPN lack BCR::ABL1, do not respond to these TKIs, and have median survivals of about 2–3 years.",
+          "ASXL1, IKZF1, or RUNX1 mutations at diagnosis may predict a poorer TKI response and more blast-phase risk.",
+          "ASXL1 mutation is linked to recurrent cytopenias, dose holds, missed milestones, and earlier transplant."
+        ]
+      },
+      {
+        "id": "phases",
+        "kicker": "Natural history",
+        "title": "Chronic phase is stable until the genome becomes unstable",
+        "body": "Untreated CML is biphasic or triphasic: a long chronic phase, often an accelerated phase, then blast phase. About 90% of patients are still in chronic phase at diagnosis, and blasts are usually 5% or less. Historical accelerated-phase criteria include at least 15% peripheral blasts, at least 30% blasts plus promyelocytes, at least 20% basophils, clonal evolution beyond the Philadelphia chromosome, or platelets under 100 × 10^9/L unrelated to therapy. Blast phase is at least 30% blood or marrow blasts, or sheets of blasts in skin, soft tissue, or bone. About 60% of blast phase is myeloid and about 25% is lymphoid. Lymphoid blast phase can respond to ALL-type chemotherapy such as hyper-CVAD plus a TKI. BCR::ABL1 itself creates genetic instability. Extra Philadelphia chromosomes, trisomy 8, isochromosome 17 or 17p loss, 20q deletion, and 3q26 changes, plus TP53, RB1, RUNX1, and p16 lesions, accompany transformation. TKIs stabilize the genome. Any blast transformation is now about 5–6% at 10 years, sudden blast phase after the third year is rare in patients who stay on therapy, and second-generation inhibitors cut early transformation from 4–6% with imatinib to 1–2%. De novo accelerated phase now has an estimated 8-year survival of 60–70% on a TKI, still worse than high-risk chronic phase.",
+        "points": [
+          "Marrow blasts or basophils can be much higher than the blood count in about 10% of patients, so diagnosis needs a marrow.",
+          "Grade 3–4 reticulin fibrosis is common at diagnosis and usually resolves on a TKI; it is no longer an adverse marker.",
+          "Additional chromosomal abnormalities at diagnosis, especially trisomy 8, a double Ph, or chromosome 17 changes, were historically adverse.",
+          "Failure today is usually cytogenetic relapse, then hematologic relapse, then transformation, not a sudden blast crisis.",
+          "About 5–10% of patients present already in accelerated or blast phase."
+        ]
+      },
+      {
+        "id": "presentation",
+        "kicker": "Diagnosis",
+        "title": "Leukocytosis and the marrow karyotype make the diagnosis",
+        "body": "Where screening blood counts are common, 50–60% of patients are found incidentally, often with only fatigue. Where access is limited, splenomegaly, anemia, weight loss, and high-risk disease are more frequent. Splenomegaly is the main finding. Hepatomegaly occurs in 5–10%, nodes in about 5%, and other extramedullary disease in about 2%. Untreated leukocyte counts run from 10 to 500 × 10^9/L, with a left shift, often increased basophils or eosinophils, common thrombocytosis, and anemia in about one-third. Thrombocytopenia is uncommon and suggests acceleration or another diagnosis. High basophils can release histamine and cause itching, diarrhea, flushing, or ulcers. Extreme counts can cause priapism, visual change, dyspnea, or thrombosis. The marrow is hypercellular with a myeloid-to-erythroid ratio of 15–20 to 1, and the leukocyte alkaline phosphatase score is low. G-banding finds t(9;22) in about 90%. FISH and PCR estimate burden and can be done on blood, but they miss additional chromosomal abnormalities and can be falsely high or low, so the diagnostic test remains a marrow karyotype. Record the transcript at diagnosis. A partial cytogenetic response is 35% or fewer Ph-positive metaphases, roughly IS 10% or less. Complete cytogenetic response is 0% Ph-positive metaphases, roughly IS 1% or less. Major molecular response is 0.1% or less, MR4 is 0.01% or less, and MR4.5 is 0.0032% or less.",
+        "points": [
+          "Sokal low, intermediate, and high risk still appear in older series, but treatment response now outweighs those baseline models.",
+          "About 5–10% have additional chromosomal abnormalities in the Ph-positive clone at diagnosis.",
+          "FISH cannot replace the diagnostic karyotype.",
+          "Ten to 15% of responding patients later grow chromosomal changes in Ph-negative cells; most vanish, but rare chromosome 5 or 7 clones become MDS or AML.",
+          "ETV6::ABL1, t(9;22)(q34;p13), is classified with eosinophilic MPN and may respond better to a second-generation TKI."
+        ]
+      },
+      {
+        "id": "frontline",
+        "kicker": "Frontline therapy",
+        "title": "Four TKIs match for survival; comorbidities pick the tablet",
+        "body": "Six oral BCR::ABL1 inhibitors are approved: imatinib, nilotinib, dasatinib, bosutinib, ponatinib, and asciminib. Imatinib, dasatinib, bosutinib, and nilotinib are all acceptable first treatments. Imatinib produces a 10-year major molecular response rate around 90%, a deep molecular response around 80%, survival around 82%, and relative survival around 92%. About 25% change drugs, 10% for resistance and 15% for other reasons, and the 10-year blast-phase rate is 5.8%. ENESTnd, DASISION, and BFORE showed faster molecular responses and fewer early transformations, but no survival gain. Choose by goal, cost, and comorbidity. If survival is the goal, any of the four is reasonable and generic imatinib is often enough. If treatment-free remission or high-risk chronic phase is the goal, a second-generation drug is preferred. Avoid dasatinib after lung injury, nilotinib after pancreatitis, diabetes, or vaso-occlusive disease, and bosutinib after liver, kidney, or serious gut disease. Standard starts are imatinib 400 mg daily, dasatinib 100 mg daily, bosutinib 400 mg daily after a short ramp to limit early diarrhea, and nilotinib 300 mg twice daily fasting. Dasatinib 50 mg daily is as effective up front and less toxic. A frontline trial found a higher 12-month major molecular response with asciminib than with an investigator-chosen TKI, mainly against imatinib. After MR2, a lower dose usually holds the response.",
+        "points": [
+          "Second-generation drugs are many times more potent than imatinib in preclinical assays.",
+          "Serious adverse effects occur in under 5–10% of patients, but lifetime exposure uncovers vascular, pleural, and organ toxicity.",
+          "Dasatinib 100 mg daily causes pleural effusions in 10–25% and pulmonary hypertension in under 5%; 50 mg cuts those rates.",
+          "Nilotinib’s 10-year cumulative cardiovascular complication rate at full dose is 25–35%.",
+          "Imatinib and bosutinib have the lowest rates of arterio-occlusive events."
+        ]
+      },
+      {
+        "id": "milestones",
+        "kicker": "Response",
+        "title": "Cytogenetic remission is the survival endpoint; deep remission allows a stop",
+        "body": "The only response consistently tied to longer survival is a complete cytogenetic response by 12 months of imatinib, and its persistence. Failure to reach it, or a later cytogenetic or hematologic relapse, is treatment failure and a reason to change therapy after confirming adherence. Major molecular response lowers events and transformation but does not further lengthen survival once the karyotype is clear, because salvage at cytogenetic relapse is effective. Lack of a major or deep molecular response is therefore not, by itself, a reason to change drug or proceed to transplant. A deep response for more than 2 years is associated with treatment-free remission in about half of attempts, and for more than 5 years in more than 80%. Best candidates have low- or intermediate-risk chronic phase, a standard e13a2 or e14a2 transcript, and years of documented deep response. After stopping, check PCR every 1.5–2 months at first, then less often, and restart only if the International Scale result exceeds 0.1% twice. Transcripts above 10% at 6 months or above 1% at 12 months define resistance, yet many patients who miss older milestones still survive well. Monitor until a complete cytogenetic response, then about every 6 months by blood PCR. Sequence the kinase domain at resistance; about half of such patients have a mutation.",
+        "points": [
+          "Do not chase a complete molecular response in a patient already in a stable major response just to switch drugs.",
+          "A temporary stop can be used for a planned pregnancy once a deep response is secure.",
+          "Second-generation TKIs and imatinib are similar in lower-risk disease.",
+          "About 60–80% of patients can reach a durable MR4, so roughly 30–60% might eventually attempt treatment-free remission.",
+          "Cytogenetic relapse on imatinib is the signal to change TKI, not a slow drift that stays below 1%."
+        ]
+      },
+      {
+        "id": "resistance",
+        "kicker": "Resistance",
+        "title": "Match the mutation, and do not trade one second-generation drug for another",
+        "body": "More than 100 ABL1 kinase-domain mutations can impair drug binding. Before switching, sequence the domain. Y253H, E255K/V, and F359V/C/I respond better to dasatinib or bosutinib. V299L, T315A, and F317L/F/I/C respond better to nilotinib. T315I requires ponatinib or asciminib and serious thought about allogeneic transplant. After imatinib, any second-generation inhibitor is effective salvage. After one second-generation inhibitor fails, another second-generation drug gives a complete cytogenetic response in only 10–20% unless a mutation points to it, so ponatinib is indicated. Third-line ponatinib has produced MR2 rates around 50–60%, major molecular response around 40%, and 5-year survival of 70–75%. Start at 45 mg and drop to 15 mg once MR2 is reached. Asciminib is approved in the third line and for T315I, at 40 mg twice daily or 80 mg daily, and at 200 mg twice daily for T315I. Salvage doses are otherwise dasatinib 100 mg, nilotinib 400 mg twice daily, and bosutinib 500 mg. Chronic-phase transplant survival is 50–70%, but early mortality is 5–30% and late complications continue. Consider it after second-generation resistance or with T315I rather than an indefinite third-generation drug. Cure falls to 30–50% in accelerated phase, 40–50% in second chronic phase, and 20% or less in blast phase. A TKI or donor lymphocyte infusion can recapture posttransplant molecular relapse.",
+        "points": [
+          "Omacetaxine is an option after at least two TKIs have failed.",
+          "Older patients with transcripts still at 1–10% after two years can have acceptable CML-specific survival without transplant.",
+          "Hydroxyurea, 0.5–10 g daily, still controls counts between definitive therapies.",
+          "Busulfan is now mainly a transplant preparative drug because of delayed marrow, lung, and heart toxicity.",
+          "Prohibitive toxicities that force a switch include recurrent effusions, vaso-occlusion, pulmonary hypertension, pancreatitis, and severe colitis."
+        ]
+      },
+      {
+        "id": "special",
+        "kicker": "Special situations",
+        "title": "Blast phase, pregnancy, and the price of a daily pill",
+        "body": "Accelerated or blast phase is treated with a second- or third-generation TKI, alone or with chemotherapy, to shrink the burden before transplant. Single-agent major hematologic responses are 30–50% in accelerated phase and 20–30% in blast phase, and cytogenetic responses in blast phase are uncommon and brief. Lymphoid blast phase treated with ALL-type chemotherapy plus a TKI reaches complete response in about 70% and a median survival around 3 years, versus historical survivals of 12–18 months. Nonlymphoid blast phase plus AML-type chemotherapy reaches remission in 30–50% with median survival around 12 months. De novo accelerated phase may do well on a TKI alone, with estimated 8-year survival around 75%, whereas evolution out of chronic phase should move to transplant. Stop a TKI as soon as pregnancy is known. First-trimester malformations are reported in 2–10% with imatinib and 10–12% with dasatinib. Leukapheresis can control dangerous early leukocytosis, and hydroxyurea can follow. Imatinib, not dasatinib, may be considered after 20 weeks. Where TKIs are affordable, 10-year survival exceeds 85%; SEER 5-year survival is about 70%, and worldwide 10-year survival is likely under 50% if drugs are unaffordable. Generic imatinib is a sound survival-focused start, and generic dasatinib fits when stopping therapy later is the goal.",
+        "points": [
+          "Soft accelerated phase, such as clonal evolution alone, can respond to a single TKI.",
+          "Combinations in accelerated phase often pair a TKI with low-dose cytarabine, decitabine, interferon, or hydroxyurea.",
+          "About 5% of patients in response develop chromosomal abnormalities in Ph-negative cells; under 1% evolve into another myeloid neoplasm.",
+          "In emerging regions, high-risk and advanced-phase presentations are more common, so published survival may not apply.",
+          "Ponatinib’s vascular toxicity and cost both argue for using it with a plan, not indefinitely by default."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Which TKI fits this patient",
+        "caption": "Pick the first drug from the goal and the organ you most need to protect, then confirm the transcript before the first PCR.",
+        "columns": [
+          "Situation",
+          "Preferred direction",
+          "Avoid or use caution"
+        ],
+        "rows": [
+          [
+            "Survival is the only goal",
+            "Any frontline TKI; generic imatinib is sufficient",
+            "Do not switch a responding patient only to chase a deeper response"
+          ],
+          [
+            "Young patient, treatment-free remission desired, or high-risk chronic phase",
+            "Second-generation TKI; generic dasatinib 50 or 100 mg is a practical option",
+            "Imatinib is acceptable but reaches deep responses more slowly"
+          ],
+          [
+            "Prior lung disease",
+            "Imatinib, nilotinib, or bosutinib",
+            "Dasatinib, because of effusions and pulmonary hypertension"
+          ],
+          [
+            "Diabetes, pancreatitis, or arterial disease",
+            "Imatinib or bosutinib",
+            "Nilotinib and ponatinib"
+          ],
+          [
+            "Liver, kidney, or inflammatory bowel disease",
+            "A drug other than bosutinib",
+            "Bosutinib diarrhea, hepatitis, and renal dysfunction"
+          ],
+          [
+            "T315I or failure of two prior TKIs",
+            "Ponatinib or asciminib, and discuss transplant",
+            "Another second-generation ATP-site inhibitor"
+          ]
+        ]
+      },
+      {
+        "title": "Molecular milestones on the International Scale",
+        "caption": "Use blood PCR to translate the old karyotype targets once the transcript type is known.",
+        "columns": [
+          "Name",
+          "BCR::ABL1 IS",
+          "How to use it"
+        ],
+        "rows": [
+          [
+            "Partial cytogenetic response",
+            "About 10% or less",
+            "Early marker; not the survival endpoint"
+          ],
+          [
+            "Complete cytogenetic response, MR2",
+            "About 1% or less",
+            "The response tied to longer survival; aim by 12 months"
+          ],
+          [
+            "Major molecular response, MR3",
+            "0.1% or less",
+            "Fewer events; not a reason to change drug if already at MR2"
+          ],
+          [
+            "MR4 / MR4.5",
+            "0.01% or less / 0.0032% or less",
+            "Depth required before a treatment-free remission attempt"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Diagnosing CML from a low-level PCR or FISH result without a marrow karyotype.",
+      "Calling a follow-up PCR negative in a patient whose diagnostic transcript was an atypical e13a3, e14a3, or e19a2 fusion.",
+      "Switching a tolerant, responding patient to a new TKI because a milestone was only almost met.",
+      "Restarting therapy during a treatment-free attempt for any detectable transcript rather than a confirmed rise above 0.1%.",
+      "Using dasatinib in chronic lung disease or nilotinib in a patient with diabetes and coronary disease.",
+      "Continuing a TKI through the first trimester.",
+      "Trading one failed second-generation inhibitor for another when no mutation supports that swap."
+    ],
+    "questions": [
+      {
+        "q": "A woman with chronic-phase CML has been on dasatinib for 6 years with BCR::ABL1 undetectable at MR4.5 for 3 years. She wants to attempt treatment-free remission. Which monitoring plan is appropriate?",
+        "choices": [
+          "Stop the drug and check a PCR only if symptoms or the blood count change",
+          "Stop and check PCR every 1.5–2 months at first, restarting if the level exceeds 0.1% on two measurements",
+          "Stop only if she also receives a year of interferon",
+          "Do not stop, because treatment-free remission requires a transplant first"
+        ],
+        "answer": 1,
+        "why": "A deep molecular response lasting more than 2 years, ideally after at least 5 years of TKI in chronic phase with a quantifiable transcript, is the setting in which treatment-free remission is attempted. Early molecular checks are every 1.5–2 months. The drug is restarted for a confirmed rise above 0.1% on the International Scale, not for the first barely detectable transcript. Interferon and transplant are not required before a stop in this situation."
+      },
+      {
+        "q": "After 14 months of imatinib, BCR::ABL1 is 8% IS and a kinase-domain assay shows T315I. What is the most appropriate disease-directed change?",
+        "choices": [
+          "Increase imatinib to 800 mg",
+          "Switch to nilotinib 400 mg twice daily",
+          "Switch to ponatinib or asciminib and refer to discuss allogeneic transplant",
+          "Add hydroxyurea and continue imatinib, because T315I is only a sequencing artifact"
+        ],
+        "answer": 2,
+        "why": "Transcripts above 1% after 12 months meet a resistance definition, and T315I is the gatekeeper mutation that prevents binding of imatinib and of dasatinib, nilotinib, and bosutinib. Ponatinib and asciminib are active against T315I. Because relying on a third-generation inhibitor alone can be toxic and costly, allogeneic transplant should be considered at the same time. Dose escalation of imatinib does not overcome this mutation."
+      },
+      {
+        "q": "A 34-year-old woman on nilotinib learns she is 7 weeks pregnant. Her last BCR::ABL1 was 0.4%. What should she do with the TKI?",
+        "choices": [
+          "Continue nilotinib through the first trimester because stopping risks blast crisis within days",
+          "Stop the TKI now; use leukapheresis if leukostasis occurs, and hydroxyurea later if counts must be controlled",
+          "Switch immediately to dasatinib, which has a lower malformation rate",
+          "Schedule transplant in the first trimester so the drug can be stopped"
+        ],
+        "answer": 1,
+        "why": "TKIs in the first trimester are associated with fetal malformations, about 2–10% in imatinib series and 10–12% with dasatinib, so the drug is stopped as soon as pregnancy is recognized. Leukapheresis treats severe symptomatic leukocytosis early, and hydroxyurea can be used afterward until delivery. Imatinib, not dasatinib, has been considered after 20 weeks when treatment is required. Transplant is not the bridge for an unplanned early pregnancy."
+      },
+      {
+        "q": "A man with newly diagnosed chronic-phase CML has chronic obstructive lung disease and diabetes. Survival, not treatment-free remission, is his stated goal. Which frontline choice best fits the chapter’s guidance?",
+        "choices": [
+          "Dasatinib 100 mg daily, because it is the most potent",
+          "Nilotinib 300 mg twice daily, because it is preferred in diabetes",
+          "Imatinib 400 mg daily",
+          "Ponatinib 45 mg daily, to prevent early resistance"
+        ],
+        "answer": 2,
+        "why": "When survival is the goal, imatinib, dasatinib, bosutinib, and nilotinib produce similar long-term survival, so generic imatinib is a sound and affordable start. Dasatinib is avoided after lung disease because of pleural effusions and pulmonary hypertension. Nilotinib is avoided when diabetes or vascular disease is present. Ponatinib is not a routine frontline drug; it is for resistant disease, including T315I, and carries substantial arterio-occlusive risk."
+      }
+    ],
+    "diagrams": [
+      "philadelphia",
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "108",
+      "109",
+      "111",
+      "115"
+    ]
+  },
+  {
+    "id": "111",
+    "number": 111,
+    "title": "Acute Lymphoid Leukemia",
+    "section": "hematopoietic",
+    "author": "Dieter Hoelzer",
+    "minutes": 22,
+    "lede": "Adult ALL is a disease of lymphoid blasts whose immunophenotype, Philadelphia status, and measurable residual disease decide whether chemotherapy, a kinase inhibitor, antibody therapy, or transplant comes next.",
+    "bedside": "A 28-year-old man has two weeks of fatigue, night sweats, and a mediastinal mass. His hemoglobin is 8.1 g/dL, platelets 22,000/μL, and the leukocyte count 64,000/μL with blasts. The blasts mark as T lineage, with cytoplasmic CD3 and CD7. Before induction, the team sends cytogenetics and a next-generation panel, plans a lumbar puncture once the platelet count is safe, and starts a short glucocorticoid pre-phase so tumor lysis and the subtype results can be sorted before full chemotherapy.",
+    "anchors": [
+      "ALL is the most common childhood cancer, with a peak at ages 3–4. Adult incidence is about 0.7–1.8 per 100,000 per year and rises again in older adults.",
+      "About half of elderly B-lineage ALL is Philadelphia chromosome positive. Ph-like ALL is BCR::ABL1 negative but kinase-activated, in 10% of children and 25–30% of young adults.",
+      "More than 70% of adult ALL is B lineage and about 25% is T lineage. Mature B-ALL, or Burkitt leukemia, is 3–4% of adults.",
+      "Molecular remission is MRD at or below 0.01%. MRD-negative patients after induction have disease-free survival around 70%, versus under 40% if MRD remains positive.",
+      "Current regimens produce complete remission in 80–90% overall, above 90% in standard risk and about 60% in high risk.",
+      "Maintenance with 6-mercaptopurine and methotrexate lasts 2–2.5 years, except Burkitt leukemia, which needs only 6–12 months. Ph-positive disease also continues a TKI.",
+      "With imatinib, Ph-positive complete remission rose to 80–90% and 5- to 10-year survival to 50–70%, from about 10% with chemotherapy alone in the pre-imatinib era.",
+      "A chemotherapy-free pilot of dexamethasone, dasatinib, and blinatumomab in Ph-positive ALL reported a 98% complete remission rate."
+    ],
+    "ideas": [
+      {
+        "term": "Common ALL",
+        "gloss": "The most frequent adult B-lineage subtype, marked by CD10 without cytoplasmic or surface immunoglobulin. It often carries BCR::ABL1 and relapses late, sometimes out to 5–7 years."
+      },
+      {
+        "term": "Early T-precursor ALL",
+        "gloss": "An immature T-ALL lacking CD1a and CD8, with weak CD5 and at least one myeloid or stem-cell marker. It is treated intensively, often with nelarabine, and transplant is usual."
+      },
+      {
+        "term": "Ph-like ALL",
+        "gloss": "BCR::ABL1-negative disease with a kinase-activated expression pattern, often IKZF1 deletion, overexpression of cytokine-like receptor-2, and rearrangements of ABL1, JAK2, or PDGFRB. Targeted inhibitors have had limited success in adults so far."
+      },
+      {
+        "term": "Measurable residual disease",
+        "gloss": "Leukemia below the sight of the microscope, detected by flow cytometry, immunoglobulin or T-cell receptor sequencing, or a fusion transcript. A level above 0.01% after induction pushes patients toward transplant."
+      },
+      {
+        "term": "Blinatumomab",
+        "gloss": "A bispecific antibody that links CD3 on T cells to CD19 on B lymphoblasts. It converts many MRD-positive patients to MRD negativity and is moving into frontline regimens."
+      },
+      {
+        "term": "Pre-phase",
+        "gloss": "Five to seven days of glucocorticoid, sometimes with vincristine or cyclophosphamide, started before full induction to lower tumor burden, treat infection, and wait for genetics."
+      }
+    ],
+    "path": [
+      {
+        "id": "diagnosis",
+        "kicker": "Diagnosis",
+        "title": "Lineage comes from markers, not from the smear alone",
+        "body": "The malignant clone arises from marrow or lymphoid progenitors. Patients usually seek care for fatigue, infection, or bleeding from marrow failure, not for bulky nodes. The white-cell count is low or normal in about 40% of adults, and about 16% exceed 100 × 10^9/L. About 8% have no circulating blasts, so an automated counter can miss the diagnosis. Nearly one-third have hemoglobin below 7–8 g/dL. Platelets under 20 × 10^9/L and neutrophils under 0.5 × 10^9/L each occur in about one-fifth. The marrow is packed, with more than 90% blasts in about 70%. A biopsy separates ALL from AML. Immunophenotype then assigns B or T lineage; a marker is positive when more than 20% of cells stain. B-lineage disease is over 70% of adult ALL and is HLA-DR, TdT, and CD19 positive. Pro-B ALL is about 12%, often CD10 negative, myeloid-marker positive, and associated with t(4;11). Common ALL is CD10 positive and about half of cases. Pre-B ALL expresses cytoplasmic immunoglobulin. Mature B-ALL is surface-immunoglobulin positive, TdT negative, and Burkitt leukemia, with MYC translocations and frequent organ and CNS disease. T-ALL, about a quarter of adults, expresses CD7 and cytoplasmic or surface CD3. Early, cortical, and mature T stages are separated by CD1a and surface CD3.",
+        "points": [
+          "FAB L1 and L2 morphology do not change treatment. L3 morphology suggests mature B-ALL.",
+          "Biphenotypic and bilineage leukemias are ambiguous; pediatric data favor starting with an ALL regimen.",
+          "Secondary ALL is increasingly seen after alkylators or topoisomerase inhibitors, often given for a prior myeloid neoplasm or breast cancer.",
+          "Down syndrome raises leukemia risk about 20-fold. Other congenital risks include Klinefelter, Fanconi, Bloom, ataxia-telangiectasia, and neurofibromatosis.",
+          "Collect diagnostic marrow for the patient’s own MRD markers before treatment erases them."
+        ]
+      },
+      {
+        "id": "genetics",
+        "kicker": "Genetics and MRD",
+        "title": "Philadelphia status and residual disease outrank the opening blood count",
+        "body": "Every new ALL needs cytogenetics, FISH, and molecular testing. Ph-positive disease is t(9;22) with BCR::ABL1 and is about 25% of adult B-ALL, rising to about half of elderly B-lineage cases. Other named lesions include t(4;11)/MLL-AF4 and t(1;19)/PBX-E2A. Ph-like, or BCR::ABL1-like, ALL shares the expression pattern and IKZF1 loss of Ph-positive disease and activates ABL-class kinases, JAK2, or PDGFRB, but it is BCR::ABL1 negative. It occurs in about 10% of children and 25–30% of young adults and does not keep rising with age the way Ph-positive ALL does. NOTCH1 is mutated in about half of T-ALL. MRD methods detect 0.1–0.001% disease by aberrant flow phenotypes, rearranged antigen-receptor genes, or fusion transcripts, and next-generation or droplet PCR can go deeper. Phenotypes are patient-specific and trackable in up to 95%. Complete hematologic remission is under 5% blasts. Molecular remission is MRD at or below 0.01%, one leukemic cell in 10,000 marrow cells. That molecular remission is the strongest prognostic factor: disease-free survival is about 70% if it is reached after induction and under 40% if not. Patients with molecular failure should receive targeted therapy to lower the burden and then allogeneic transplant when possible. Standard risk means no risk factor. High risk means one or more, and those patients are the usual candidates for transplant in first remission.",
+        "points": [
+          "Common ALL tends to relapse late, up to 5–7 years. Mature B-ALL relapses early, within 1–1.5 years.",
+          "T-ALL often presents young, with a mediastinal mass in about 60% and CNS disease in up to 10%.",
+          "Pro-B ALL frequently has a very high white-cell count and an MLL rearrangement.",
+          "Cortical T-ALL has the best T-lineage survival and often avoids transplant. Early and mature T-ALL more often need it.",
+          "Most relapse risk is in the first 2 years and is uncommon after 5 years."
+        ]
+      },
+      {
+        "id": "chemotherapy",
+        "kicker": "Chemotherapy",
+        "title": "Pre-phase, induction, consolidation, then years of maintenance",
+        "body": "Start treatment as soon as ALL is recognized and adapt it when the subtype, especially Ph status, returns. A pre-phase of prednisone 20–60 mg or dexamethasone 6–16 mg daily, sometimes with vincristine or cyclophosphamide, lasts about 5–7 days. It reduces tumor lysis, allows transfusions and infection treatment, and buys time for genetics. Induction is built on vincristine, a glucocorticoid, and an anthracycline, with or without cyclophosphamide or cytarabine. L-asparaginase is the only ALL-specific drug; the pegylated form depletes asparagine for longer. Dexamethasone is often preferred because it enters the CNS and hits resting blasts. Complete remission is now 80–90% overall. Two schedules dominate. European trials use a pediatric-style Berlin-Frankfurt-Münster backbone. Many U.S. centers use hyper-CVAD, two alternating blocks repeated for eight cycles. Consolidation is typically six to eight courses and includes high-dose methotrexate, 1–1.5 g/m2 and sometimes 3–5 g/m2, and high-dose cytarabine, because both reach sanctuary sites. Maintenance with 6-mercaptopurine and methotrexate, plus intrathecal therapy, is mandatory for 2–2.5 years in B- and T-ALL. Burkitt leukemia stops at 6–12 months and does not need maintenance or transplant when short intensive rituximab-containing cycles are used; survival in that subset is 80–90%. Ph-positive maintenance includes the same TKI used earlier, including after transplant, for 2–2.5 years guided by MRD. Pediatric-inspired schedules give adolescents and young adults survival of 70–80%.",
+        "points": [
+          "Rituximab is added for CD20-positive B-lineage disease, and nelarabine for T-lineage disease.",
+          "Standard-risk adults can exceed 70% survival with chemotherapy alone. High-risk survival has risen from 20–30% to above 50%.",
+          "Palliative therapy in the elderly gives only about a 40% remission rate and an early death rate of 24%.",
+          "Less intensive glucocorticoid, vincristine, and asparaginase schedules for older adults cut early death below 10% and raise remission toward 90%.",
+          "Frail patients older than 70–75 still have survival under 10% on chemotherapy alone."
+        ]
+      },
+      {
+        "id": "cns-transplant",
+        "kicker": "CNS and transplant",
+        "title": "Protect the spinal fluid, and transplant the patients who stay MRD positive",
+        "body": "CNS prophylaxis is required in every adult ALL. Options are intrathecal methotrexate, alone or with cytarabine and a glucocorticoid, systemic high-dose methotrexate or cytarabine, and cranial irradiation of 18–24 Gy. Combined approaches have lowered CNS relapse to 2–5%. The first lumbar puncture is done only if platelets exceed 20 × 10^9/L and there is no active bleeding, and intrathecal methotrexate is given at that tap so blood is not seeded into the CSF. CNS disease is at least 5 cells/μL or blasts in the fluid. It is present at diagnosis in 5–10% of adults, up to 10–15% in mature B-ALL and up to 10% in T-ALL. Treat with systemic therapy plus intrathecal doses several times a week until the fluid is clear. CNS disease at diagnosis does not itself worsen survival. CNS relapse almost always has marrow disease or positive MRD and is rarely cured without allogeneic transplant. Imatinib and nilotinib enter CSF poorly, whereas dasatinib and probably ponatinib do, and most antibodies do not, so intrathecal therapy continues. Allogeneic transplant remains central for high-risk or MRD-positive adults in first remission, with survival of 50% or better. Transplant-related mortality has fallen from 20–30% to 10–15%. Standard-risk patients in sustained molecular remission should not be transplanted in first remission. For relapsed disease, allogeneic transplant is still the established curative path.",
+        "points": [
+          "There is debate about puncturing before remission versus at diagnosis; either way, give intrathecal methotrexate with the first tap.",
+          "Peripheral-blood stem cells are now the usual graft.",
+          "Matched unrelated and haploidentical donors are used when a sibling is unavailable.",
+          "Extramedullary relapse is treated with the same systemic program plus local therapy if a mass remains.",
+          "Pediatric-inspired AYA therapy deliberately reduces the fraction of patients taken to transplant."
+        ]
+      },
+      {
+        "id": "ph-tki",
+        "kicker": "Ph-positive disease",
+        "title": "A kinase inhibitor changed a nearly incurable subset",
+        "body": "Ph-positive ALL is about 25% of adult B-ALL and about half of elderly B-lineage cases. Before imatinib, remission rates were 60–70%, chemotherapy survival was about 10%, and survival after transplant was about 30%. Imatinib raised remission to 80–90%, BCR::ABL1 negativity from 5% to 50%, and 5- to 10-year survival to 50–70%. Dasatinib and nilotinib give faster, deeper molecular responses that appear to improve survival. Ponatinib covers mutations that resist earlier inhibitors, particularly T315I. Transplant in first remission still produces 5-year survival of 60–70% and remains a good adult option. In older patients, low-intensity chemotherapy plus dasatinib remits more than 90%. Adding the CD22 conjugate inotuzumab, or dropping chemotherapy for dexamethasone, dasatinib, and blinatumomab, has pushed remission above 90%. That chemotherapy-free pilot reported 2-year overall and disease-free survival of 95% and 88%. Blinatumomab can eliminate Ph-positive cells that carry resistant kinase mutations. Maintenance and posttransplant therapy should continue a TKI, usually the one used during induction, for 2–2.5 years and should be guided by MRD. Ph-like ALL can be approached with dasatinib or ponatinib for ABL-class fusions and ruxolitinib for JAK2 fusions, but adult results remain limited, with survival at or below 50% in the summarized series.",
+        "points": [
+          "Imatinib and nilotinib cross into CSF poorly; dasatinib and probably ponatinib do better.",
+          "Asciminib is also listed among BCR::ABL1 inhibitors for this disease.",
+          "Do not omit a TKI after transplant.",
+          "Switch or interrupt the TKI when toxicity appears rather than abandoning the whole program.",
+          "Ph-like disease is BCR::ABL1 negative, so a negative Philadelphia test does not end the kinase workup."
+        ]
+      },
+      {
+        "id": "antibodies",
+        "kicker": "Immunotherapy",
+        "title": "CD19, CD20, and CD22 are now part of frontline planning",
+        "body": "B-lineage blasts express CD19 and CD22, and many express CD20. Rituximab at 375 mg/m2 raised Burkitt survival above 80% and is used in most B-ALL regimens. CD20 is present on 86–100% of Burkitt blasts but only 30–40% of B-precursor blasts. Inotuzumab ozogamicin, a CD22 antibody linked to calicheamicin, produced a 66% remission rate in relapsed or refractory ALL, better than standard chemotherapy, and is now used in first-line Ph-positive and Ph-negative programs. Hepatotoxicity, including veno-occlusive disease after transplant, is limited by fewer cycles and a lower dose. Blinatumomab links CD19 and CD3 so the patient’s T cells kill B lymphoblasts. It converts 70–80% of MRD-positive patients to MRD negativity, and about 25% of those who reach MRD negativity survive with no further therapy. CD19 CAR T cells produce remission in 67–91% of heavily pretreated adults, with MRD negativity in 60–81% of responders and survival of 50% or more at two years or beyond. They clear CNS and other extramedullary sites. They were introduced as a bridge to transplant, but that step may be unnecessary. CD19 loss is the main escape after blinatumomab or CAR T cells. Cytokine release and neurotoxicity are worse after CAR T cells than after blinatumomab. T-ALL still has no approved antibody or cell therapy. Nelarabine plus chemotherapy remains the T-specific standard, with gamma-secretase, bortezomib, venetoclax, and HDAC inhibitors under study.",
+        "points": [
+          "Epratuzumab and moxetumomab are other CD22-directed antibodies named in the chapter.",
+          "Ofatumumab is an alternative CD20 antibody.",
+          "Checkpoint inhibitors, proteasome inhibitors, and BCL2 inhibitors are adjuncts, not the current backbone.",
+          "About half of adults with ALL already survive 5–10 years.",
+          "Frontline regimens increasingly add these agents because immunotherapy deaths are fewer than transplant deaths."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Adult ALL: what recent programs can achieve",
+        "caption": "Match the subtype and the age band to the intensity of chemotherapy, immunotherapy, and transplant rather than using one regimen for every adult.",
+        "columns": [
+          "Group",
+          "Approach highlighted in the chapter",
+          "Overall survival"
+        ],
+        "rows": [
+          [
+            "Burkitt leukemia",
+            "Short intensive chemotherapy plus rituximab; no transplant or maintenance",
+            "80–90%"
+          ],
+          [
+            "Ph-negative B-ALL, adolescents and young adults",
+            "Pediatric-inspired therapy, little or no transplant",
+            "At least 70–80%"
+          ],
+          [
+            "Ph-negative B-ALL, about 45–55 years",
+            "Intensive chemotherapy with or without transplant",
+            "50–60%"
+          ],
+          [
+            "Ph-negative B-ALL, 55–70 years",
+            "Less intensive chemotherapy plus immunotherapy",
+            "About 30%"
+          ],
+          [
+            "Frail, older than 70–75",
+            "Various low-intensity approaches",
+            "10% or less"
+          ],
+          [
+            "Ph-positive B-ALL",
+            "Intensive chemotherapy plus a TKI, with or without transplant",
+            "60–70%"
+          ],
+          [
+            "Cortical T-ALL",
+            "Intensive chemotherapy plus nelarabine, usually without transplant",
+            "70–84%"
+          ],
+          [
+            "Early or mature T-ALL",
+            "Intensive chemotherapy plus nelarabine and transplant",
+            "About 30–50%"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Skipping lumbar puncture, or performing it while platelets are below 20 × 10^9/L without correcting them.",
+      "Using imatinib or nilotinib as if they protect the CNS as well as dasatinib does.",
+      "Omitting maintenance in B- or T-ALL, or continuing it for years in Burkitt leukemia.",
+      "Transplanting a standard-risk patient who is already in a sustained molecular remission.",
+      "Assuming an MRD-negative marrow after induction means relapse will not occur.",
+      "Ignoring CD19-negative escape after blinatumomab or CAR T cells.",
+      "Treating older adults with either purely palliative care or unmodified intensive chemotherapy, both of which carry early death rates above 20%."
+    ],
+    "questions": [
+      {
+        "q": "A 63-year-old woman with B-ALL has BCR::ABL1 and enters morphologic remission, but marrow MRD is 0.2% after induction. What is the most appropriate next strategy?",
+        "choices": [
+          "Maintenance with 6-mercaptopurine and methotrexate alone, because she is in hematologic remission",
+          "A targeted effort to clear MRD, such as a TKI with or without blinatumomab, then allogeneic transplant if feasible",
+          "Stop therapy, because MRD above 0.01% is expected and meaningless in Ph-positive disease",
+          "Cranial irradiation alone"
+        ],
+        "answer": 1,
+        "why": "Molecular failure means hematologic remission with MRD above 0.01%. That finding is the strongest adverse factor during therapy and is a reason to add targeted treatment to reduce the burden and then proceed to allogeneic transplant when possible. Ph-positive disease specifically needs a TKI, and blinatumomab can clear resistant Ph-positive cells. Maintenance alone is for patients who have already reached a deep remission, and cranial irradiation does not treat marrow MRD."
+      },
+      {
+        "q": "A 19-year-old with T-ALL has a bulky mediastinum and blasts in the spinal fluid. Platelets are 48,000/μL. Which statement is correct?",
+        "choices": [
+          "CNS disease at diagnosis means survival will be much worse than in CNS-negative T-ALL",
+          "Give systemic therapy plus intrathecal chemotherapy several times a week until the fluid clears, and include nelarabine in the T-ALL program",
+          "Skip intrathecal therapy because high-dose methotrexate makes it unnecessary once blasts are seen",
+          "Imatinib will cover both the mediastinal mass and the spinal fluid"
+        ],
+        "answer": 1,
+        "why": "CNS disease is found in up to 10% of T-ALL and is treated with the standard systemic regimen plus intrathecal therapy three to five times weekly until blasts clear. Patients with CNS disease at diagnosis have overall survival similar to CNS-negative patients. High-dose methotrexate helps prophylaxis and overt disease but does not replace intrathecal treatment of known CSF blasts. Nelarabine is the T-lineage-specific drug. Imatinib is a Ph-positive B-ALL drug and penetrates CSF poorly."
+      },
+      {
+        "q": "Which patient is the best candidate to avoid allogeneic transplant in first remission?",
+        "choices": [
+          "A 46-year-old with Ph-negative standard-risk B-ALL who is MRD negative after induction and stays negative",
+          "A 50-year-old with early T-precursor ALL and persistent MRD",
+          "A 58-year-old with Ph-positive ALL and a T315I mutation who has not yet received ponatinib",
+          "Any adult who has achieved morphologic remission, regardless of MRD"
+        ],
+        "answer": 0,
+        "why": "Standard-risk patients with a sustained molecular remission are not recommended for allogeneic transplant in first remission, because chemotherapy alone can produce survival above 70% in that group and transplant still has mortality. Early T-precursor disease and MRD positivity are high-risk features that push toward transplant. Morphologic remission with unknown or positive MRD is not enough. T315I needs ponatinib, and transplant remains a strong option in adult Ph-positive ALL even when a TKI is used."
+      },
+      {
+        "q": "A 70-year-old man with newly diagnosed Ph-positive B-ALL is too frail for hyper-CVAD. Which approach is supported by the chapter?",
+        "choices": [
+          "Prednisone alone until hospice, because age over 70 makes remission impossible",
+          "Low-intensity chemotherapy plus a TKI such as dasatinib, with antibody therapy such as inotuzumab or blinatumomab considered",
+          "Full pediatric induction with repeated pegylated asparaginase",
+          "Nelarabine monotherapy"
+        ],
+        "answer": 1,
+        "why": "Intensive chemotherapy in the elderly produced early death around 23% despite a 56% remission rate. Age-adapted, less intensive regimens lower early death below 10%. In Ph-positive disease, low-intensity chemotherapy plus dasatinib remits more than 90% of older patients, and adding inotuzumab or using dexamethasone, dasatinib, and blinatumomab can avoid traditional chemotherapy. Nelarabine is a T-ALL drug. Supportive care alone is what older palliative series already showed to be inadequate."
+      }
+    ],
+    "diagrams": [
+      "philadelphia",
+      "tls",
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "109",
+      "112",
+      "113",
+      "114"
+    ]
+  },
+  {
+    "id": "112",
+    "number": 112,
+    "title": "Chronic Lymphocytic Leukemia",
+    "section": "hematopoietic",
+    "author": "Jennifer A. Woyach, John C. Byrd",
+    "minutes": 24,
+    "lede": "CLL is a mature B-cell leukemia of older adults that is watched until it causes trouble. BTK and BCL2 inhibitors, not early chemotherapy, now shape how long most people live with it.",
+    "bedside": "A 74-year-old man has a lymphocyte count of 18,000/μL on a preoperative blood count. He feels well, nodes are small, and hemoglobin and platelets are normal. Flow cytometry shows CD5-positive, CD23-positive, dim CD20 clonal B cells. FISH later shows deletion 13q as the only abnormality, and IGHV is mutated. The resident reaches for ibrutinib. The attending stops the order: nothing in the history meets a reason to treat, and the visit is for vaccines, skin checks, and a plan to recheck the count.",
+    "anchors": [
+      "CLL requires at least 5 × 10^9/L clonal B cells. Below that, without nodes, organomegaly, or cytopenias, the finding is monoclonal B-cell lymphocytosis.",
+      "Median age is 71. U.S. incidence is 4.6 per 100,000. In 2023, 18,740 people were diagnosed and 4490 died. Five-year survival rose from 70% in 1980 to 92% in 2015.",
+      "About 60% of patients have IGHV mutated at least 2% from germline and a more indolent course. Unmutated IGHV, about 40%, progresses faster.",
+      "Sole del(13q14.3) is favorable. Trisomy 12 is intermediate. del(11q) removes ATM and brings bulky nodes. del(17p) removes TP53 and has the worst outlook.",
+      "Rai stage 0 is lymphocytosis only. Stages I–II add nodes or spleen or liver. Stages III–IV add anemia or thrombocytopenia from marrow replacement.",
+      "Binet C is hemoglobin at or below 10 g/dL or platelets below 100,000/μL. Treat for symptoms and marrow failure, not for stage alone.",
+      "Covalent BTK inhibitors are ibrutinib, acalabrutinib, and zanubrutinib. Venetoclax plus obinutuzumab is a one-year fixed-duration alternative.",
+      "Pirtobrutinib is a noncovalent BTK inhibitor for disease already treated with both a covalent BTK inhibitor and a BCL2 inhibitor. C481S is the usual covalent-resistance mutation."
+    ],
+    "ideas": [
+      {
+        "term": "Monoclonal B-cell lymphocytosis",
+        "gloss": "A CLL-like clone below 5 × 10^9/L without tissue disease or cytopenias. High-count MBL progresses to CLL at about 1–2% per year. Low-count MBL, under 0.5 × 10^9/L, almost never does."
+      },
+      {
+        "term": "IGHV mutation status",
+        "gloss": "Somatic hypermutation of at least 2% marks a more mature, usually slower CLL. Less than 2% mutation marks unmutated disease, with more NOTCH1, SF3B1, TP53, and ATM lesions and faster progression before targeted drugs."
+      },
+      {
+        "term": "Nurse-like cells",
+        "gloss": "M2 monocytes that become tumor-associated macrophages in CLL and support the clone with chemokines. BCR-pathway genes are also more active in node and marrow than in blood."
+      },
+      {
+        "term": "CLL International Prognostic Index",
+        "gloss": "A score adding TP53 deletion or mutation, unmutated IGHV, β2-microglobulin above 3.5 mg/L, higher Rai or Binet stage, and age over 65. It predicts time to first treatment and chemoimmunotherapy outcome, not yet targeted-drug outcome."
+      },
+      {
+        "term": "Richter transformation",
+        "gloss": "CLL becoming an aggressive lymphoma, usually diffuse large B-cell lymphoma, at about 0.5% per year. A clonally unrelated large-cell lymphoma behaves much better than one that grew out of the CLL."
+      },
+      {
+        "term": "C481S",
+        "gloss": "The BTK mutation that prevents covalent inhibitors from binding. Pirtobrutinib still inhibits that mutant because it binds reversibly at a different site."
+      }
+    ],
+    "path": [
+      {
+        "id": "biology",
+        "kicker": "Biology",
+        "title": "A mature B cell that depends on tonic B-cell receptor signaling",
+        "body": "CLL is a monoclonal mature B-cell disease. The cell of origin is not settled. The phenotype looks like a memory B cell, but stereotyped receptors and mouse transplant studies also allow a stem-cell or multistep origin. The practical biology is B-cell receptor signaling: surface IgM is low, antigen responses vary, and antiapoptotic pathways stay on. Gene expression resembles activated B cells, and the pathway is louder in lymph node and marrow than in blood. About 60% of patients have IGHV mutated at least 2% from germline and follow a slower course. About 40% are unmutated and, before BCR-targeted drugs, progressed quickly and died sooner. Unmutated disease also carries more telomerase activity, AID, NF-κB, high-risk mutations, and clonal evolution. About 30% of cases use a stereotyped receptor, and subsets 1 and 2 are higher risk. The malignant B cells exhaust T cells, shift CD4 cells from a Th1 toward a Th2 and interleukin-10-rich state, and expand regulatory T cells. Hypogammaglobulinemia eventually affects about 85% of patients and all immunoglobulin classes. Low IgG or IgA tracks infection risk. Isolated low IgM does not. A first-degree relative has an 8.5-fold higher risk. Radiation is not linked, though Agent Orange is accepted as service-connected.",
+        "points": [
+          "CD5 on CLL is also found on the B1 subset of normal B cells.",
+          "The genome is simple, averaging about 20 nonsynonymous changes and five structural lesions, with no single driver.",
+          "miR-15/16 loss at 13q14 lets BCL2 and other survival genes rise.",
+          "miR-155 is overexpressed in most patients.",
+          "SLL is the same disease when the clone is mainly in tissue and the blood count is below the CLL threshold."
+        ]
+      },
+      {
+        "id": "genetics",
+        "kicker": "Genetics",
+        "title": "FISH before every treatment, because the clone evolves",
+        "body": "The lesions that change counseling are found by FISH, and a stimulated karyotype adds information FISH can miss. Isolated del(13q14.3) is favorable unless the deletion is large enough to see on karyotype and remove RB1. Trisomy 12 is intermediate and often travels with NOTCH1. Deletion at 11q22.3 removes ATM, causes bulky nodes, and pushes young patients toward earlier treatment. Deletion of 17p13.1 removes one TP53 allele and is the worst cytogenetic marker: rapid progression, poor chemotherapy responses, and short survival. A complex karyotype, three or more abnormalities, independently shortens time to treatment and survival, and more abnormalities are worse. Clonal evolution is common, especially in unmutated IGHV, even without therapy, so repeat FISH before each new line, mainly to catch new 17p deletion. The recurrent mutations are SF3B1, NOTCH1, MYD88, ATM, and TP53, most of them enriched in unmutated disease. NOTCH1, about 10–15%, usually hits the PEST domain, associates with trisomy 12, blunts CD20-antibody responses, and raises Richter risk. SF3B1, also about 10–15%, is intermediate risk. TP53 mutation is about 5% at early diagnosis and up to 40% later, and it coexists with 17p deletion about 70% of the time. ATM mutations, 10–15%, often delete the remaining allele. MYD88 L265P prefers mutated IGHV and a quieter course. These markers matter less during continuous BTK inhibition than during fixed-duration venetoclax.",
+        "points": [
+          "TP53 mutation predicts failure of DNA-damaging chemotherapy.",
+          "Do not treat del(17p) with FCR and hope for a durable remission.",
+          "NOTCH1 relevance is less clear in the targeted-therapy era, but Richter risk remains.",
+          "MYD88 mutation is not an adverse CLL marker, unlike its role in some lymphomas.",
+          "Stimulated metaphase karyotype is worth doing when complexity would change the plan."
+        ]
+      },
+      {
+        "id": "staging",
+        "kicker": "When to treat",
+        "title": "Stage describes bulk. Symptoms decide the first prescription",
+        "body": "Most people are diagnosed from a routine lymphocytosis. Flow cytometry is the next test and shows CD19, CD20, CD22, CD23, CD200, CD5, and dim surface kappa or lambda. A clonal count of at least 5 × 10^9/L is CLL. No marrow or scan is required to make that diagnosis. Below that threshold, without nodes, spleen, liver, or cytopenias, the label is monoclonal B-cell lymphocytosis. Low-count MBL is under 0.5 × 10^9/L and rarely progresses. High-count MBL progresses at 1–2% per year. MBL is found in up to about 12% of people and about 18% of first-degree relatives, and it already carries infection and second-cancer risks, so vaccines and ordinary cancer screening matter more than oncology follow-up. Rai and Binet staging use examination and blood counts only. Rai 0 is lymphocytosis. Rai I–II adds lymphadenopathy with or without spleen or liver. Rai III–IV adds anemia or thrombocytopenia from marrow failure. Binet A is fewer than three node areas, Binet B is three or more, and Binet C is hemoglobin at or below 10 g/dL or platelets below 100,000/μL. Early treatment has not improved survival, so asymptomatic patients are watched. Treat for marrow failure, a large or symptomatic spleen or node mass, rapid lymphocyte doubling, refractory autoimmune cytopenias, symptomatic extranodal disease, or constitutional symptoms. The numeric cutoffs are listed in the table.",
+        "points": [
+          "CT is unnecessary unless symptoms suggest deep nodes out of proportion to what you can feel.",
+          "Marrow biopsy waits until treatment or an unexplained cytopenia.",
+          "Prognostic FISH, karyotype, TP53, and IGHV are for patients who want a natural-history discussion, and again before therapy.",
+          "The CLL-IPI gives TP53 four points, unmutated IGHV two, β2-microglobulin above 3.5 mg/L two, advanced stage one, and age over 65 one point.",
+          "Five-year survival in the training set ran from 93% at 0–1 points to 23% at 7–10 points."
+        ]
+      },
+      {
+        "id": "complications",
+        "kicker": "Complications",
+        "title": "Infection and second cancers are part of the disease",
+        "body": "Infection causes about 30–50% of CLL deaths. Cellular and humoral defects precede treatment, and both chemotherapy and targeted drugs add risk. Give influenza, COVID-19, recombinant zoster, pneumococcal, and RSV vaccines, and avoid live vaccines. One dose of 13-valent pneumococcal vaccine produced an adequate response in only 58% of patients. Recombinant zoster vaccine responds in about 60% of untreated patients. Vaccinate before therapy when you can. Hypogammaglobulinemia drives sinus, bronchial, and urinary infection. IVIG does not extend survival, but it cuts minor and moderate bacterial infections and is used for recurrent infection, bronchiectasis, or IgG below about 300–500 mg/dL. Second cancers occur at up to three times the population rate even without chemotherapy. Skin cancer is 8- to 15-fold more common and can behave aggressively, so sunscreen and a yearly skin exam are warranted. Prostate and breast cancers are also frequent. Continue age-appropriate screening, and the authors extend it past ages 70–75.",
+        "points": [
+          "Start viral prophylaxis, including for prior zoster, when CLL therapy begins.",
+          "Alkylator regimens raise second-cancer risk.",
+          "BTK inhibitors look similar to untreated CLL except for more nonmelanoma skin cancer.",
+          "MBL already increases serious infections and second cancers.",
+          "Vaccine responses improve with boosters, but they remain incomplete."
+        ]
+      },
+      {
+        "id": "autoimmune-richter",
+        "kicker": "Autoimmunity",
+        "title": "Hemolysis, thrombocytopenia, and Richter transformation",
+        "body": "Autoimmune hemolysis is the most common autoimmune cytopenia, then immune thrombocytopenia. They may occur together as Evans syndrome. Pure red-cell aplasia and autoimmune neutropenia are rarer. Warm IgG, a high reticulocyte count, high bilirubin and LDH, and low haptoglobin support hemolysis, though the Coombs test can be negative. Steroids are first, rituximab next, and CLL-directed therapy is for resistant hemolysis. Treat ITP for platelets around 20,000–30,000/μL, bleeding, or a procedure, using steroids, IVIG, rituximab, romiplostim, or eltrombopag. ITP often does not require CLL therapy. Do not assume every cytopenia is marrow replacement. Richter transformation to diffuse large B-cell lymphoma occurs at about 0.5% per year and to Hodgkin lymphoma at about 0.05% per year. Risks include bulky nodes, NOTCH1, del(17p), and certain stereotyped IGHV receptors. Rapid focal growth, B symptoms, and a high LDH are the clues. An SUV below 5 argues against transformation. Above 5 is suspicious, and 10 or higher is very concerning. Excise the hot node. Clonally related large-cell disease has median survival of 6–16 months. Clonally unrelated disease is closer to five years. Fit responders are considered for transplant. CAR T cells and bispecific antibodies are under study. Hodgkin transformation is often cured with standard Hodgkin therapy. Prolymphocytic change is also labeled Richter transformation but is managed differently.",
+        "points": [
+          "Transfuse hemolyzing patients carefully, but do not withhold blood for severe anemia.",
+          "A marrow full of megakaryocytes supports ITP when the diagnosis is uncertain.",
+          "Fine-needle aspiration is the wrong biopsy for suspected Richter transformation.",
+          "Glomerulonephritis, vasculitis, and neuropathy are less common autoimmune complications.",
+          "Clonal relatedness, not just the large-cell label, drives the prognosis."
+        ]
+      },
+      {
+        "id": "frontline",
+        "kicker": "First therapy",
+        "title": "Continuous BTK inhibition or one year of venetoclax",
+        "body": "Symptomatic CLL is now usually treated with a covalent BTK inhibitor or with venetoclax plus an anti-CD20 antibody, not with chemotherapy. Ibrutinib, the first covalent inhibitor, beat chlorambucil with an 84% lower risk of progression or death, and 59% of patients were alive and progression-free at 7 years. Toxicities include bleeding, hypertension, atrial fibrillation, and arthralgia. Acalabrutinib was noninferior to ibrutinib with less atrial fibrillation, and zanubrutinib improved progression-free survival versus ibrutinib. Frontline acalabrutinib had a 6-year progression-free survival of 62%, 78% at 4 years with obinutuzumab, and zanubrutinib 85.5% at 2 years. On continuous BTK inhibition, IGHV and FISH lose much of their force. Venetoclax plus obinutuzumab is given for one year. In comorbid patients, median progression-free survival was 76.2 months versus 36.4 months for chlorambucil plus obinutuzumab. Tumor lysis and neutropenia are the main venetoclax risks, and IGHV and FISH still affect this fixed-duration path. Ibrutinib plus venetoclax is approved in Europe, not by the U.S. FDA. FCR can still produce very long remissions, possibly cure, almost only in mutated IGHV, at a 3–5% risk of fatal therapy-related myeloid neoplasm.",
+        "points": [
+          "Do not start treatment for a rising count that has not met doubling-time or symptom rules.",
+          "Second-generation covalent inhibitors are preferred over ibrutinib when the trials’ tolerability differences matter.",
+          "Fixed-duration venetoclax needs a tumor-lysis ramp. Continuous BTK inhibition does not have that ramp but does not stop.",
+          "Traditional FISH risk still matters more for time-limited venetoclax than for indefinite BTK blockade.",
+          "Chemoimmunotherapy is no longer the default, including for most young patients."
+        ]
+      },
+      {
+        "id": "relapse",
+        "kicker": "Relapse and MRD",
+        "title": "Sequence the other targeted class, then consider cellular therapy",
+        "body": "After a BTK inhibitor, venetoclax is active, with a 65% response rate and median progression-free survival around two years in a heavily pretreated series. After venetoclax, a BTK inhibitor produced an 84% response rate and median progression-free survival of 32 months in retrospective data. Some patients can be retreated with venetoclax. Resistance to covalent BTK inhibitors is usually BTK C481S. Pirtobrutinib binds elsewhere and, after both drug classes, had an 82.2% response rate and median progression-free survival of 19.6 months. Reduced-intensity transplant can cure selected patients toward age 75, but chronic graft-versus-host disease exceeds 50%. Lisocabtagene maraleucel produced a 43% response rate and median progression-free survival of 11.9 months after both classes of drug. Complete remission requires lymphocytes below 4000/μL, no node over 1.5 cm, and recovered counts, confirmed in the marrow. Undetectable MRD is fewer than one CLL cell in 10,000 leukocytes. That depth matters after FCR and venetoclax, not after BTK-inhibitor monotherapy. Treating MRD relapse outside a trial is not standard.",
+        "points": [
+          "Either order, BTK then BCL2 or BCL2 then BTK, is acceptable.",
+          "Repeat FISH before the next line so a new 17p deletion is not missed.",
+          "A partial response on a BTK inhibitor can still be a durable clinical success.",
+          "Do not call MRD negativity a reason to stop ibrutinib, acalabrutinib, or zanubrutinib.",
+          "Marrow is required to confirm complete remission, not to start observation."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Rai and Binet staging without a scan",
+        "caption": "Assign the stage from the examination and the blood count, then decide treatment from symptoms rather than from the stage number alone.",
+        "columns": [
+          "System",
+          "Limited",
+          "Intermediate bulk",
+          "Marrow failure"
+        ],
+        "rows": [
+          [
+            "Rai",
+            "0: lymphocytosis only",
+            "I–II: nodes, with or without spleen or liver",
+            "III–IV: anemia or thrombocytopenia from marrow replacement"
+          ],
+          [
+            "Binet",
+            "A: fewer than three node areas",
+            "B: three or more node areas",
+            "C: hemoglobin ≤10 g/dL and/or platelets <100,000/μL"
+          ],
+          [
+            "What it does not do",
+            "Neither system requires CT or a marrow biopsy",
+            "Stage is a weak sole reason to start therapy",
+            "Autoimmune cytopenias are not counted as stage III, IV, or C"
+          ]
+        ]
+      },
+      {
+        "title": "Reasons to leave watchful waiting",
+        "caption": "Start therapy for one of these disease-related problems, not for the diagnosis itself.",
+        "columns": [
+          "Problem",
+          "Threshold used in the chapter"
+        ],
+        "rows": [
+          [
+            "Marrow failure",
+            "Worsening anemia or thrombocytopenia that is not autoimmune"
+          ],
+          [
+            "Spleen",
+            "At least 6 cm below the costal margin, or progressive or symptomatic"
+          ],
+          [
+            "Nodes",
+            "A mass of at least 10 cm, or progressive or symptomatic"
+          ],
+          [
+            "Lymphocyte kinetics",
+            "At least a 50% rise over two months, or doubling in under six months"
+          ],
+          [
+            "Autoimmune cytopenia",
+            "Anemia or thrombocytopenia that fails standard therapy"
+          ],
+          [
+            "Constitutional symptoms",
+            "Weight loss ≥10% in six months, disabling fatigue, fever ≥100.5°F for two weeks, or night sweats for more than a month, without infection"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Treating asymptomatic Rai stage 0 or Binet A disease because the lymphocyte count looks alarming.",
+      "Calling immune thrombocytopenia disease progression and starting CLL therapy before a steroid or IVIG trial.",
+      "Using FCR in del(17p) or TP53-mutated CLL.",
+      "Forgetting to repeat FISH before the next line of therapy.",
+      "Stopping a covalent BTK inhibitor because MRD is undetectable.",
+      "Biopsying a suspected Richter node with a fine needle instead of an excision.",
+      "Giving a live vaccine to a patient with CLL."
+    ],
+    "questions": [
+      {
+        "q": "A 68-year-old with CLL has been asymptomatic for three years. Lymphocytes have risen from 20 to 28 × 10^9/L over four months. Hemoglobin is 13.5 g/dL, platelets 180,000/μL, the spleen is not palpable, and the largest node is 2 cm. What is the next step?",
+        "choices": [
+          "Start zanubrutinib because the lymphocyte count is rising",
+          "Continue observation, because the rise does not meet doubling time or a 50% increase over two months",
+          "Start FCR while he is still fit",
+          "Six cycles of venetoclax plus obinutuzumab now, to prevent Richter transformation"
+        ],
+        "answer": 1,
+        "why": "Therapy is reserved for symptomatic disease or specific thresholds: marrow failure, a large or symptomatic spleen or node mass, autoimmune cytopenia that fails usual care, or a lymphocyte increase of at least 50% over two months or a doubling time under six months. A rise from 20 to 28 over four months is neither. Early treatment has not improved survival. FCR and venetoclax are treatments, not prevention, and neither is indicated yet."
+      },
+      {
+        "q": "A patient on ibrutinib for four years develops rising nodes. Sequencing shows BTK C481S. He has never received venetoclax. Which sequence fits the chapter?",
+        "choices": [
+          "Increase the ibrutinib dose",
+          "Change to venetoclax-based therapy, or to another covalent inhibitor such as acalabrutinib, which overcomes C481S",
+          "Venetoclax is an appropriate next targeted class; pirtobrutinib is the noncovalent option once both a covalent BTK inhibitor and a BCL2 inhibitor have been used",
+          "Immediate myeloablative transplant is required before any further drug"
+        ],
+        "answer": 2,
+        "why": "C481S blocks covalent BTK inhibitors, including acalabrutinib and zanubrutinib, so switching among them does not solve this mutation. Venetoclax after ibrutinib produced a 65% response rate in a pretreated population and is an accepted sequence. Pirtobrutinib retains activity against C481S but is approved after prior covalent BTK and BCL2 inhibitor therapy, based on an 82% response rate in that heavily treated group. Raising the ibrutinib dose does not restore binding, and transplant is not mandatory before another targeted drug."
+      },
+      {
+        "q": "A woman with CLL has a hemoglobin of 7.2 g/dL, reticulocytes 8%, indirect bilirubin and LDH elevated, haptoglobin undetectable, and a positive direct antiglobulin test for IgG. Platelets and neutrophils are normal, and nodes are unchanged. What is the best initial interpretation?",
+        "choices": [
+          "Rai stage III progression requiring immediate BTK-inhibitor therapy",
+          "Autoimmune hemolysis, treated first with transfusion as needed and immunosuppression, not automatically with CLL-directed therapy",
+          "Iron deficiency from marrow crowding",
+          "Richter transformation until a PET scan is done"
+        ],
+        "answer": 1,
+        "why": "Isolated anemia with reticulocytosis, biochemical hemolysis, and warm IgG on the red cells is autoimmune hemolysis, the most common autoimmune cytopenia in CLL. Glucocorticoids are initial therapy, rituximab is often needed, and CLL treatment is reserved for resistant cases. Stage III refers to anemia from marrow replacement, which this picture is not. Richter transformation presents with growing nodes and constitutional symptoms, not isolated hemolysis."
+      },
+      {
+        "q": "Which frontline statement is most accurate for a 79-year-old with symptomatic CLL, unmutated IGHV, and medical comorbidities?",
+        "choices": [
+          "Chlorambucil remains the comparator of choice and should be used alone",
+          "Venetoclax plus obinutuzumab for a fixed year is an evidence-based option and outperformed chlorambucil plus obinutuzumab",
+          "FCR is preferred because unmutated IGHV is the subgroup most often cured by it",
+          "Watch further unless hemoglobin falls below 8 g/dL, because comorbidities prohibit all CLL drugs"
+        ],
+        "answer": 1,
+        "why": "The CLL14 trial compared one year of venetoclax plus obinutuzumab with chlorambucil plus obinutuzumab in untreated patients with comorbidities. Median progression-free survival was 76.2 versus 36.4 months. Unmutated IGHV is not the FCR-cure subgroup; long FCR remissions cluster in mutated IGHV with favorable genetics, and FCR is poorly tolerated in older comorbid patients. Continuous BTK inhibition is another valid frontline path. Symptoms that meet treatment criteria should not be ignored because of age alone."
+      }
+    ],
+    "diagrams": [
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "111",
+      "113",
+      "115"
+    ]
+  },
+  {
+    "id": "113",
+    "number": 113,
+    "title": "Non-Hodgkin’s Lymphoma",
+    "section": "hematopoietic",
+    "author": "Caron A. Jacobson, Dan L. Longo",
+    "minutes": 32,
+    "lede": "Non-Hodgkin lymphomas are mature B, T, and NK cancers. Histology and a few clinical scores decide whether the right move is observation, limited radiation, or curable combination therapy.",
+    "bedside": "A 66-year-old woman has a new 3-cm cervical node and night sweats. The excision shows diffuse large B cells, CD20 positive, germinal-center type, without a MYC rearrangement. PET shows nodes on both sides of the diaphragm and a high LDH. She has no heart failure. The plan is not six cycles by habit alone: her International Prognostic Index is at least 2, so polatuzumab plus R-CHP is discussed alongside R-CHOP, and hepatitis B is checked before the first rituximab.",
+    "anchors": [
+      "An estimated 80,550 new U.S. cases in 2023 make NHL about 4% of cancers and nearly 10 times as common as Hodgkin lymphoma. Five-year survival is 74%.",
+      "About 90% of lymphomas are B cell. DLBCL is about one-third of NHL, follicular lymphoma about 22%, mantle cell about 6%, and Burkitt lymphoma under 1% of adult NHL.",
+      "Ann Arbor stage I or II is on one side of the diaphragm. Stage III crosses it. Stage IV is diffuse extranodal disease. B symptoms are fever, sweats, or more than 10% weight loss.",
+      "The IPI gives one point each for age 60 or older, high LDH, poor performance status, stage III–IV, and more than one extranodal site.",
+      "With R-CHOP, 4-year survival is about 94%, 80%, and 53% for 0, 1–2, and 3–5 IPI factors.",
+      "Burkitt lymphoma doubles in under 24 hours. MYC is rearranged in more than 95%. Prompt intensive therapy cures 80–90%.",
+      "Double-hit lymphoma, MYC plus BCL2 rearrangement, has a median survival of only 12–18 months with historical approaches.",
+      "Follicular lymphoma transforms to large-cell lymphoma at about 3% per year. Early-stage disease can be treated with 24–30 Gy."
+    ],
+    "ideas": [
+      {
+        "term": "Cell of origin",
+        "gloss": "Germinal-center DLBCL, marked by CD10 or BCL6 without MUM1, has a better outlook than activated B-cell DLBCL. The labels do not yet change the first regimen outside trials."
+      },
+      {
+        "term": "Double-hit lymphoma",
+        "gloss": "A high-grade B-cell lymphoma with rearrangements of MYC and BCL2. About 10% of DLBCL has a MYC rearrangement, and about 20% of those also have BCL2."
+      },
+      {
+        "term": "FLIPI",
+        "gloss": "Five follicular-lymphoma risks: age over 60, stage III or IV, more than four nodal sites, high LDH, and hemoglobin below 12. Ten-year survival falls from 71% to 36% across the groups."
+      },
+      {
+        "term": "MALT lymphoma",
+        "gloss": "An extranodal marginal-zone lymphoma driven by chronic antigen stimulation, classically Helicobacter pylori in the stomach. Clearing the organism can regress localized gastric disease."
+      },
+      {
+        "term": "Waldenström macroglobulinemia",
+        "gloss": "Lymphoplasmacytic lymphoma with a circulating IgM that can cause hyperviscosity. MYD88 is mutated in more than 90%. Plasmapheresis lowers viscosity because most IgM stays in the vessels."
+      },
+      {
+        "term": "ALK-positive anaplastic large-cell lymphoma",
+        "gloss": "Usually t(2;5) fusing NPM1 to ALK. It is a disease of younger patients and has an 8-year survival around 82%, far better than ALK-negative disease."
+      }
+    ],
+    "path": [
+      {
+        "id": "epidemiology",
+        "kicker": "Epidemiology",
+        "title": "Infections, immunodeficiency, and geography pick the subtype",
+        "body": "Non-Hodgkin lymphomas are cancers of mature B, T, or NK cells. They lack the Reed-Sternberg cell and are clinically much less uniform than Hodgkin lymphoma, of which about 80–85% is cured. In 2023, about 80,550 Americans were expected to be diagnosed, nearly 4% of cancers and almost 10 times the Hodgkin incidence. NHL is the seventh leading cause of cancer death in women and in men. It is slightly more common in men and in white than in Black patients, rises after age 40, and has nearly doubled over 20–40 years, still increasing 1.5–2% a year. Five-year survival is 74% and is higher in white patients. T-cell lymphomas are more common in Asia, follicular lymphoma in the West, and nasal NK/T-cell lymphoma in southern Asia and parts of Latin America. HTLV-1 adult T-cell leukemia/lymphoma clusters in southern Japan and the Caribbean, with a median age near 56 after infection in infancy. HIV, transplant immunosuppression, and inherited immune defects all raise risk. EBV is tied to endemic Burkitt lymphoma, many CNS lymphomas, posttransplant lymphoma, and nasal NK/T-cell disease. Helicobacter pylori drives gastric MALT lymphoma through chronic stimulation, not by transforming the lymphocyte. Hepatitis C is linked to lymphoplasmacytic lymphoma and splenic marginal-zone lymphoma. HHV-8 is linked to primary effusion lymphoma and multicentric Castleman disease.",
+        "points": [
+          "Organ-transplant recipients have nearly a 100-fold increase in NHL, greatest in the first year.",
+          "About 30% of those posttransplant proliferations start polyclonal and then become clonal.",
+          "Borrelia, Chlamydophila psittaci, and Campylobacter jejuni are linked to MALT lymphomas of skin, eye, and gut.",
+          "Autoimmune diseases, especially Sjögren syndrome and Hashimoto thyroiditis, favor MALT lymphoma.",
+          "About 9% of people with lymphoma or CLL have a first-degree relative with a lymphoproliferative disorder."
+        ]
+      },
+      {
+        "id": "staging",
+        "kicker": "Staging",
+        "title": "Ann Arbor maps the body. The IPI predicts the outcome",
+        "body": "The history should capture pace, B symptoms, and localizing complaints in the chest, abdomen, or nervous system, plus heart failure and diabetes that will limit anthracyclines and steroids. Examine every node region, Waldeyer ring, liver, spleen, effusions, and skin, testes, and breasts. Labs include a blood count, chemistries, LDH, β2-microglobulin, uric acid, calcium, and serum protein electrophoresis. Screen for HIV and hepatitis B and C, because rituximab can reactivate hepatitis B. CT stages indolent disease. FDG-PET is for aggressive lymphomas, including Burkitt, DLBCL, plasmablastic, and aggressive T-cell lymphomas. A higher uptake suggests transformation. Do not use PET for routine surveillance. Marrow biopsy is part of classic staging. Lumbar puncture is for neurologic symptoms, Burkitt lymphoma, and high-risk extranodal sites. Ann Arbor stage I is one node region or one extranodal site. Stage II is two or more regions on one side of the diaphragm. Stage III crosses the diaphragm. Stage IV is diffuse extranodal disease. A and B denote absence or presence of fever, drenching sweats, or weight loss over 10%. Most patients already have advanced disease, and stage matters less than histology once disease is beyond a radiation port. Before rituximab, five-year survival by IPI group was 73%, 51%, 43%, and 26%.",
+        "points": [
+          "One IPI point each: age ≥60, elevated LDH, ECOG performance status ≥2, stage III–IV, and more than one extranodal site.",
+          "R-CHOP-era 4-year survival is about 94%, 80%, and 53% for 0, 1–2, and 3 or more factors.",
+          "FLIPI uses age >60, stage III–IV, more than four nodal sites, high LDH, and hemoglobin <12.",
+          "FLIPI 10-year survival is about 71%, 51%, and 36% for 0–1, 2, and 3 or more factors.",
+          "GCB versus ABC gene-expression class is prognostic but does not yet change initial DLBCL therapy."
+        ]
+      },
+      {
+        "id": "aggressive-b",
+        "kicker": "Aggressive B-cell",
+        "title": "Burkitt lymphoma cannot wait, and large-cell lymphoma often can be cured",
+        "body": "Burkitt lymphoma is under 1% of adult NHL but about 30% of childhood NHL. It doubles in less than 24 hours and is usually seen before age 35, more often in boys. Endemic African disease presents in the jaw and spreads to marrow and meninges and is EBV positive. Sporadic disease is abdominal, with ascites and organ involvement, and is usually EBV negative. The starry-sky biopsy is medium-sized B cells, nearly 100% proliferative, CD10 and BCL6 positive, and BCL2 negative. MYC is rearranged in more than 95%, most often to immunoglobulin heavy chain. Treatment must start immediately, must include high-dose cyclophosphamide and CNS prophylaxis, and cures 80–90% when given correctly. Modified Magrath therapy and dose-adjusted EPOCH-R are effective. Salvage after progression is usually futile. DLBCL is about one-third of NHL, median age 64. About 40% have B symptoms, half have a high LDH, and up to 40% have extranodal disease. Marrow, testis, breast, kidney, adrenal, sinus, or epidural disease raises CNS risk. CD10 and BCL6 suggest germinal-center origin. MUM1 suggests the activated B-cell type. MYC is rearranged in 10%, and about 20% of those cases also rearrange BCL2, a double-hit lymphoma with historical median survival of 12–18 months.",
+        "points": [
+          "Refer Burkitt lymphoma to a center that treats it often. The first regimen is the curative chance.",
+          "CNS prophylaxis is mandatory in Burkitt lymphoma.",
+          "Endemic Burkitt lymphoma is EBV positive. Most sporadic cases are not.",
+          "MYC partners are the heavy chain in about 80%, kappa in 15%, and lambda in 5%.",
+          "A relative with DLBCL raises risk about 3.5-fold."
+        ]
+      },
+      {
+        "id": "dlbcl-treatment",
+        "kicker": "Large-cell treatment",
+        "title": "R-CHOP still cures most patients. Early relapse now goes to CAR T cells",
+        "body": "R-CHOP became the long-standing cure-directed standard for DLBCL. In POLARIX, polatuzumab vedotin plus R-CHP, which omits vincristine, improved progression-free survival over R-CHOP and is an option when the IPI is 2 or higher. Limited disease can be treated with six cycles of R-CHOP or with three to four cycles plus involved-field radiation. The FLYER trial found no benefit to six cycles over four in favorable early disease. Advanced disease gets a full course. About 65–70% of patients are cured, with the chance set by IPI, cell of origin, and MYC. Dose-adjusted R-EPOCH did not beat R-CHOP for ordinary DLBCL, but it is often used for primary mediastinal large B-cell lymphoma and for double-hit disease. CNS prophylaxis has an uncertain benefit and is being used less. More than one-third of patients are refractory or relapse. Relapse after 12 months may be cured with salvage chemotherapy and autologous transplant if chemosensitive, with long disease-free survival in about 40–50%. Refractory disease and relapse inside 12 months did better with axi-cel or liso-cel than with salvage and transplant in ZUMA-7 and TRANSFORM. Later-line CAR T cells respond in more than 80%. Bispecific antibodies and several antibody conjugates are options when the goal is control. Intravascular large B-cell lymphoma improved once rituximab was added. EBV-positive DLBCL of the elderly and ALK-positive large B-cell lymphoma do worse.",
+        "points": [
+          "R-CHOP every 3 weeks for six cycles remains a standard full course.",
+          "Do not add transplant in first remission just because the IPI is high.",
+          "CAR T cells are preferred over autologous transplant for refractory or early-relapsing disease.",
+          "Autologous transplant is for late, chemosensitive relapse.",
+          "Palliative drugs include gemcitabine, cytarabine, and bendamustine when fitness precludes cellular therapy."
+        ]
+      },
+      {
+        "id": "follicular",
+        "kicker": "Follicular",
+        "title": "Watch asymptomatic disease. Treat grade 3B like large-cell lymphoma",
+        "body": "Follicular lymphoma is about 22% of NHL worldwide and at least 30% of U.S. cases. The node is replaced by follicles of small cleaved cells and fewer large centroblasts, CD10 and BCL6 positive, CD5 and CD23 negative, usually with t(14;18) and BCL2 overexpression. The translocation is present in more than 85% and is not sufficient alone. Grade IIIb, sheets of centroblasts, is treated like DLBCL. Patients usually have painless nodes without a high LDH or B symptoms. Radiation at 24–30 Gy can cure disease inside one port. Asymptomatic advanced disease is watched, because early treatment has not improved survival. Single-agent rituximab responds in about 70% for low-volume disease. Bendamustine-rituximab is preferred over R-CHOP for bulkier disease. Rituximab-lenalidomide is a chemotherapy-free alternative, and maintenance rituximab prolongs remission. Most people live 15–20 years. Relapse within two years, a high FLIPI, or a positive end-of-treatment PET predicts poor results with more chemotherapy. Transformation, about 3% a year, is treated with R-CHOP if never previously treated, and with autologous transplant after response if it was.",
+        "points": [
+          "Grade I and II are classic indolent disease. Grade IIIb is not.",
+          "Transformed disease is FDG-avid above the indolent background.",
+          "PI3K inhibitors showed activity but are no longer available without confirmatory trials.",
+          "Tazemetostat, an EZH2 inhibitor, and lenalidomide are oral options at relapse.",
+          "Axi-cel, tisagenlecleucel, and mosunetuzumab are approved from the third line."
+        ]
+      },
+      {
+        "id": "marginal-lpl",
+        "kicker": "Indolent variants",
+        "title": "Marginal-zone and lymphoplasmacytic lymphomas are treated for symptoms",
+        "body": "Marginal-zone lymphoma is the next most common indolent B-cell NHL and comes in nodal, splenic, and extranodal MALT forms. Nodal disease looks clinically like follicular lymphoma but is CD10 negative and usually CD5 negative. Ibrutinib and zanubrutinib work here, unlike in follicular lymphoma. Splenic disease is a disease of older white patients. Hepatitis C is a cause, and treating the virus can regress the lymphoma. Patients have splenomegaly and villous lymphocytes that lack CD5, CD10, CD25, CD103, and annexin A1, which separates them from hairy-cell leukemia. Trisomy 3 and chromosome 7q changes recur. Splenectomy and rituximab both relieve splenomegaly. Ten-year survival exceeds 70%. MALT lymphoma is usually stage I or II in stomach, skin, salivary gland, lung, bowel, or the eye. The t(11;18) API2-MALT1 fusion, in up to half, activates NF-κB. Radiation or treatment of the driving infection can control localized disease. Lymphoplasmacytic lymphoma is about 1% of NHL, almost always marrow-based, and usually secretes IgM. High IgM with hyperviscosity is Waldenström macroglobulinemia. MYD88 is mutated in more than 90%. Rituximab alone can raise IgM further. Chemoimmunotherapy and BTK inhibitors are active, and plasmapheresis relieves acute viscosity because most IgM stays in the blood.",
+        "points": [
+          "Do not give rituximab alone to a patient who is already hyperviscous.",
+          "Confirm hepatitis C in splenic marginal-zone lymphoma before chemotherapy.",
+          "Gastric MALT lymphoma confined to the stomach should be tested and treated for H. pylori.",
+          "t(11;18) is the common MALT translocation and predicts a different biology from follicular BCL2 rearrangement.",
+          "CD5 and CD103 negativity separates splenic marginal-zone cells from CLL and hairy-cell leukemia."
+        ]
+      },
+      {
+        "id": "mantle",
+        "kicker": "Mantle cell",
+        "title": "Cyclin D1 disease is intermediate: urgent, intensive, and usually incurable",
+        "body": "Mantle-cell lymphoma is about 6% of NHL, more common in men, with an average age of 63. It behaves like an aggressive lymphoma in its need for prompt therapy and like an indolent lymphoma in its failure to be cured by conventional doses. Median survival is on the order of 5–10 years. The pathognomonic t(11;14) puts cyclin D1 under the immunoglobulin heavy-chain promoter and is present in more than 90%. The remaining cases usually overexpress cyclin D2, D3, or E. Cells are CD19, CD20, and CD5 positive and usually lack CD10 and CD23. More than two-thirds present in stage IV. A SOX11-negative leukemic variant with Ki-67 under 10% can be watched. Blastoid disease has a median survival around 18 months. TP53 mutation and a complex karyotype are also high risk. Cytarabine-containing regimens improve progression-free survival without curing. Bendamustine-rituximab is better tolerated than R-CHOP. Adding ibrutinib up front gave a modest gain in SHINE, and TRIANGLE found no added value from autologous transplant when ibrutinib was already used. At relapse, covalent BTK inhibitors respond in nearly 70% for 18–24 months. CAR T cells produce complete responses in about two-thirds after chemoimmunotherapy and a BTK inhibitor. Pirtobrutinib works after a covalent inhibitor. Allogeneic transplant gives long disease-free survival in 30–50% of selected responders.",
+        "points": [
+          "Localized mantle-cell lymphoma is rare. Most patients need systemic therapy.",
+          "The indolent leukemic variant is the exception that can be observed.",
+          "Venetoclax, lenalidomide, and bortezomib give transient responses at relapse.",
+          "BTK inhibitors are not curative. Plan the next line when the first response ends.",
+          "Outside allogeneic transplant, CAR T cells are the only approach with a plausible chance of durable remission."
+        ]
+      },
+      {
+        "id": "t-cell",
+        "kicker": "T-cell lymphomas",
+        "title": "Most peripheral T-cell lymphomas are aggressive and poorly cured",
+        "body": "PTCL not otherwise specified is about 6% of NHL, usually advanced in older adults, with median survival just over two years even in the low-risk group. CHOP or CHOEP is the backbone. Brentuximab plus CHP beat CHOP in CD30-positive disease, especially anaplastic large-cell lymphoma. Relapses are brief with pralatrexate, romidepsin, or belinostat. Allogeneic transplant can give nonrelapse survival around 40–50% after a remission. Angioimmunoblastic lymphoma presents with rash, hemolysis, and high immunoglobulins. TET2, DNMT3A, and IDH2 are recurrently mutated, and median survival is 15–36 months. ALK-positive anaplastic lymphoma, usually t(2;5), has a median age of 34 and 8-year survival of 82%, versus 49% for ALK-negative disease. Brentuximab responds in 86%. Mycosis fungoides moves from patches to plaques to tumors. Sézary syndrome adds erythroderma and circulating cells. Early disease may be cured with skin electron radiation. Advanced disease is palliated, including with mogamulizumab or brentuximab when CD30 is present.",
+        "points": [
+          "Most PTCL, unlike ALK-positive anaplastic lymphoma, is not cured by CHOP.",
+          "CD30 testing matters because brentuximab-CHP is a frontline option.",
+          "AITL can occasionally remit with steroids or methotrexate, but most patients need chemotherapy.",
+          "Enteropathy-associated lymphoma is linked to celiac disease and has a median survival around 10 months.",
+          "Hepatosplenic gamma-delta lymphoma follows immunosuppression, especially thiopurines and infliximab, and responders should be considered for allogeneic transplant."
+        ]
+      },
+      {
+        "id": "atll-nkt",
+        "kicker": "Virus-associated",
+        "title": "HTLV-1 and EBV define two aggressive extranodal lymphomas",
+        "body": "Adult T-cell leukemia/lymphoma is driven by HTLV-1, usually acquired from breast milk, but only about 4% of people infected in infancy develop it, at an average age of 60. Acute, lymphomatous, chronic, and smoldering variants make up about 60%, 20%, 15%, and 5%, with median survivals of 6, 10, and 24 months, and not reached. Flower cells are CD4 and CD25 positive and CD7 negative. Hypercalcemia and lytic bones are typical. Zidovudine, interferon, arsenic, and mogamulizumab are active, and responders are considered for allogeneic transplant. Nasal NK/T-cell lymphoma is EBV positive and often localized in the upper airway, with median age 60. Early disease receives chemotherapy plus 50–55 Gy and has a 3-year survival around 85% when confined to the nose. Advanced disease has a median survival of 4.3 months. SMILE, built around L-asparaginase, is the usual systemic regimen. B symptoms, stage, LDH, nodes, and EBV viral load form the prognostic picture.",
+        "points": [
+          "Flower cells on the smear plus HTLV-1 serology point to adult T-cell leukemia/lymphoma.",
+          "Smoldering and chronic variants are not automatically treated like the acute form.",
+          "Hypercalcemia and lytic bones can be the presenting endocrine problem.",
+          "Nasal NK/T-cell lymphoma is angiocentric and angiodestructive. Do not confuse it with an infection until the biopsy and EBV study return.",
+          "Asparaginase-containing therapy, not CHOP alone, is the systemic approach for advanced nasal NK/T-cell lymphoma."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "How the common B-cell lymphomas behave",
+        "caption": "Use histology first. Stage changes the plan mainly when disease can still fit in a radiation field.",
+        "columns": [
+          "Lymphoma",
+          "Usual pace",
+          "Key marker",
+          "First decision"
+        ],
+        "rows": [
+          [
+            "Burkitt",
+            "Doubling under 24 hours",
+            "MYC rearrangement, BCL2 negative",
+            "Immediate intensive chemotherapy and CNS prophylaxis"
+          ],
+          [
+            "DLBCL",
+            "Aggressive but often curable",
+            "CD20; GCB versus ABC; MYC/BCL2",
+            "R-CHOP, or polatuzumab-R-CHP if IPI is 2 or higher"
+          ],
+          [
+            "Follicular, grades I–II",
+            "Indolent, relapsing",
+            "t(14;18), CD10, BCL2",
+            "Observe if asymptomatic; radiate limited disease"
+          ],
+          [
+            "MALT",
+            "Indolent, often localized",
+            "Lymphoepithelial lesions, often t(11;18)",
+            "Treat the driving infection or use local radiation"
+          ],
+          [
+            "Mantle cell",
+            "Intermediate, rarely cured",
+            "t(11;14), cyclin D1, CD5",
+            "Cytarabine-containing therapy or bendamustine-rituximab; watch only the indolent leukemic variant"
+          ],
+          [
+            "Lymphoplasmacytic / Waldenström",
+            "Indolent, IgM",
+            "MYD88 in >90%",
+            "Treat symptoms or hyperviscosity; pheresis for acute viscosity"
+          ]
+        ]
+      },
+      {
+        "title": "IPI points and what they meant before and after rituximab",
+        "caption": "Count one point for each adverse factor, then quote the rituximab-era survival if the patient will receive R-CHOP.",
+        "columns": [
+          "Factors",
+          "Pretreatment 5-year survival",
+          "R-CHOP grouping",
+          "4-year survival on R-CHOP"
+        ],
+        "rows": [
+          [
+            "0–1",
+            "73%",
+            "0 factors, good",
+            "94%"
+          ],
+          [
+            "2",
+            "51%",
+            "1–2 factors, intermediate",
+            "80%"
+          ],
+          [
+            "3",
+            "43%",
+            "3–5 factors, poor",
+            "53%"
+          ],
+          [
+            "4–5",
+            "26%",
+            "Included in the poor R-CHOP group",
+            "53%"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Starting R-CHOP for Burkitt lymphoma because the cells are large and CD20 positive.",
+      "Missing a double-hit MYC and BCL2 rearrangement and promising an ordinary DLBCL cure rate.",
+      "Treating asymptomatic follicular lymphoma because a scan shows widespread nodes.",
+      "Giving rituximab alone to a patient with Waldenström macroglobulinemia who is already hyperviscous.",
+      "Using CHOP alone for advanced nasal NK/T-cell lymphoma.",
+      "Ordering surveillance PET scans for years after DLBCL when the end-of-treatment scan was negative.",
+      "Forgetting hepatitis B serology before anti-CD20 therapy."
+    ],
+    "questions": [
+      {
+        "q": "A 24-year-old man has an ileocecal mass, a lactate dehydrogenase five times normal, and a biopsy of medium B cells with a starry-sky pattern, CD10 positive, BCL2 negative, and a MYC rearrangement. What is the priority?",
+        "choices": [
+          "R-CHOP for six cycles, as for DLBCL",
+          "Immediate intensive cyclophosphamide-based chemotherapy with CNS prophylaxis at a center experienced with Burkitt lymphoma",
+          "Observation for two weeks to see whether the mass is infectious",
+          "Rituximab alone because the cells are CD20 positive"
+        ],
+        "answer": 1,
+        "why": "This is Burkitt lymphoma: a very high proliferation rate, MYC rearrangement, BCL2 negativity, and an abdominal presentation in a young patient. The doubling time is under 24 hours, so delay is harmful. Correct intensive regimens that include high-dose cyclophosphamide and CNS prophylaxis cure 80–90%. R-CHOP is the DLBCL standard, not the Burkitt standard, and salvage after an inadequate first regimen usually fails. Rituximab is added to intensive therapy, not used alone."
+      },
+      {
+        "q": "A 70-year-old with follicular lymphoma, grade II, has asymptomatic cervical and retroperitoneal nodes, normal hemoglobin and LDH, and no B symptoms. What is the appropriate initial plan?",
+        "choices": [
+          "R-CHOP now, because stage III follicular lymphoma is curable with chemotherapy",
+          "Observation, with treatment reserved for symptoms, organ compromise, or transformation",
+          "Autologous transplant in first remission",
+          "Continuous ibrutinib, which is highly active in follicular lymphoma"
+        ],
+        "answer": 1,
+        "why": "Asymptomatic advanced follicular lymphoma is watched. Trials of early systemic therapy have not improved survival, and chemotherapy is not ultimately curative in this grade. Limited disease inside a radiation field can be treated with 24–30 Gy, but this patient already has disease on both sides of the diaphragm. Ibrutinib is disappointing in follicular lymphoma, although it is useful in marginal-zone and lymphoplasmacytic lymphomas. Transplant is for selected multiply relapsed or transformed disease, not first remission."
+      },
+      {
+        "q": "A patient finishes R-CHOP for stage IV DLBCL and relapses four months later. She is fit. Which statement matches the chapter?",
+        "choices": [
+          "Salvage chemotherapy and autologous transplant is the preferred curative path for relapse this early",
+          "CD19 CAR T-cell therapy is more effective than salvage and autologous transplant for primary refractory or early relapse",
+          "Polatuzumab is useful only in the frontline POLARIX regimen and has no relapsed role",
+          "Repeat R-CHOP for six cycles"
+        ],
+        "answer": 1,
+        "why": "ZUMA-7 and TRANSFORM showed that axi-cel and liso-cel outperform salvage chemotherapy and autologous transplant for disease that is refractory or relapses within 12 months. Autologous transplant remains the strategy for chemosensitive relapse after more than 12 months. Polatuzumab has a separate relapsed role with bendamustine and rituximab when the intent is palliative or a bridge. Repeating R-CHOP is not the salvage plan for early failure."
+      },
+      {
+        "q": "A man from the Caribbean has hypercalcemia, lytic bones, and circulating CD4-positive lymphocytes with flower-shaped nuclei. HTLV-1 serology is positive. Which additional point is true?",
+        "choices": [
+          "This is chronic lymphocytic leukemia and should be observed",
+          "Only about 4% of people infected with HTLV-1 in infancy develop this lymphoma, and responders should be considered for allogeneic transplant",
+          "CHOP is curative in the acute variant in most patients",
+          "The smoldering variant has the same median survival as the acute variant"
+        ],
+        "answer": 1,
+        "why": "Flower cells, HTLV-1, hypercalcemia, and lytic bone disease are adult T-cell leukemia/lymphoma. Infection is usually remote, from breast milk, and only about 4% of people infected in infancy ever develop the disease. Chemotherapy remissions are brief. Zidovudine, interferon, arsenic, and mogamulizumab are other active agents, and allogeneic transplant is considered for responders. Acute disease has a median survival around 6 months, whereas smoldering disease has a median that was not reached in the cited series."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "112",
+      "114",
+      "115",
+      "111"
+    ]
+  },
+  {
+    "id": "114",
+    "number": 114,
+    "title": "Hodgkin’s Lymphoma",
+    "section": "hematopoietic",
+    "author": "Caron A. Jacobson, Dan L. Longo",
+    "minutes": 20,
+    "lede": "Classical Hodgkin lymphoma is a curable B-cell cancer in which the malignant cell is rare and the inflammatory mass is not. The modern problem is late harm from the cure.",
+    "bedside": "A 26-year-old woman has a dry cough and a 6-cm mediastinal mass. A node biopsy shows scattered CD30-positive, CD15-positive Reed-Sternberg cells in a sea of inflammatory cells. PET shows neck and mediastinal disease only, no B symptoms, a normal ESR, and no bulk. She asks for the shortest treatment that still cures her and wants to know whether chest radiation is required. The answer is that four to six cycles of ABVD without radiation can be considered, with an interim PET guiding whether to stop early.",
+    "anchors": [
+      "Hodgkin lymphoma is about 10% of lymphomas. About 8830 U.S. cases were expected in 2023. Cure rates now exceed 85%.",
+      "Classical disease has four histologic types. Nodular sclerosis and mixed cellularity are nearly 95%. Nodular lymphocyte-predominant disease is under 5% and is biologically closer to indolent B-cell lymphoma.",
+      "Reed-Sternberg cells are under 1% of the tumor. They are CD30 positive in essentially all cases and CD15 positive in about 85%, with weak or absent CD20.",
+      "About 97% have a PD-L1 locus abnormality at 9p24.1. EBV is found in 20–40% overall and in nearly all HIV-associated cases.",
+      "One-third have B symptoms. More than half have mediastinal disease. Subdiaphragmatic presentation is unusual and more common in older men.",
+      "The IPS gives one point for male sex, age over 45, stage IV, albumin under 4 g/dL, hemoglobin under 10.5 g/dL, leukocytes at least 15,000/μL, and lymphopenia.",
+      "Favorable early disease can be treated with ABVD alone. Advanced disease is chemotherapy without routine radiation. Brentuximab-AVD improved survival over ABVD in ECHELON-1.",
+      "Autologous transplant cures more than half of patients who respond to salvage. Brentuximab maintenance after transplant was tested in AETHERA."
+    ],
+    "ideas": [
+      {
+        "term": "Reed-Sternberg cell",
+        "gloss": "The malignant B cell of classical Hodgkin lymphoma. Immunoglobulin genes are rearranged but not expressed. The surrounding polyclonal infiltrate is a cytokine response that also protects the tumor."
+      },
+      {
+        "term": "B symptoms",
+        "gloss": "Unexplained weight loss over 10% in six months, fever above 38°C, or recurrent drenching night sweats. They upstage the letter of the Ann Arbor stage from A to B."
+      },
+      {
+        "term": "IPS",
+        "gloss": "The seven-point International Prognostic Score for advanced classical Hodgkin lymphoma. Five-year progression-free survival falls from about 88% with no factors to about 62% with four or more."
+      },
+      {
+        "term": "Interim PET",
+        "gloss": "A response scan during ABVD used to shorten therapy. A negative scan after two or three cycles can allow chemotherapy alone, without radiation, in selected early disease."
+      },
+      {
+        "term": "NLPHL",
+        "gloss": "Nodular lymphocyte-predominant Hodgkin lymphoma. The popcorn cell expresses CD20 and other B markers and lacks CD15 and CD30. Early disease is treated with radiation."
+      },
+      {
+        "term": "Pel-Ebstein fever",
+        "gloss": "A rare cyclic pattern of days to weeks of fever, then an afebrile interval, then fever again. It is one of the unusual presentations of Hodgkin lymphoma."
+      }
+    ],
+    "path": [
+      {
+        "id": "biology",
+        "kicker": "Biology",
+        "title": "A rare B cell hides inside an inflammatory mass",
+        "body": "Hodgkin lymphoma is a malignancy of mature B cells and about 10% of lymphomas. Most cases are classical. Nodular lymphocyte-predominant disease is a separate, less common subtype that is closer to indolent B-cell non-Hodgkin lymphoma. Incidence is stable, with about 8830 U.S. diagnoses in 2023. It is more common in white than Black patients and in men than women. Age is bimodal, with peaks in the twenties and the eighties, though some of the late peak may be misdiagnosed anaplastic or T-cell/histiocyte-rich large B-cell lymphoma. Young U.S. patients usually have nodular sclerosis. Older patients, HIV infection, and disease in developing countries favor mixed cellularity or lymphocyte-depleted histology. Those two common classical types, nodular sclerosis and mixed cellularity, account for nearly 95%. EBV is monoclonal or oligoclonal in 20–40% of cases and in nearly all HIV-associated cases, versus about one-third of HIV-negative classical disease. The Reed-Sternberg cell is large, with a bilobed or multinucleated nucleus. It is often PAX5 positive, weak or negative for CD19 and CD20, CD15 positive in 85%, and CD30 positive in 100%, yet it is under 1% of the cellularity. The mass is inflammatory cells, fibroblasts, and collagen. The tumor and the microenvironment feed each other with cytokines. About 97% of classical cases have PD-L1 locus aberrations on 9p24.1, a mechanism of immune escape and a reason checkpoint inhibitors work.",
+        "points": [
+          "Cure now exceeds 85%, so late toxicity is the remaining problem.",
+          "HIV is a risk factor, and EBV is more clearly causal in HIV-associated disease.",
+          "Lymphocyte-rich and lymphocyte-depleted are the two less common classical subtypes.",
+          "CD20 positivity should make you reconsider lymphocyte-predominant disease or a large B-cell lymphoma.",
+          "The inflammatory cells are polyclonal. The neoplasm is the rare Reed-Sternberg cell."
+        ]
+      },
+      {
+        "id": "staging",
+        "kicker": "Staging",
+        "title": "It marches from one node group to the next",
+        "body": "Most patients have nontender nodes in the neck, supraclavicular fossa, or axilla. More than half have mediastinal adenopathy, which may be the first finding. Disease below the diaphragm is unusual and seen more in older men. One-third have fever, sweats, or weight loss. Fever of unknown origin is more often mixed-cellularity disease in the abdomen of an older adult. Rare presentations include severe itch, erythema nodosum, ichthyosiform atrophy, cerebellar degeneration, nephrotic syndrome, immune hemolysis or thrombocytopenia, hypercalcemia, and node pain after alcohol. Ask about B symptoms, lung disease, and heart failure before choosing bleomycin and doxorubicin. Examine nodes, liver, and spleen. Labs are a blood count, ESR, chemistries including albumin, and HIV and hepatitis testing. PET-CT stages the patient and is more accurate than a blind marrow biopsy because marrow disease is patchy. Ann Arbor stage I is one region. Stage II is two or more regions on one side of the diaphragm. The mediastinum is a single site. Bilateral hilar nodes count as stage II. Stage III crosses the diaphragm, with III1 limited to spleen, splenic hilum, celiac, or portal nodes, and III2 adding paraaortic, iliac, or mesenteric nodes. Stage IV is extranodal disease beyond a single E lesion, or any liver or marrow involvement. Early stage is I–II and advanced is III–IV. Early disease is further called favorable or unfavorable using bulk, number of sites, age, and ESR over 30 with B symptoms or over 50 without them. The seven-point IPS predicts advanced disease: five-year progression-free survival is about 88% with no points and 62% with four or more.",
+        "points": [
+          "E means one localized extranodal deposit, not liver or marrow.",
+          "A marrow biopsy is not required when PET is negative.",
+          "Differential diagnosis of the node includes infection, mononucleosis, non-Hodgkin lymphoma, phenytoin, and other cancers.",
+          "Outcome is excellent in every stage if treatment is chosen correctly. Stage mainly sets duration and intensity.",
+          "Very few patients carry many IPS points at once."
+        ]
+      },
+      {
+        "id": "frontline",
+        "kicker": "Frontline therapy",
+        "title": "Chemotherapy cures. Radiation is the optional toxic extra",
+        "body": "Advanced disease that remits with chemotherapy does not benefit from added radiation. Early disease has a small reduction in relapse with combined-modality therapy but more secondary cancers, thyroid disease, and premature heart disease and stroke, so overall survival is not clearly better. ABVD, doxorubicin, bleomycin, vinblastine, and dacarbazine, is given every other week, two treatments per cycle. In favorable early disease, four to six cycles without radiation give progression-free survival of 88–92% and overall survival of 97–100% at 5–7 years. Four cycles plus 30 Gy involved-field radiation may relapse slightly less often, without an overall-survival gain. Two cycles plus 20 Gy matched four cycles plus 30 Gy in especially favorable disease with two or fewer sites, but late-toxicity follow-up is incomplete. A negative PET after three cycles of ABVD predicted excellent outcome with no more therapy in one study. A negative PET after two cycles predicted good outcome with two further cycles and no radiation in another. Unfavorable early disease has a larger relapse penalty if radiation is omitted, still without an overall-survival difference. Options are four cycles plus involved-field radiation or six cycles of ABVD. Bulky disease has usually received combined modality therapy, although a negative PET after chemotherapy may remove the benefit of radiation. Stanford V and escalated BEACOPP have not improved early-stage survival and add toxicity. Advanced disease is six cycles of ABVD or of brentuximab vedotin plus AVD. Brentuximab targets CD30 and carries monomethyl auristatin E. ECHELON-1 showed progression-free and overall survival gains for brentuximab-AVD. A randomized comparison also found a progression-free benefit for nivolumab-AVD, with a more favorable toxicity profile, but longer follow-up and regulatory review were still pending. Fewer than 10% have a persistent positive PET after chemotherapy, and those partial responders may benefit from involved-field radiation.",
+        "points": [
+          "Do not add radiation after a complete response in advanced disease.",
+          "Bleomycin and doxorubicin are why lung and heart history matter.",
+          "Interim PET is a tool to omit radiation, not a reason to intensify everyone.",
+          "Escalated BEACOPP does not improve overall survival in early or advanced disease in the trials cited.",
+          "Nivolumab-AVD is promising but was not yet a settled new standard in this chapter."
+        ]
+      },
+      {
+        "id": "relapse",
+        "kicker": "Relapse",
+        "title": "Salvage, then transplant, still cures more than half of responders",
+        "body": "Relapse after an effective first regimen is rarely cured by more standard-dose chemotherapy alone. Salvage is given to prove chemosensitivity and to shrink the mass. Patients who respond completely or nearly so can be cured by autologous transplant more than half the time. Historical salvage regimens are ICE and GND. Brentuximab plus nivolumab, ICE plus nivolumab, and GND plus pembrolizumab now produce high complete-remission rates and have largely replaced chemotherapy alone when the patient has not already received the antibody. Checkpoint blockade may also sensitize the tumor to chemotherapy, and durable remissions after transplant seem more common. Whether transplant can be skipped after an excellent response to chemotherapy plus immunotherapy is being studied. Radiation can still salvage localized early-stage disease that does not respond enough to drugs. Consolidating that remission with transplant is debated. Brentuximab maintenance after transplant was superior to observation in the AETHERA trial for patients at high risk of progression. Anti-CD30 CAR T cells have early activity in multiply relapsed disease and are in multicenter phase 2 trials. PD-1 antibodies were developed because of PD-L1 overexpression on the Reed-Sternberg cell and produce high, often durable, response rates in relapse. They are also being combined with brentuximab or with the salvage regimens above to reach transplant.",
+        "points": [
+          "A negative or near-complete response to salvage is the ticket to autologous transplant.",
+          "Patients who never received brentuximab can receive it with a checkpoint inhibitor as salvage.",
+          "Pembrolizumab and nivolumab are the PD-1 antibodies named for relapsed disease.",
+          "Do not promise cure with another six months of ABVD after relapse.",
+          "Allogeneic transplant is reported in the literature but is not the standard next step after a good autologous-transplant candidate response."
+        ]
+      },
+      {
+        "id": "survivorship",
+        "kicker": "After the cure",
+        "title": "Second cancers, arteries, thyroid, and the popcorn-cell variant",
+        "body": "In some early-stage series, more patients died of late treatment effects than of Hodgkin lymphoma. Acute leukemia risk is concentrated in the first 10 years after alkylating agents plus radiation, is higher after MOPP-like or BEACOPP-like therapy than after ABVD or brentuximab-AVD, and is higher after repeated treatment and in patients treated after age 60. Carcinomas usually appear at least 10 years later and are linked to radiotherapy. Women who received chest radiation should start mammography or breast MRI 5–10 years after treatment, and anyone who received thoracic radiation should not smoke. Mediastinal radiation accelerates coronary disease, so cholesterol and smoking need attention. Neck radiation raises carotid disease, stroke, and thyroid cancer. Thoracic radiation also causes hypothyroidism, so thyrotropin should be checked before symptoms. Lhermitte syndrome, an electric sensation into the legs on neck flexion, occurs in about 15% after chest radiation. Alkylators permanently sterilize nearly all men. In women the infertility risk falls with younger age. Infertility is very rare after ABVD. Nodular lymphocyte-predominant disease is under 5% of Hodgkin lymphoma. The popcorn, or lymphocyte-and-histiocyte, cell is a clonal B cell positive for CD45, CD20, CD19, CD79a, and BCL2, and negative for CD15 and CD30. It can transform to diffuse large B-cell lymphoma, including the T-cell/histiocyte-rich type. About 75% of patients are male. Age peaks in children and at 30–40 years. About 75% have stage I or II disease, and B symptoms are uncommon. Early disease is treated with radiation, with a 15-year nonrelapse survival of 82%. Advanced asymptomatic disease may be watched. Symptomatic advanced disease has been treated with ABVD or R-CHOP. One series of R-CHOP had a 100% response and no relapse at 42 months, which is short follow-up for an indolent lymphoma.",
+        "points": [
+          "Screen the breasts of women who had chest radiation, starting 5–10 years later.",
+          "ABVD is much less leukemogenic and less sterilizing than MOPP or escalated BEACOPP.",
+          "Check TSH after thoracic radiation.",
+          "NLPHL is not classical Hodgkin lymphoma and should not be given the same immunophenotype.",
+          "CD20 expression is why rituximab-containing regimens are rational in NLPHL."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Choosing first treatment in classical Hodgkin lymphoma",
+        "caption": "Separate early from advanced disease, then use bulk, symptoms, and the interim PET before adding radiation.",
+        "columns": [
+          "Setting",
+          "Usual program",
+          "Radiation"
+        ],
+        "rows": [
+          [
+            "Early, favorable",
+            "ABVD for four to six cycles, sometimes only two if PET is negative and risk is very low",
+            "Often omitted. 20 Gy after two cycles, or 30 Gy after four, are combined-modality alternatives"
+          ],
+          [
+            "Early, unfavorable or bulky",
+            "ABVD for four cycles plus involved-field radiation, or six cycles of ABVD",
+            "More often used, especially for bulk, unless PET is negative and radiation is unsafe"
+          ],
+          [
+            "Advanced, stage III–IV",
+            "Six cycles of ABVD or brentuximab-AVD",
+            "Not after a complete response. Consider for the few with a persistently positive PET"
+          ],
+          [
+            "Relapse after chemotherapy",
+            "PD-1 antibody combinations or ICE or GND, then autologous transplant if responsive",
+            "Useful for localized residual early-stage disease"
+          ]
+        ]
+      },
+      {
+        "title": "Ann Arbor letters that change the stage",
+        "caption": "Read the number and the letter together. E is not stage IV, and B symptoms are defined, not vague.",
+        "columns": [
+          "Label",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "I–II",
+            "Early disease, one side of the diaphragm"
+          ],
+          [
+            "III–IV",
+            "Advanced disease. Any liver or marrow involvement is stage IV"
+          ],
+          [
+            "A",
+            "No B symptoms"
+          ],
+          [
+            "B",
+            "Weight loss >10% in six months, fever >38°C, or drenching night sweats"
+          ],
+          [
+            "E",
+            "One localized extranodal site, excluding liver and marrow"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Adding mantle or involved-field radiation to every early-stage patient despite a negative interim PET.",
+      "Using the lymphocyte-predominant immunophenotype rules for classical disease, or the reverse.",
+      "Staging marrow with a biopsy instead of PET and missing patchy disease, or irradiating a negative marrow.",
+      "Promising that escalated BEACOPP is more curative in the trials that showed only more toxicity.",
+      "Forgetting breast screening and smoking cessation after chest radiation.",
+      "Treating relapsed disease with more ABVD instead of salvage aimed at transplant.",
+      "Calling alcohol-induced node pain or Pel-Ebstein fever nonspecific and skipping a node exam."
+    ],
+    "questions": [
+      {
+        "q": "A 22-year-old with stage IIA nodular-sclerosis Hodgkin lymphoma has two node sites, no bulk, and an ESR of 20. PET is negative after two cycles of ABVD. What is a guideline-consistent plan?",
+        "choices": [
+          "Add 36 Gy to a mantle field now",
+          "Continue with two further cycles of ABVD and omit radiation",
+          "Switch to escalated BEACOPP for the remaining cycles",
+          "Stop all therapy because two cycles are always enough regardless of PET"
+        ],
+        "answer": 1,
+        "why": "A negative interim PET after two cycles of ABVD has been used to complete treatment with two more cycles and no radiation, with good outcomes. Favorable early disease treated with ABVD alone has progression-free survival around 88–92% and overall survival of 97–100% at 5–7 years. Extended mantle radiation is an older, more toxic field than involved-field treatment. Escalated BEACOPP has not improved early-stage overall survival. Stopping after two cycles was studied with low-dose radiation, not as PET-directed chemotherapy cessation for every patient."
+      },
+      {
+        "q": "Which patient has the strongest indication for brentuximab plus AVD rather than a plan that depends on radiation?",
+        "choices": [
+          "Stage III disease with night sweats and albumin of 3.2 g/dL",
+          "A single 2-cm neck node and no symptoms",
+          "Nodular lymphocyte-predominant lymphoma, stage IA",
+          "Relapse confined to one previously uninvolved axillary node"
+        ],
+        "answer": 0,
+        "why": "Advanced classical disease is treated with chemotherapy alone. Six cycles of brentuximab-AVD improved both progression-free and overall survival compared with ABVD in ECHELON-1. Stage III is advanced, so radiation is not added after a complete response. A single small node is early favorable disease, where ABVD with or without limited radiation is the discussion. Lymphocyte-predominant stage IA is treated with radiation. A localized relapse is a salvage and possible radiation question, not a frontline brentuximab-AVD indication."
+      },
+      {
+        "q": "A man relapses eight months after six cycles of ABVD. Repeat biopsy confirms classical Hodgkin lymphoma. He responds completely to nivolumab plus ICE. What offers the best chance of cure?",
+        "choices": [
+          "Two years of nivolumab maintenance and no transplant",
+          "Autologous stem-cell transplant",
+          "Immediate allogeneic transplant",
+          "Restart ABVD for six cycles"
+        ],
+        "answer": 1,
+        "why": "Standard-dose chemotherapy rarely cures relapse. Salvage is used to document sensitivity and reduce tumor bulk, and patients who reach a complete or near-complete response are cured by autologous transplant more than half the time. Nivolumab plus ICE is one of the combinations that gets patients to that transplant. ABVD is not salvage. Allogeneic transplant is not the first consolidative step for a fit patient who has just achieved a good response. Maintenance brentuximab is a posttransplant strategy from AETHERA, not a substitute for transplant."
+      },
+      {
+        "q": "A 34-year-old woman was cured of mediastinal Hodgkin lymphoma with ABVD and chest radiation at age 24. Which late-effect plan is appropriate?",
+        "choices": [
+          "No breast imaging until age 50, because radiation risk ends at 10 years",
+          "Mammography or breast MRI starting about 5–10 years after treatment, plus help to avoid smoking",
+          "Annual bone-marrow biopsy for life because leukemia risk rises after year 10",
+          "Levothyroxine now, without a TSH, because hypothyroidism is inevitable"
+        ],
+        "answer": 1,
+        "why": "Radiation-related carcinomas usually appear at least 10 years later, and the chapter specifically advises mammography or breast MRI 5–10 years after thoracic radiotherapy, plus smoking cessation. Acute leukemia risk is mainly in the first 10 years and is lower after ABVD than after MOPP or BEACOPP. Hypothyroidism is common after chest radiation and is found by measuring thyrotropin, not by treating everyone empirically. Coronary risk also rises and should be managed, but breast screening is the specific recommendation in this question."
+      }
+    ],
+    "diagrams": [
+      "stem-cell"
+    ],
+    "seeAlso": [
+      "113",
+      "115"
+    ]
+  }
+]

@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "093",
+    "number": 93,
+    "title": "Testicular Cancer",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 20,
+    "lede": "A germ-cell tumor in a young man is usually curable. The plan depends on seminoma versus nonseminoma, and on the stage after the orchiectomy, not on how frightened the scan looks.",
+    "bedside": "A 28-year-old man finds a painless hard testis. Before anyone starts chemotherapy, the testis comes out through an inguinal incision. AFP is 400. That single result means this is not a pure seminoma, whatever the frozen section suggested. You warn him that the markers will fall with their own half-lives, and that a second primary in the other testis remains a 1–2% lifetime risk.",
+    "anchors": [
+      "Germ-cell tumors are 95% of testicular neoplasms. About 9200 U.S. cases and 470 deaths were expected in 2023. About 95% of newly diagnosed patients are cured.",
+      "It is the most common cancer in males aged 15–39. About 5% of germ-cell tumors start outside the testis, usually mediastinum or retroperitoneum.",
+      "Seminomas never secrete AFP. AFP is up in 60–70% of nonseminomas. Any mixture is managed as nonseminoma. AFP half-life is 5–7 days. hCG half-life is 24–36 hours.",
+      "An isochromosome of 12p is present in most cases.",
+      "About 70% of seminomas are stage I. About 15% of stage I seminomas have occult retroperitoneal disease. Stage II nodes are split at 2 cm and 5 cm.",
+      "Without lymphovascular invasion, stage I nonseminoma recurs in about 20%. With it, recurrence is about 50% or higher.",
+      "Good-risk metastatic disease is cured in more than 90%. Intermediate-risk 5-year survival is about 80%, and poor-risk about 50%.",
+      "Contralateral germ-cell tumor occurs in 1–2%. Etoposide carries up to a 1–2% risk of AML, usually at 2–3 years, often with an 11q23 rearrangement."
+    ],
+    "ideas": [
+      {
+        "term": "Seminoma",
+        "gloss": "A germ-cell tumor that must be pure. It does not make AFP. A raised AFP reclassifies the case as nonseminoma."
+      },
+      {
+        "term": "IGCCCG risk",
+        "gloss": "Metastatic nonseminoma is grouped by the post-orchiectomy markers and the sites of disease. The group, not the scan alone, predicts cure."
+      },
+      {
+        "term": "Late relapse",
+        "gloss": "Progression more than 2 years after chemotherapy. It behaves differently from a first-year relapse and is often less chemosensitive."
+      },
+      {
+        "term": "i(12p)",
+        "gloss": "An isochromosome of the short arm of chromosome 12. It supports a germ-cell diagnosis when a midline carcinoma is otherwise unnamed."
+      }
+    ],
+    "path": [
+      {
+        "id": "who",
+        "kicker": "Who",
+        "title": "A young man's cancer, usually cured",
+        "body": "About 9200 American men were expected to be diagnosed in 2023, and 470 to die. Germ-cell tumors are 95% of testicular cancers and the most common malignancy from ages 15 to 39. Incidence after 50 is rising. Brothers of affected men carry a higher risk, nearly 50% higher in the sibling data the chapter cites. A man who has had one germ-cell tumor has a 1–2% chance of a contralateral primary. Five percent of germ-cell tumors never start in a testis. Those extragonadal primaries sit in the mediastinum or the retroperitoneum, and a man with a midline mass still needs the testes examined. Non-germ-cell tumors, Leydig and Sertoli among them, are uncommon and are not managed with the cisplatin programs below.",
+        "points": [
+          "Painless enlargement is the usual complaint. Pain does not exclude it.",
+          "Do not biopsy through the scrotum.",
+          "Count the other testis in the long-term plan."
+        ]
+      },
+      {
+        "id": "markers",
+        "kicker": "Markers",
+        "title": "AFP writes the diagnosis",
+        "body": "Treatment splits on two facts: pure seminoma or not, and the stage. Seminoma is about half of cases and must be 100% seminoma. AFP rises in 60–70% of nonseminomas and in no seminoma. A measurable AFP means nonseminoma even if the pathologist saw only seminoma. AFP's half-life is 5–7 days, so a level that is falling on schedule is not growing cancer. hCG's half-life is 24–36 hours. A false hCG rise can come from hypogonadism, marijuana, or the assay. LDH is a real but nonspecific marker. Serum miR-371a-3p is under study as a cleaner marker. Most tumors carry i(12p). That finding also rescues the diagnosis of an extragonadal germ-cell tumor when a midline carcinoma in a young nonsmoker looks undifferentiated. Those patients, treated with cisplatin, are cured in up to 20% of the poorly differentiated midline presentations the chapter describes.",
+        "points": [
+          "Repeat markers after the orchiectomy. Stage uses the postoperative values.",
+          "A falling AFP can still be above normal and be good news.",
+          "Do not call a mixed tumor a seminoma to make the treatment easier."
+        ]
+      },
+      {
+        "id": "stage",
+        "kicker": "Stage",
+        "title": "Most seminomas are stage I. Nonseminoma risk sits in the vessels.",
+        "body": "About 70% of new seminomas are stage I. After orchiectomy, surveillance, radiation to a para-aortic field, or a short course of carboplatin are all used. About 15% of clinical stage I seminomas hide disease in the retroperitoneum, which is why the abdomen is imaged. Stage II seminoma is 15–20% of new cases and is split by node size: IIA up to 2 cm, IIB more than 2 up to 5 cm, IIC more than 5 cm. About 40% of nonseminomas present as stage I. Without lymphovascular invasion, recurrence is about 20%. With invasion, it is about 50% or higher. Surveillance is acceptable, including in higher-risk men, because chemotherapy at relapse cures nearly all of them. Prophylactic retroperitoneal dissection is the historical alternative, not a requirement. Clinical stage II nonseminoma is about 15% of new cases. Metastatic disease is then risk-grouped. Good-risk patients are cured more than 90% of the time. Intermediate-risk 5-year survival is about 80%, and poor-risk about 50%. A few men with very rapid progression need chemotherapy before the orchiectomy.",
+        "points": [
+          "Orchiectomy is both treatment and the staging operation.",
+          "Lymphovascular invasion changes the nonseminoma conversation, not the seminoma one.",
+          "Poor-risk disease is still curable half the time. Do not sound hopeless."
+        ]
+      },
+      {
+        "id": "relapse",
+        "kicker": "Relapse and after",
+        "title": "First relapse can still be cured. Late relapse is a different disease.",
+        "body": "First relapse is treated with conventional salvage or with high-dose carboplatin and etoposide plus stem-cell rescue. TIP, paclitaxel with ifosfamide and cisplatin, is the common conventional program. A large retrospective comparison favored high-dose salvage across most risk groups, and centers still disagree about who needs it up front. Relapse more than 2 years later is late relapse and is often surgical disease as much as chemotherapy disease. About 30% of men are subfertile at diagnosis. Chemotherapy adds to that, and sperm banking comes before the first cycle. Risk of a second cancer and of cardiovascular disease rises with age over 40, renal failure, tobacco, and cumulative dose. Etoposide, including in high-dose programs, carries up to a 1–2% risk of acute myeloid leukemia at 2–3 years, typically with an 11q23 change. That is rare. It is not a reason to withhold curative cisplatin.",
+        "points": [
+          "Bank sperm before chemotherapy.",
+          "A mass years later can be teratoma. Markers may be normal.",
+          "Ask about tobacco. It is a late cardiac risk, not only a lung risk."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "How the markers sort a testicular mass",
+        "caption": "Drawn from the chapter's rules. Half-lives are for interpreting the fall after orchiectomy.",
+        "columns": [
+          "Finding",
+          "What it means"
+        ],
+        "rows": [
+          [
+            "AFP elevated",
+            "Not a pure seminoma. Manage as nonseminoma."
+          ],
+          [
+            "AFP half-life 5–7 days",
+            "A slower fall is residual disease, not slow clearance."
+          ],
+          [
+            "hCG half-life 24–36 h",
+            "Hypogonadism and marijuana can raise it falsely."
+          ],
+          [
+            "i(12p) in a midline carcinoma",
+            "Treat as a germ-cell tumor."
+          ],
+          [
+            "Good-risk metastases",
+            "Cure in more than 90%."
+          ],
+          [
+            "Poor-risk metastases",
+            "About 50% alive at 5 years. Still treat for cure."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Calling a tumor seminoma because the biopsy showed some seminoma, while AFP is up.",
+      "Starting chemotherapy before orchiectomy in a stable man.",
+      "Forgetting sperm banking.",
+      "Reading a falling AFP as failure because it is not yet normal.",
+      "Treating late relapse with the same expectation as a first-year relapse."
+    ],
+    "questions": [
+      {
+        "q": "AFP is 180 ng/mL after orchiectomy. The path report says pure seminoma. What is this?",
+        "choices": [
+          "Stage I seminoma, offer surveillance.",
+          "A nonseminoma, because seminoma does not secrete AFP.",
+          "A Leydig-cell tumor.",
+          "A false result that should be ignored if the histology is pure."
+        ],
+        "answer": 1,
+        "why": "The chapter is explicit. Seminomas never secrete AFP. Any AFP-producing tumor, and any mixed histology, is managed as nonseminoma."
+      },
+      {
+        "q": "A stage I nonseminoma has lymphovascular invasion. The recurrence risk is about:",
+        "choices": [
+          "Under 5%.",
+          "About 20%, the same as without invasion.",
+          "About 50% or higher.",
+          "Inevitable, so surveillance is forbidden."
+        ],
+        "answer": 2,
+        "why": "Without invasion, recurrence is about 20%. With invasion it is about 50% or higher. Surveillance is still allowed, because chemotherapy at relapse cures nearly everyone."
+      },
+      {
+        "q": "Good-risk metastatic nonseminoma is cured how often?",
+        "choices": [
+          "About 50%.",
+          "About 80%.",
+          "More than 90%.",
+          "Almost never, which is why high-dose chemotherapy is routine."
+        ],
+        "answer": 2,
+        "why": "More than 90% of good-risk patients are cured. Intermediate-risk 5-year survival is about 80%, and poor-risk about 50%."
+      },
+      {
+        "q": "A midline mediastinal carcinoma in a 24-year-old nonsmoker shows i(12p). Cisplatin-based treatment cures up to what share of this poorly differentiated presentation?",
+        "choices": [
+          "None. It is lung cancer.",
+          "Up to 20%.",
+          "More than 90%, like good-risk testis cancer.",
+          "Only if AFP is normal."
+        ],
+        "answer": 1,
+        "why": "Extragonadal and unrecognized germ-cell tumors in young men with midline disease can be cured in up to 20% of the poorly differentiated group when treated as germ-cell tumors. That is not the same cure rate as a good-risk testicular primary."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "080",
+      "097",
+      "109"
+    ]
+  },
+  {
+    "id": "094",
+    "number": 94,
+    "title": "Gynecologic Malignancies",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 24,
+    "lede": "Epithelial ovarian cancer is usually found after it has crossed the pelvis. Cervical cancer is an HPV disease that screening can interrupt. Endometrial cancer follows estrogen, except when it is the serous kind.",
+    "bedside": "A 61-year-old woman has a new pleural effusion and a CA-125 of several thousand. The ovaries look normal on ultrasound. You do not dismiss ovarian-type treatment. Primary peritoneal serous carcinoma is managed like epithelial ovarian cancer: debulk, then a taxane and a platinum. You also send germline BRCA testing on every epithelial ovarian cancer, including hers, so her sister can be counseled.",
+    "anchors": [
+      "An American woman has about a 1 in 72 lifetime risk of ovarian cancer, 1.6%. In 2024 about 19,710 cases and more than 13,270 deaths were expected.",
+      "Type 2 high-grade serous cancers lose TP53 in about 95% and BRCA function in nearly all. They are thought to start in the fallopian tube.",
+      "BRCA1 carries a 46–87% breast and 39–63% ovarian lifetime risk. BRCA2 carries 38–84% and 16.5–27%. Test every epithelial ovarian cancer for a germline mutation.",
+      "About 70% of women present with stage III disease. Platinum resistance means progression on treatment or within 6 months of the last dose.",
+      "Cervical cancer is the second most common cancer in women worldwide and the most lethal. In 2024 the U.S. expected about 13,960 cases and 4300 deaths. Worldwide, more than half a million cases and more than 300,000 deaths.",
+      "HPV 16 and 18 dominate. Types 31, 33, 35, 52, and 58 are also high risk. E6 and E7 disable p53 and Rb. The chapter's wording of which protein binds which target conflicts with chapter 76. The biology used here is chapter 76's: E6 takes p53, E7 takes Rb.",
+      "Uterine corpus cancers: about 66,200 cases and 13,030 deaths expected in 2024. Lynch syndrome carries about a 4% annual endometrial-cancer risk.",
+      "Molar pregnancy is about 1 in 1500 conceptions in Western countries, and as high as 1 in 3 in women conceiving after 50. Persistent disease follows about 5% of partial moles."
+    ],
+    "ideas": [
+      {
+        "term": "Type 2 ovarian cancer",
+        "gloss": "High-grade serous disease. TP53 is lost, homologous recombination is broken, and the cell of origin is usually tubal, not the ovarian surface."
+      },
+      {
+        "term": "Platinum-free interval",
+        "gloss": "Time from the last platinum dose to progression. Under 6 months is resistant disease and changes the next regimen."
+      },
+      {
+        "term": "Complete mole",
+        "gloss": "Diploid, both chromosome sets paternal, no fetus. Partial moles are triploid, from two sperm, and can form a fetus briefly."
+      },
+      {
+        "term": "Unopposed estrogen",
+        "gloss": "The driver of type 1 endometrial cancer. Obesity, estrogen-only hormone therapy, and tamoxifen all push in that direction. Progestins oppose it."
+      }
+    ],
+    "path": [
+      {
+        "id": "ovary",
+        "kicker": "Ovary",
+        "title": "Most epithelial cancers are type 2, and most are already stage III",
+        "body": "Epithelial tumors are the bulk of ovarian cancer. Serous histology is 60–70%, mucinous about 10%, endometrioid 10–15%, and clear cell 10–15%. Borderline tumors are a real third category, about 16% of some series, between benign and frankly malignant. Type 1 cancers are lower grade and carry KRAS, BRAF, PTEN, or PIK3CA. Type 2 high-grade serous cancers acquire TP53 loss and broken BRCA function while still in the tube, then implant on peritoneum. MUC16 on the cancer cell binds mesothelin. CA-125 is that shed mucin. It is useful and not specific. About 70% of women present with disease already in the peritoneal cavity or nodes. Stage I is the ovary, stage II the pelvis, stage III the peritoneal cavity and retroperitoneal nodes, stage IV distant organs or the abdominal wall and pleura. Between ages 50 and 60 only about 1 in 2000 women harbors an undetected ovarian cancer, which is why screening, even in BRCA families in the studies cited, has not solved early detection.",
+        "points": [
+          "A normal-looking ovary does not exclude müllerian carcinomatosis.",
+          "Clear cell is type 1 by some groupings and still aggressive.",
+          "Do not use CA-125 as a screening test in an average-risk woman."
+        ]
+      },
+      {
+        "id": "brca",
+        "kicker": "Inheritance",
+        "title": "Test every epithelial ovarian cancer",
+        "body": "Germline BRCA1 or BRCA2 testing is recommended for every woman with an incident epithelial ovarian cancer, so relatives can be found. Breast-cancer risk is 46–87% with BRCA1 and 38–84% with BRCA2. Ovarian risk is 39–63% and 16.5–27%. Risk-reducing removal of tubes and ovaries is timed after childbearing, ideally before 40. Salpingectomy alone is discussed as a breast-cancer-sparing way to cut ovarian risk, and the chapter notes a separate breast-risk reduction of about 50% from premenopausal oophorectomy. Other homologous-repair genes, PALB2 among them, add risk at lower penetrance. Lynch syndrome, from mismatch-repair genes, raises ovarian and endometrial cancer risk and is managed as a different pedigree. Somatic BRCA loss inside the tumor still matters for treatment, because PARP inhibition exploits the broken repair. The chapter's point for the clinic is simpler than the drug list: do not wait for a striking family history before you test the woman in front of you.",
+        "points": [
+          "Family history can be absent and the mutation still present.",
+          "Prostate and pancreas belong in a BRCA2 pedigree.",
+          "A variant of unknown significance is not a positive test. See chapter 76."
+        ]
+      },
+      {
+        "id": "cervix-uterus",
+        "kicker": "Cervix and uterus",
+        "title": "HPV for the cervix. Estrogen for most uterine cancers.",
+        "body": "Worldwide, cervical cancer is the second most common cancer in women and the most deadly, with more than half a million new cases and more than 300,000 deaths expected in 2024. The U.S. numbers are about 13,960 cases and 4300 deaths. High-risk HPV infects the transformation zone. Types 16 and 18 lead. Types 31, 33, 35, 52, and 58 are also high risk. Most sexually active adults meet HPV and clear it. Persistent infection integrates, and dysplasia can become cancer over years. HPV-negative tumors are fewer, occur in older women, and more often carry KRAS, ARID1A, or PTEN. The Pap smear exists because that interval is years long. Vaccination and the screening schedule in chapter 75 are the prevention. Endometrial adenocarcinoma is the most common gynecologic cancer in the United States, about 66,200 cases and 13,030 deaths expected in 2024. Unopposed estrogen, from obesity, estrogen-only menopause therapy, or an estrogen-producing tumor, drives type 1 disease. Tamoxifen is anti-estrogen in the breast and weakly estrogenic in the uterus. About 75–80% of endometrial cancers are this estrogen-linked adenocarcinoma. Serous and clear-cell tumors are the type 2 minority and are not explained by the same hormone story. A woman with Lynch syndrome has about a 4% yearly risk of endometrial cancer, on the order of a 200-fold increase over her peers. Leiomyosarcoma is a smooth-muscle cancer and is not a fibroid that 'turned.'",
+        "points": [
+          "HPV-negative cervix cancer is a different genotype. Do not force it into the HPV story.",
+          "Postmenopausal bleeding is endometrial cancer until sampled.",
+          "Progestins oppose the estrogen drive. Estrogen alone does not."
+        ]
+      },
+      {
+        "id": "gtd",
+        "kicker": "Trophoblast",
+        "title": "A mole is paternal tissue. hCG is the marker.",
+        "body": "Gestational trophoblastic disease runs from a hydatidiform mole to choriocarcinoma. In Western countries a mole complicates about 1 in 1500 conceptions. Rates are higher in parts of Southeast Asia, where diets low in carotene and animal fat are part of the association the chapter notes. Risk rises at the edges of reproductive age, under 16 and over 50, and in older women a conception may be molar as often as one time in three. A complete mole is diploid and entirely paternal: one sperm enters an empty egg and the genome duplicates. There is no fetus. A partial mole is triploid, two sperm and one egg, so two-thirds of the DNA is paternal. A fetus can start and usually aborts, hCG and AFP are both high, and persistent trophoblastic disease follows about 5% of partial moles. Invasion of the myometrium happens in no more than one in six complete moles. Follow hCG to zero. A plateau or a rise is the disease, not a new pregnancy, until you prove otherwise.",
+        "points": [
+          "Complete mole, no fetus. Partial mole, maybe a fetus, then loss.",
+          "Age over 50 is a molar pregnancy until proved otherwise.",
+          "Choriocarcinoma can follow a normal pregnancy, not only a mole."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Where to put a gynecologic cancer on the first visit",
+        "caption": "The split that changes testing and surgery.",
+        "columns": [
+          "Presentation",
+          "First classification"
+        ],
+        "rows": [
+          [
+            "High-grade serous, tube or ovary or peritoneum",
+            "Type 2. Send germline BRCA. Plan around platinum."
+          ],
+          [
+            "Low-grade serous, endometrioid, or mucinous ovary",
+            "Type 1 genetics until proved otherwise. KRAS, BRAF, PTEN, PIK3CA."
+          ],
+          [
+            "Postmenopausal bleeding",
+            "Endometrial sample. Most are estrogen-linked type 1."
+          ],
+          [
+            "Abnormal cytology",
+            "HPV lesion of the cervix until the biopsy says otherwise."
+          ],
+          [
+            "Very high hCG after a pregnancy",
+            "Trophoblastic disease. Separate complete from partial mole."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Skipping germline testing because the family history is quiet.",
+      "Calling progression at 4 months platinum-sensitive.",
+      "Screening average-risk women with CA-125.",
+      "Treating a leiomyosarcoma like an endometrial adenocarcinoma.",
+      "Stopping hCG follow-up after a partial mole because the risk is 'only' 5%."
+    ],
+    "questions": [
+      {
+        "q": "A woman with high-grade serous ovarian cancer has no affected relatives. Germline BRCA testing is:",
+        "choices": [
+          "Not indicated.",
+          "Recommended for every epithelial ovarian cancer.",
+          "Useful only if she is under 40.",
+          "Replaced by a CA-125 trend."
+        ],
+        "answer": 1,
+        "why": "The chapter recommends germline BRCA1/2 testing for all incident epithelial ovarian cancers, to find the proband and then her relatives. Family history is an insensitive screen."
+      },
+      {
+        "q": "Progression 4 months after the last platinum dose is:",
+        "choices": [
+          "Platinum-sensitive, retreat with platinum.",
+          "Platinum-resistant.",
+          "A new primary.",
+          "Proof of BRCA mutation."
+        ],
+        "answer": 1,
+        "why": "Resistance is persistence on platinum or recurrence within 6 months of the last dose. The next treatment is chosen from that interval."
+      },
+      {
+        "q": "Which mole can contain fetal tissue?",
+        "choices": [
+          "Complete mole, which is entirely paternal and has no fetus.",
+          "Partial mole, which is triploid after two sperm fertilize one egg.",
+          "Neither.",
+          "Both equally."
+        ],
+        "answer": 1,
+        "why": "Complete moles are diploid paternal genomes in an empty egg, with no fetal development. Partial moles are triploid and often abort in the late first or early second trimester. About 5% of partial moles persist."
+      },
+      {
+        "q": "Worldwide, cervical cancer is best described, in this chapter, as:",
+        "choices": [
+          "Rare outside the United States.",
+          "The second most common cancer in women and the most lethal, driven by persistent high-risk HPV.",
+          "An estrogen-driven adenocarcinoma.",
+          "A Lynch-syndrome tumor."
+        ],
+        "answer": 1,
+        "why": "The chapter calls cervical cancer the second most common and the most lethal malignancy in women worldwide. HPV 16 and 18 lead. Endometrial cancer is the estrogen and Lynch story."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "075",
+      "076",
+      "084",
+      "097"
+    ]
+  },
+  {
+    "id": "095",
+    "number": 95,
+    "title": "Primary and Metastatic Tumors of the Nervous System",
+    "section": "neoplastic",
+    "author": "Mary Jane Lim-Fat, Patrick Y. Wen",
+    "minutes": 24,
+    "lede": "A malignant glioma is named by its mutations now, not only by how wild the cells look. Metastases outnumber every primary brain tumor put together.",
+    "bedside": "A 58-year-old man has two weeks of word-finding trouble and a ring-enhancing right frontal mass. You start dexamethasone at 4–12 mg a day because he is symptomatic, not because every brain lesion gets steroids. You tell the family this is more likely a metastasis than a glioma, that a seizure in this setting is common, and that the tissue, including IDH and 1p/19q if it is a glioma, will decide whether he has years or months.",
+    "anchors": [
+      "About 95,000 primary brain tumors a year in the United States. At least 27,000 are malignant, mostly gliomas. Meningioma is 41%, vestibular schwannoma 10%, primary CNS lymphoma about 2%.",
+      "Brain metastases are about three times as common as all primary brain tumors and are diagnosed in about 150,000 people a year.",
+      "Leptomeningeal and epidural metastases each occur in about 2–12% of people with systemic cancer.",
+      "Seizures occur in about 25% of patients with brain metastases or high-grade glioma, and are the first symptom in up to 90% of some of those groups.",
+      "Venous thromboembolism occurs in 20–30% of high-grade gliomas.",
+      "IDH-mutant, 1p/19q-intact tumors are astrocytomas. IDH-mutant, 1p/19q-codeleted tumors are oligodendrogliomas, about 15–20% of gliomas. CDKN2A/B homozygous deletion makes an IDH-mutant astrocytoma grade 4.",
+      "Glioblastoma accounts for more than 12,000 U.S. cases a year. Radiation, 60 Gy in 30 fractions, plus temozolomide lengthens median survival to 15–18 months from 12 months with radiation alone. About 10% are alive at 5 years.",
+      "Over age 65–70, 40 Gy in 3 weeks with temozolomide is a reasonable equivalent. Bevacizumab lengthens progression-free survival, not overall survival."
+    ],
+    "ideas": [
+      {
+        "term": "IDH-mutant glioma",
+        "gloss": "A biologically quieter adult glioma. Codeletion of 1p and 19q makes it an oligodendroglioma and a better actor. Intact 1p/19q makes it an astrocytoma."
+      },
+      {
+        "term": "MGMT methylation",
+        "gloss": "Silencing of a DNA-repair gene that removes the damage temozolomide makes. Methylated tumors benefit more from the drug."
+      },
+      {
+        "term": "Glioblastoma",
+        "gloss": "An IDH-wild-type adult diffuse glioma, often with EGFR amplification, chromosome 7 gain and 10 loss, or a TERT promoter mutation."
+      },
+      {
+        "term": "Vorasidenib",
+        "gloss": "An IDH inhibitor that delays progression in IDH-mutant low-grade glioma. It is not a glioblastoma drug."
+      }
+    ],
+    "path": [
+      {
+        "id": "approach",
+        "kicker": "First hours",
+        "title": "Steroids for symptoms. Do not assume the mass is primary.",
+        "body": "Headache, nausea, cognitive change, personality change, and gait failure are the general symptoms. Focal deficits and seizures mark the site. Seizures strike about a quarter of patients with metastases or high-grade glioma and present the illness in up to 90% of some series. Dexamethasone, 4–12 mg a day, is the steroid because it has little mineralocorticoid effect. Use it for pressure and edema, and plan the taper. Enzyme-inducing antiseizure drugs are avoided when chemotherapy is coming. Lamotrigine, valproate, and lacosamide are the chapter's examples of drugs that do not induce those enzymes. One in five to one in three patients with a high-grade glioma develops venous thrombosis. Prophylaxis for everyone is not the lesson. A high index of suspicion is. Metastases are three times as common as all primary brain tumors combined. Lung, breast, melanoma, kidney, and colon are the usual sources, and a search for them belongs in the first week unless the imaging is already a classic meningioma in a well person.",
+        "points": [
+          "A solitary mass can still be a metastasis.",
+          "Do not leave a patient on 16 mg of dexamethasone out of habit.",
+          "Swollen legs in a glioma patient are a clot until proved otherwise."
+        ]
+      },
+      {
+        "id": "adult",
+        "kicker": "Adult gliomas",
+        "title": "IDH and 1p/19q replace the old names",
+        "body": "The 2021 WHO classification splits adult diffuse gliomas by molecule. IDH mutation plus intact 1p/19q is astrocytoma, graded 2, 3, or 4. Homozygous CDKN2A/B deletion promotes an IDH-mutant astrocytoma to grade 4 even when the slide looks lower grade. IDH mutation plus 1p/19q codeletion is oligodendroglioma, grade 2 or 3, about 15–20% of gliomas, and the grade 3 tumors live more than 10 years with resection, radiation, and chemotherapy. Grade 2 IDH-mutant tumors are often nonenhancing T2/FLAIR lesions in younger adults. Vorasidenib delays their progression. Radiation and chemotherapy enter when the tumor is growing, symptomatic, or the patient is older, including over 40 in the evidence the chapter cites for some low-grade cases. Median survival around 10 years is the frame for lower-grade IDH-mutant disease, not for glioblastoma. High-grade IDH-mutant astrocytoma is treated with radiation and temozolomide, and survival for what used to be called anaplastic astrocytoma runs from about 3 to 9 years.",
+        "points": [
+          "Do not call a codeleted tumor a glioblastoma.",
+          "A lower-grade IDH-mutant astrocytoma with CDKN2A/B loss is grade 4.",
+          "Vorasidenib is for the IDH-mutant tumor you are trying not to radiate yet."
+        ]
+      },
+      {
+        "id": "gbm",
+        "kicker": "Glioblastoma",
+        "title": "Sixty gray, temozolomide, and a median under a year and a half",
+        "body": "Glioblastoma is the common malignant primary, more than 12,000 U.S. cases a year. It enhances, it swells, and the FLAIR signal around it is infiltrated brain, not harmless edema. Maximal safe resection is followed by 60 Gy in thirty 2-Gy fractions with temozolomide during radiation and for 6 months after. Median survival moves from 12 months with radiation alone to 15–18 months, and about 10% are alive at 5 years. MGMT-promoter methylation predicts more benefit from temozolomide. Patients older than about 65–70 can take 40 Gy in 3 weeks with temozolomide and do about as well as with the 6-week course. Bevacizumab reduces edema and steroid need and lengthens progression-free survival without lengthening overall survival. In recurrent disease a phase 3 comparison of bevacizumab and nivolumab found the same median survival, about 10 months. Immune checkpoint drugs have not changed that average.",
+        "points": [
+          "The FLAIR edge is tumor. Surgery cannot chase all of it.",
+          "Quote 15–18 months, not 'a few years,' unless MGMT and age support a kinder talk.",
+          "Bevacizumab is for swelling and scans, not for a longer life."
+        ]
+      },
+      {
+        "id": "other",
+        "kicker": "The rest",
+        "title": "Meningioma, lymphoma, metastases, and the coverings",
+        "body": "Meningioma is the most common primary CNS tumor, 41%. Many are observed. Symptomatic or growing tumors are resected or radiated. Vestibular schwannoma is about 10% and is the NF2 tumor as well as a sporadic one. Primary CNS lymphoma is about 2%, and in immunocompromised patients it is an EBV-related mass that can melt with steroids before the biopsy. Try not to start dexamethasone until the diagnosis is secured if lymphoma is likely. Metastases are treated according to number, control of the body disease, and performance. Surgery or radiosurgery for a few lesions, whole-brain radiation when they are many, with the cognitive cost stated out loud. Leptomeningeal disease presents with multifocal cranial and spinal signs. Epidural spinal metastasis is the cord-compression emergency of chapter 80. Radiation injury to brain and cord, and chemo neuropathies, are their own late syndromes. Pediatric-type gliomas, including histone H3 K27M midline tumors, occur in adults and should be named when the molecule says so.",
+        "points": [
+          "Hold steroids if you are about to biopsy a possible lymphoma.",
+          "NF2 is bilateral vestibular schwannomas until proved otherwise.",
+          "A headache plus cranial-nerve pile-up is leptomeningeal disease until the fluid says no."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Name the adult diffuse glioma before you quote a survival",
+        "caption": "2021 WHO logic, as this chapter uses it.",
+        "columns": [
+          "Molecule",
+          "Name",
+          "Outlook in this chapter"
+        ],
+        "rows": [
+          [
+            "IDH mutant, 1p/19q intact",
+            "Astrocytoma, grade 2–4",
+            "Years to a decade if lower grade. CDKN2A/B loss makes grade 4."
+          ],
+          [
+            "IDH mutant, 1p/19q codeleted",
+            "Oligodendroglioma, grade 2–3",
+            "Grade 3 survival often beyond 10 years."
+          ],
+          [
+            "IDH wild type, EGFR / +7/−10 / TERT",
+            "Glioblastoma",
+            "Median 15–18 months with radiation and temozolomide."
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Calling every enhancing mass a glioblastoma before IDH is back.",
+      "Starting high-dose steroids before a lymphoma biopsy.",
+      "Promising that bevacizumab extends life.",
+      "Forgetting prophylaxis questions around clots, and forgetting that prophylaxis is not automatic.",
+      "Quoting glioblastoma numbers to a patient with an oligodendroglioma."
+    ],
+    "questions": [
+      {
+        "q": "Which molecular pair is an oligodendroglioma?",
+        "choices": [
+          "IDH wild type and EGFR amplification.",
+          "IDH mutation and 1p/19q codeletion.",
+          "IDH mutation and intact 1p/19q.",
+          "H3 K27M."
+        ],
+        "answer": 1,
+        "why": "Codeletion of 1p and 19q plus an IDH mutation defines oligodendroglioma. Intact 1p/19q with IDH mutation is astrocytoma. IDH wild type with EGFR or +7/−10 is glioblastoma. H3 K27M is a diffuse midline glioma."
+      },
+      {
+        "q": "Standard chemoradiation for glioblastoma changes median survival from about 12 months to:",
+        "choices": [
+          "6 months.",
+          "15–18 months, with about 10% alive at 5 years.",
+          "10 years.",
+          "No change. Temozolomide is cosmetic."
+        ],
+        "answer": 1,
+        "why": "Sixty gray in 30 fractions with concurrent and adjuvant temozolomide is the regimen. Median survival is 15–18 months versus 12 with radiation alone."
+      },
+      {
+        "q": "Bevacizumab in glioblastoma reliably does what?",
+        "choices": [
+          "Doubles overall survival.",
+          "Lengthens progression-free survival and reduces steroid need, without an overall-survival gain.",
+          "Replaces radiation.",
+          "Only works in oligodendroglioma."
+        ],
+        "answer": 1,
+        "why": "The chapter is plain. Progression-free survival and edema improve. Overall survival does not. A recurrent-disease trial against nivolumab found about 10 months median survival in both arms."
+      },
+      {
+        "q": "Brain metastases compared with primary brain tumors:",
+        "choices": [
+          "Are rarer.",
+          "Are about three times as common as all primary brain tumors combined.",
+          "Are usually meningiomas.",
+          "Do not cause seizures."
+        ],
+        "answer": 1,
+        "why": "About 150,000 people a year are diagnosed with brain metastases, roughly triple the primary tumors. Seizures occur in about a quarter of patients with metastases or high-grade glioma."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "080",
+      "076",
+      "099"
+    ]
+  },
+  {
+    "id": "096",
+    "number": 96,
+    "title": "Soft Tissue and Bone Sarcomas and Bone Metastases",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 20,
+    "lede": "A sarcoma is a mesenchymal cancer. Shelling it out of its capsule leaves tumor behind. The lung is where it goes, except when it is a GIST or a few other named exceptions.",
+    "bedside": "A 46-year-old woman has a deep thigh mass that a surgeon 'shelled out' last month because it felt encapsulated. The margin is positive. You explain that local recurrence after that maneuver is 50–90%, that the next operation has to be wide, and that radiation can still hold the limb. You also send the tissue for a translocation. Synovial sarcoma, if that is what this is, carries t(X;18) in about 90% of cases.",
+    "anchors": [
+      "Soft-tissue sarcomas are under 1% of cancers. About 13,400 U.S. cases in 2023, 3 per 100,000. They are 0.7% of adult cancers and 6.5% of childhood cancers. Fifteen percent occur before age 15 and 40% after 55.",
+      "About 60% arise in an extremity. Thirty percent arise in the trunk, and the retroperitoneum is 40% of trunk lesions.",
+      "Nodes are involved in about 5%, except synovial, epithelioid, clear-cell, angiosarcoma, and rhabdomyosarcoma, where nodal spread reaches about 17%. Lung is the usual distant site.",
+      "Marginal excision recurs locally in 50–90%. Wide excision plus radiation controls the primary in 85–90%.",
+      "Adjuvant chemotherapy adds about 4% overall survival across sites and about 7% in extremity disease. An anthracycline plus ifosfamide is the regimen with that signal.",
+      "Metastatic soft-tissue sarcoma is usually incurable, but up to 20% reach a long remission. Chemotherapy complete remissions are under 10%. Surgery of metastases helps 30–40% of selected patients.",
+      "Three years of adjuvant imatinib beats 1 year for high-risk GIST. Sunitinib, regorafenib, and ripretinib follow imatinib. Avapritinib is for PDGFRA D842V.",
+      "Bone sarcomas are 0.2% of cancers, about 3970 U.S. cases in 2023. Osteosarcoma is almost 45% of bone sarcomas, and about 60% of those are in children."
+    ],
+    "ideas": [
+      {
+        "term": "Marginal excision",
+        "gloss": "Cutting along the apparent capsule. Sarcoma cells sit outside that plane. Local recurrence follows in half to nearly all such operations."
+      },
+      {
+        "term": "Synovial sarcoma translocation",
+        "gloss": "t(X;18) fuses SS18 (SYT) on 18 to SSX1 or SSX2 on X. About 90% of synovial sarcomas have it. SSX2 may live longer than SSX1."
+      },
+      {
+        "term": "GIST",
+        "gloss": "A sarcoma driven by KIT or PDGFRA. Imatinib is the adjuvant and the first metastatic drug. It does not behave like a leiomyosarcoma."
+      },
+      {
+        "term": "INI1 loss",
+        "gloss": "The change in epithelioid sarcoma that turns EZH2 on. Tazemetostat, an EZH2 inhibitor, is approved for that metastatic disease."
+      }
+    ],
+    "path": [
+      {
+        "id": "soft",
+        "kicker": "Soft tissue",
+        "title": "Rare, deep, and not a carcinoma",
+        "body": "Sarcomas are mesenchymal. They arise in muscle, fat, fibrous tissue, vessels, and nerve. They are under 1% of malignancies and affect every age: 15% before 15, 40% after 55. The 2023 U.S. count was about 13,400, an age-adjusted 3 per 100,000. About 60% start in a limb, 30% in the trunk. Of trunk tumors, 40% are retroperitoneal, where they are found late. Li-Fraumeni syndrome, germline TP53, loads the family with sarcoma, breast cancer, osteosarcoma, brain tumor, leukemia, and adrenal carcinoma. NF1, the gene on the centromeric region of chromosome 17, produces neurofibromas that can become malignant peripheral nerve sheath tumors. RB1 on 13q14 is the other classic germline hit. HHV-8 causes Kaposi sarcoma. No other sarcoma has that viral link. About 20 histologic families exist. The translocation, when there is one, is the diagnosis.",
+        "points": [
+          "A deep mass bigger than a golf ball is a sarcoma until biopsied properly.",
+          "Retroperitoneal pain is often a late symptom.",
+          "Ask about family cancers before you call it sporadic."
+        ]
+      },
+      {
+        "id": "local",
+        "kicker": "Local control",
+        "title": "Wide margin, then radiation. Chemotherapy is a small survival gain.",
+        "body": "The pseudocapsule is tumor. Cutting it out recurs in 50–90%. A wide excision with a negative margin, usually followed by radiation, controls the site in 85–90%, which is what amputation used to buy. Nodes are uncommon, about 5%, so a routine nodal dissection is not part of the operation. The exceptions, nodal in about 17%, are synovial sarcoma, epithelioid sarcoma, clear-cell sarcoma, angiosarcoma, and rhabdomyosarcoma. Lung is the metastatic organ to scan. GIST and a few others break that rule. Adjuvant doxorubicin-based chemotherapy, especially with ifosfamide, adds about 4% overall survival in meta-analysis and about 7% for extremity primaries. One anthracycline-ifosfamide analysis found a 6% survival advantage, larger in high-risk tumors (high grade, at least 5 cm, or locally recurrent), and a 10-year survival around 61% is reported for that treated high-risk group. The gain is real and modest. It is not a reason to give chemotherapy to every small, low-grade tumor.",
+        "points": [
+          "Do not shell it out.",
+          "Image the chest.",
+          "Quote a few percentage points, not a cure, for adjuvant chemotherapy."
+        ]
+      },
+      {
+        "id": "met",
+        "kicker": "Metastatic and special",
+        "title": "Most are incurable. A few histologies have a drug that fits.",
+        "body": "Metastatic soft-tissue sarcoma is largely incurable. Up to 20% still reach a long remission, more often by resecting lung metastases (30–40% of those selected) than by chemotherapy, which produces a complete response in under 10%. Median survival has moved into the 13–18 month range in later lines as drugs accumulated. Trabectedin beat dacarbazine in a phase 3 trial in selected histologies. Tazemetostat is for INI1-deficient epithelioid sarcoma. An mTOR inhibitor is approved for malignant PEComa. Nirogacestat, a gamma-secretase inhibitor, is approved for desmoid tumors, which are locally aggressive and rarely metastasize. GIST is the bright exception. Imatinib is standard for advanced disease and as adjuvant therapy after a complete resection. Three years beat one year in high-risk GIST. Sunitinib is second line, regorafenib third, ripretinib fourth. Avapritinib is for the PDGFRA D842V mutant that ignores imatinib. Checkpoint inhibitors fail in most sarcomas. Atezolizumab produced responses in about a third of alveolar soft-part sarcomas.",
+        "points": [
+          "Send KIT and PDGFRA before calling a gastric tumor a leiomyosarcoma.",
+          "Desmoid is not treated like a metastasizing sarcoma.",
+          "Lung metastasectomy is a real option in a fit patient with a slow pace."
+        ]
+      },
+      {
+        "id": "bone",
+        "kicker": "Bone",
+        "title": "Osteosarcoma in the young. Metastasis in the old.",
+        "body": "Primary bone sarcomas were about 3970 U.S. cases in 2023, 0.2% of cancers. Osteosarcoma is almost 45% of them, and about 60% of osteosarcomas are in children and adolescents, usually around the knee. Chondrosarcoma is a disease of adults and is largely a surgical disease because chemotherapy does little. Ewing sarcoma is the round-cell tumor of bone and soft tissue in the young, treated with chemotherapy, surgery, and radiation. A plasmacytoma is not a sarcoma. It belongs with the plasma-cell disorders. Far more common than any of these is metastasis to bone. Cortical destruction favors metastasis over osteoporosis. Lymphoma in bone can be cured. Prostate and breast metastases often answer to hormone therapy. External radiation treats pain. Strontium-89, samarium-153, and radium-223 are bone-seeking radiopharmaceuticals for osteoblastic disease. Hypercalcemia is managed as in the paraneoplastic chapter. A new bone pain in a person with a known cancer is a metastasis, a fracture, or cord compression until imaged.",
+        "points": [
+          "Osteosarcoma is a children's and teenagers' tumor around the growth plate.",
+          "Do not give Ewing chemotherapy recipes to a chondrosarcoma.",
+          "Bone pain plus cancer equals an image, not a reassurance."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Drugs that belong to one sarcoma",
+        "caption": "These are histology-specific. They are not a general sarcoma regimen.",
+        "columns": [
+          "Disease",
+          "Drug the chapter names"
+        ],
+        "rows": [
+          [
+            "GIST, including high-risk resected disease",
+            "Imatinib. Three years beats one as adjuvant. Then sunitinib, regorafenib, ripretinib."
+          ],
+          [
+            "PDGFRA D842V GIST",
+            "Avapritinib"
+          ],
+          [
+            "INI1-loss epithelioid sarcoma",
+            "Tazemetostat"
+          ],
+          [
+            "Malignant PEComa",
+            "An mTOR inhibitor"
+          ],
+          [
+            "Desmoid",
+            "Nirogacestat"
+          ],
+          [
+            "Alveolar soft-part sarcoma",
+            "Atezolizumab, responses in about a third"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Shelling out a thigh mass.",
+      "Ordering a nodal dissection for a typical sarcoma.",
+      "Treating GIST with doxorubicin alone.",
+      "Stopping adjuvant imatinib at one year in high-risk GIST.",
+      "Calling every bone lesion a primary sarcoma in a 70-year-old."
+    ],
+    "questions": [
+      {
+        "q": "A surgeon removed a thigh sarcoma along its capsule. The local recurrence risk is:",
+        "choices": [
+          "Under 10%.",
+          "50–90%.",
+          "The same as a wide negative margin.",
+          "Zero if radiation is added to a positive scattered margin without re-excision."
+        ],
+        "answer": 1,
+        "why": "Marginal excision leaves tumor beyond the apparent capsule and recurs in 50–90%. Wide excision plus radiation is what reaches 85–90% local control."
+      },
+      {
+        "q": "High-risk GIST, completely resected. Adjuvant imatinib for:",
+        "choices": [
+          "One year, which is as good as three.",
+          "Three years, which beat one year.",
+          "Life, because the trial showed infinite duration is required.",
+          "None. GIST does not respond to imatinib."
+        ],
+        "answer": 1,
+        "why": "Three years of adjuvant imatinib was superior to one year in high-risk GIST. The best duration beyond that is still unknown. Imatinib is the drug. Doxorubicin is not the GIST story."
+      },
+      {
+        "q": "Which sarcoma commonly spreads to lymph nodes?",
+        "choices": [
+          "Most liposarcomas, in more than half.",
+          "Synovial sarcoma, epithelioid sarcoma, clear-cell sarcoma, angiosarcoma, and rhabdomyosarcoma, around 17%.",
+          "No sarcoma ever involves nodes.",
+          "Only GIST."
+        ],
+        "answer": 1,
+        "why": "Nodes are involved in about 5% of soft-tissue sarcomas overall. The named exceptions reach about 17%. Lung is the usual distant site."
+      },
+      {
+        "q": "Osteosarcoma as a share of bone sarcomas, and who gets it:",
+        "choices": [
+          "Almost 45%, and about 60% of patients are children.",
+          "The most common bone tumor of the elderly.",
+          "A carcinoma of bone.",
+          "Always metastatic at diagnosis, so surgery is futile."
+        ],
+        "answer": 0,
+        "why": "Osteosarcoma is almost 45% of bone sarcomas. About 60% occur in children. Bone sarcomas as a group were only about 3970 U.S. cases in 2023."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "076",
+      "080",
+      "098"
+    ]
+  },
+  {
+    "id": "097",
+    "number": 97,
+    "title": "Carcinoma of Unknown Primary",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 18,
+    "lede": "An unknown primary is not a license to scan forever. A few patterns are treatable as a known cancer. The rest need an honest prognosis and a regimen, not another tumor marker.",
+    "bedside": "A 58-year-old woman has adenocarcinoma in one axillary node. Mammogram and ultrasound are negative. You order a breast MRI and stain the node for GATA3, mammaglobin, GCDFP-15, and HER2. If the profile is breast, you treat her as stage II or III breast cancer, including radiation to that breast when the MRI shows a lesion. You do not call this disseminated cancer of unknown primary.",
+    "anchors": [
+      "CUP is limited by most authors to epithelial cancers and accounts for about 3–5% of malignancies.",
+      "On light microscopy, 60–65% are adenocarcinoma and 5% squamous. The other 30–35% are poorly differentiated. About 2% are neuroendocrine.",
+      "Aneuploidy is present in about 70%. Reported alterations include BCL2 in about 40%, p53 in 26–53%, and HER2 in 11%.",
+      "Serum CA-125, CA 19-9, and CA 15-3 do not find the primary.",
+      "Imaging plus immunohistochemistry identifies a primary in only about 20–30%. Gene-expression classifiers suggest a site in about 70–80%.",
+      "CK7 is the stain of lung, ovary, endometrium, and breast. CK20 marks gut, urothelium, and Merkel cells. TTF-1 is positive in about 68% of lung adenocarcinomas.",
+      "Isolated axillary adenocarcinoma in a woman is treated as breast cancer. Peritoneal serous carcinomatosis is treated as ovarian cancer. A young man with a midline poorly differentiated carcinoma may have a germ-cell tumor."
+    ],
+    "ideas": [
+      {
+        "term": "Favorable subset",
+        "gloss": "A CUP pattern with a known cancer's behavior and a known cancer's treatment. Axilla, peritoneum, midline, neck squamous, solitary site, neuroendocrine, and blastic bone with PSA."
+      },
+      {
+        "term": "CK7 and CK20",
+        "gloss": "The first immunohistochemistry split in an adenocarcinoma of unknown origin. The pair points at lung and gynecologic organs, or at gut and bladder."
+      },
+      {
+        "term": "CDX-2",
+        "gloss": "A nuclear marker of intestinal differentiation. It supports a colorectal profile, especially with CK20 positive and CK7 negative. It is not perfect."
+      },
+      {
+        "term": "Site-specific therapy",
+        "gloss": "Treatment chosen from a molecular or expression guess at the primary. It has been tested against empiric platinum-taxane chemotherapy. It is not yet a reason to skip the favorable clinical patterns."
+      }
+    ],
+    "path": [
+      {
+        "id": "what",
+        "kicker": "Definition",
+        "title": "Stop when the pattern is already a disease",
+        "body": "Most series limit CUP to carcinomas, about 3–5% of cancers. The biology is not a single entity. Chromosomes 1 and 12 are repeatedly abnormal, aneuploidy is found in about 70%, and the usual mutated genes of known cancers appear at ordinary rates: BCL2 around 40%, p53 from a quarter to a half, HER2 around 11%. None of those findings names the organ. Brain metastases are uncommon, about 5% or fewer. The workup is a careful exam, a directed CT, and immunohistochemistry done with the pathologist, not a standing panel of serum markers. CA-125, CA 19-9, and CA 15-3 are nonspecific here. FDG-PET finds a site in a minority and is most useful when the result would change a local therapy, such as a head and neck primary above a neck node. The combined yield of imaging and stains is only about 20–30%.",
+        "points": [
+          "Do not order a tumor-marker buffet.",
+          "Tell the pathologist what organs you are considering.",
+          "A single useful stain beats twelve decorative ones."
+        ]
+      },
+      {
+        "id": "stains",
+        "kicker": "Stains",
+        "title": "CK7, CK20, and one nuclear marker",
+        "body": "No stain is 100% sensitive. CK7 is normal in lung, ovary, endometrium, and breast. CK20 is normal in gastrointestinal epithelium, urothelium, and Merkel cells. CDX-2 supports an intestinal primary and is read with the cytokeratins: CK20 positive, CK7 negative, CDX-2 positive is the colorectal pattern. TTF-1 is nuclear and positive in about 68% of lung adenocarcinomas and about 25% of lung squamous cancers, and it also marks thyroid. Napsin A supports lung. GCDFP-15 is found in 62–72% of breast cancers. GATA3 helps, including in triple-negative breast cancers that lack the older breast stains. PSA and NKX3.1 or AMACR point at prostate. S100, SOX10, and HMB-45 point at melanoma, which is not a carcinoma but is what undifferentiated tumors sometimes are. A colon profile on a peritoneal biopsy, CDX-2 and CK20 positive and CK7 negative, should not be treated as ovarian cancer. Mesothelioma is calretinin and D2-40 positive and BerEP4 negative.",
+        "points": [
+          "TTF-1 positive, CK7 positive, CK20 negative: think lung.",
+          "Do not treat a CK20-positive, CK7-negative peritoneal cancer as ovary.",
+          "Melanoma is in the differential of an unstained undifferentiated tumor."
+        ]
+      },
+      {
+        "id": "favorable",
+        "kicker": "Favorable patterns",
+        "title": "Treat the pattern, not the word unknown",
+        "body": "Women with adenocarcinoma in an axillary node are treated as stage II or III breast cancer if the stains fit, after a breast MRI when mammogram and ultrasound are negative. Radiation goes to that breast if MRI finds a lesion. Drugs and hormone therapy follow age, node bulk, receptors, and HER2. Women with peritoneal serous carcinomatosis and a raised CA-125, and no ovarian mass, have primary peritoneal carcinoma. Gene expression matches ovarian cancer. Debulking plus a taxane and a platinum is the program. In one series of 258 such women, 22% had a complete response and median survival was 18 months. A young man with a midline poorly differentiated carcinoma is a germ-cell tumor until i(12p) and markers say otherwise. Response rates over 50% and long-term survival of 10–15% are reported when he is treated that way. An older smoker with a mediastinal node is more often lung or head and neck cancer. Low-grade neuroendocrine tumors are treated for symptoms with a somatostatin analogue, and with sunitinib, everolimus, or lutetium-177 dotatate when those fail. High-grade neuroendocrine carcinomas get a platinum doublet. Complete responses occur in 20–25%, and up to 10% of limited cases live past 5 years. Squamous carcinoma in a cervical node is dissected and radiated, with chemotherapy added for bulky N2 or N3 disease. A solitary metastasis can be cured with combined local therapy. Blastic bone lesions and a high PSA are prostate cancer.",
+        "points": [
+          "MRI the breast before calling an axillary node unknown.",
+          "Midline plus young man plus poorly differentiated equals germ cell.",
+          "A colon immunoprofile on the peritoneum changes the operation."
+        ]
+      },
+      {
+        "id": "disseminated",
+        "kicker": "The rest",
+        "title": "Liver, brain, and adrenal disease is the unfavorable group",
+        "body": "Disseminated CUP in liver, brain, or adrenal glands carries a poor prognosis. Performance status, the number of sites, the neutrophil-to-lymphocyte ratio, and the histology sort the outlook better than another scan. Empiric chemotherapy has been a platinum and a taxane. Expression classifiers suggest a primary in 70–80% of tested tumors, and one single-arm experience reported a median survival of 12.5 months when treatment followed the classifier. A randomized phase 2 trial has compared that site-specific strategy with carboplatin and paclitaxel. The chapter does not treat the classifier as a replacement for recognizing the favorable clinical subsets above. Those subsets should be pulled out first. What remains is a conversation about goals, because more immunohistochemistry after a full panel rarely changes the drug.",
+        "points": [
+          "Name a favorable subset before you call the case unfavorable.",
+          "A classifier is a hypothesis, not a new primary you have proved.",
+          "Poor performance status is the dominant prognostic fact."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Favorable CUP, and the cancer you pretend it is",
+        "caption": "Treat these as the named disease. Do not fold them into empiric CUP chemotherapy.",
+        "columns": [
+          "Pattern",
+          "Treat as"
+        ],
+        "rows": [
+          [
+            "Woman, axillary adenocarcinoma, breast stains",
+            "Stage II–III breast cancer"
+          ],
+          [
+            "Woman, peritoneal serous carcinoma, high CA-125",
+            "Ovarian cancer: debulk, taxane, platinum"
+          ],
+          [
+            "Young man, midline poorly differentiated carcinoma",
+            "Extragonadal germ-cell tumor"
+          ],
+          [
+            "Squamous carcinoma in a neck node",
+            "Head and neck cancer: dissect and radiate"
+          ],
+          [
+            "Low-grade neuroendocrine tumor",
+            "Somatostatin analogue, then targeted or radioligand therapy"
+          ],
+          [
+            "Blastic bones, high PSA",
+            "Prostate cancer"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "A serum marker panel instead of a conversation with the pathologist.",
+      "Missing a breast cancer in an axillary node.",
+      "Treating CK20-positive peritoneal disease as ovarian cancer.",
+      "Ignoring a germ-cell presentation in a young man.",
+      "Continuing scans after the pattern is already treatable."
+    ],
+    "questions": [
+      {
+        "q": "Adenocarcinoma in one axillary node of a woman, negative mammogram. Next step?",
+        "choices": [
+          "Empiric cisplatin and declare the primary unknown.",
+          "Breast MRI and breast immunostains. Treat as breast cancer if they fit.",
+          "CA 19-9, CEA, and CA 15-3 as the diagnostic test.",
+          "Bilateral mastectomy without stains."
+        ],
+        "answer": 1,
+        "why": "This is a favorable subset. MRI follows a negative mammogram and ultrasound. Stains include ER, mammaglobin, GCDFP-15, GATA3, and HER2. Treatment is stage II or III breast cancer."
+      },
+      {
+        "q": "CK20 positive, CK7 negative, CDX-2 positive on a peritoneal biopsy means:",
+        "choices": [
+          "Primary peritoneal serous carcinoma.",
+          "A colorectal profile. Do not use an ovarian program.",
+          "Melanoma.",
+          "Lung cancer, because TTF-1 is implied."
+        ],
+        "answer": 1,
+        "why": "That cytokeratin pair plus CDX-2 is the intestinal pattern. Primary peritoneal serous carcinoma is a müllerian, CK7-leaning disease. The chapter warns not to fold a colon profile into ovarian treatment."
+      },
+      {
+        "q": "Imaging and immunohistochemistry together identify a primary in about:",
+        "choices": [
+          "Nearly all patients.",
+          "20–30%.",
+          "None. The definition forbids it.",
+          "Only if CA-125 is used."
+        ],
+        "answer": 1,
+        "why": "The diagnostic yield of imaging plus immunohistochemistry is about 20–30%. Classifiers suggest a site more often, about 70–80%, which is not the same as proving it."
+      },
+      {
+        "q": "A 26-year-old man has a poorly differentiated midline carcinoma. The favorable move is:",
+        "choices": [
+          "Hospice, because CUP is uniformly fatal.",
+          "Evaluate and treat as an extragonadal germ-cell tumor.",
+          "Tamoxifen.",
+          "Neck dissection."
+        ],
+        "answer": 1,
+        "why": "Response rates over 50% and long-term survival of 10–15% are reported when this presentation is treated with platinum combination chemotherapy as a germ-cell tumor. An older smoker is a different story."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "084",
+      "089",
+      "093",
+      "094"
+    ]
+  },
+  {
+    "id": "098",
+    "number": 98,
+    "title": "Paraneoplastic Syndromes: Endocrinologic and Hematologic",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 22,
+    "lede": "A hormone from the wrong tissue, or a blood count driven by a tumor cytokine, is a paraneoplastic syndrome. Hypercalcemia is the one you will treat this week. The tumor is still the disease.",
+    "bedside": "A man with a new squamous lung cancer is confused, and his calcium is 15 mg/dL. You start saline at a few hundred milliliters an hour, replace phosphorus if it is low, and give zoledronate. You do not wait for a PTH-related peptide level to begin. You do send it, because humoral hypercalcemia of malignancy is the usual mechanism and PTHrP is high in about 80% of hypercalcemic patients with cancer.",
+    "anchors": [
+      "Humoral hypercalcemia occurs in up to 20% of patients with cancer. PTHrP is increased in about 80% of hypercalcemic cancer patients. Calcium above 14 mg/dL (3.5 mmol/L) is often symptomatic.",
+      "First treatment is saline, typically 200–500 mL/h, then a bisphosphonate. Zoledronate 4–8 mg IV or pamidronate 60–90 mg IV lowers calcium in 1–2 days. Denosumab is 120 mg weekly for 4 weeks, then monthly.",
+      "Ectopic ACTH is 10–20% of Cushing syndrome. Plasma ACTH is usually above 100 pg/mL. High-dose dexamethasone fails to suppress about 90% of ectopic sources and suppresses about 80% of pituitary adenomas.",
+      "SIADH is diagnosed exactly as in any other cause: low sodium, low plasma osmolality, urine that is not dilute. Severe symptoms or sodium under 115 mmol/L may need 3% saline, corrected at 0.5–1 mmol/L per hour.",
+      "Tumor hypoglycemia is often big IGF-II from a mesenchymal tumor, with low insulin and a low IGF-I.",
+      "Immunotherapy, especially CTLA-4 blockade and PD-1 or PD-L1 blockade, causes its own endocrinopathies. Those are drug effects, not ectopic hormones."
+    ],
+    "ideas": [
+      {
+        "term": "PTHrP",
+        "gloss": "The peptide most squamous cancers and many others secrete. It raises calcium the way PTH does and suppresses PTH itself. Local bone destruction is the other route, typical of breast cancer and myeloma."
+      },
+      {
+        "term": "Ectopic ACTH",
+        "gloss": "ACTH from a tumor, classically small-cell lung cancer or a bronchial carcinoid. The cortisol rise is fast, so the classic body habitus may be absent and hypokalemia may dominate."
+      },
+      {
+        "term": "Oncogenic osteomalacia",
+        "gloss": "FGF23 from a mesenchymal tumor wastes phosphate. The osteomalacia can be cured if the tumor is found and removed."
+      },
+      {
+        "term": "Consumptive hypothyroidism",
+        "gloss": "A tumor, often a large hepatic hemangioma in an infant or a vascular tumor, degrades thyroid hormone faster than the gland can make it."
+      }
+    ],
+    "path": [
+      {
+        "id": "calcium",
+        "kicker": "Calcium",
+        "title": "Saline and a bisphosphonate, while you name the mechanism",
+        "body": "Hypercalcemia is the common endocrine paraneoplastic syndrome, in up to 20% of patients with cancer at some point. The usual driver is PTHrP, high in about 80% of hypercalcemic people with cancer. PTH itself is suppressed, which separates this from primary hyperparathyroidism. Some lymphomas and granulomatous reactions make 1,25-dihydroxyvitamin D through unregulated 1-alpha-hydroxylase. Breast cancer and myeloma more often destroy bone locally. Above 14 mg/dL, confusion, polyuria, and constipation are expected. Volume comes first, 200–500 mL/h of saline unless the heart, liver, or kidneys cannot take it. A loop diuretic is for fluid overload, not a routine partner to saline. If phosphorus is low, replace it until it is above 3 mg/dL. Zoledronate or pamidronate then drops the calcium over 1–2 days. Denosumab is the antibody alternative when bisphosphonates are not enough or the kidney forbids them. Glucocorticoids are the specific drug when the mechanism is calcitriol. Cinacalcet is for parathyroid carcinoma more than for PTHrP. The cancer still has to be treated or the calcium returns.",
+        "points": [
+          "A suppressed PTH plus hypercalcemia in a smoker is PTHrP until proved otherwise.",
+          "Do not use a loop diuretic in a volume-depleted patient.",
+          "Recheck calcium. One dose of zoledronate is not a cure."
+        ]
+      },
+      {
+        "id": "sodium-cortisol",
+        "kicker": "Sodium and cortisol",
+        "title": "SIADH and ectopic ACTH are small-cell diseases until proved otherwise",
+        "body": "Ectopic vasopressin produces the same labs as any SIADH. The urine is not maximally dilute, the patient is euvolemic, and thyroid and adrenal function have to be checked because both deficiencies look similar. Fluid restriction is the base. Demeclocycline 150–300 mg three or four times a day works slowly and has been largely replaced by vaptans. Tolvaptan starts at 15 mg daily. Conivaptan is the intravenous option. Sodium under 115 mmol/L, or seizures and deep confusion, is 3% saline territory, and the rise is held to 0.5–1 mmol/L per hour so the brain is not injured by the correction. Ectopic ACTH causes 10–20% of Cushing syndrome. Small-cell lung cancer and neuroendocrine tumors lead. ACTH is usually above 100 pg/mL. A suppressed ACTH means the adrenals, or exogenous steroid, not this syndrome. High-dose dexamethasone, 8 mg, suppresses morning cortisol by half in about 80% of pituitary adenomas and fails in about 90% of ectopic sources. Hypokalemia is severe because the cortisol load overwhelms the kidney's ability to protect the mineralocorticoid receptor. Ketoconazole, metyrapone, mitotane, etomidate, or mifepristone block production or the receptor while the tumor is treated. Many patients progress through the block.",
+        "points": [
+          "Always exclude adrenal failure before you restrict fluid.",
+          "A cushingoid body is often absent when the cortisol rise is sudden.",
+          "Do not correct chronic hyponatremia quickly."
+        ]
+      },
+      {
+        "id": "other-endo",
+        "kicker": "Other hormones",
+        "title": "IGF-II, hCG, FGF23, and the drugs that mimic a syndrome",
+        "body": "Mesenchymal tumors, hemangiopericytomas among them, can secrete a poorly processed IGF-II. Insulin and C-peptide are low, IGF-I is low, and the patient is hypoglycemic in the fasting state. Glucose, glucocorticoids, and growth hormone are the bridges if the tumor cannot be removed. Chapter 80 makes the same point. hCG from a germ-cell tumor or a gestational tumor can stimulate the thyroid or the ovary. Oncogenic osteomalacia is FGF23, a low phosphate, and a tumor that may be small and in a bone or soft tissue. Removing it cures the phosphate wasting. Consumptive hypothyroidism is destruction of thyroid hormone by a vascular tumor, not a failed gland. Separate all of this from immunotherapy. CTLA-4 and PD-1 or PD-L1 antibodies cause hypophysitis, thyroiditis, adrenalitis, and diabetes by autoimmunity. Those patients need replacement, and sometimes the drug has to stop. They do not have an ectopic hormone to resect.",
+        "points": [
+          "Fasting hypoglycemia with low insulin is IGF-II or liver failure, not an insulinoma, until proved.",
+          "A low phosphate with bone pain is FGF23 until a mesenchymal tumor is excluded.",
+          "Checkpoint-inhibitor adrenal failure is a drug emergency, not Cushing syndrome."
+        ]
+      },
+      {
+        "id": "blood",
+        "kicker": "Blood counts",
+        "title": "Cytokines raise the counts. Thrombosis is Trousseau's, and also just cancer.",
+        "body": "Tumors secrete G-CSF, GM-CSF, and IL-6. The white count can look like leukemia and is polyclonal. Erythrocytosis from ectopic erythropoietin is classic for renal cell carcinoma, hepatocellular carcinoma, and cerebellar hemangioblastoma, and it is less common than ordinary hypoxia. Thrombocytosis is usually IL-6 and does not need a platelet-lowering drug unless the count is extreme or the patient is clotting. Eosinophilia raises the question of a T-cell lymphoma, a Hodgkin lymphoma, or a drug. Migratory superficial thrombophlebitis, Trousseau syndrome, is associated with mucin-producing adenocarcinomas, especially pancreatic. The clot is a reason to look for a cancer when it is unusual, and a reason to anticoagulate when the cancer is already known. The chapter includes a risk score for symptomatic venous thromboembolism in outpatients with cancer, built from the site of the cancer, the blood count, and the body mass. A high score is not a mandate for prophylaxis in every clinic. It is a way to see who is carrying more risk than the average solid tumor.",
+        "points": [
+          "A leukemoid reaction has mature neutrophils and a cancer, not blasts.",
+          "Do not phlebotomize a cancer patient for a high hematocrit until you know the cause.",
+          "Unprovoked, migratory superficial clots deserve a look at the pancreas."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "The hormone and the usual tumor",
+        "caption": "Mechanisms overlap. This is the first guess, not the whole differential.",
+        "columns": [
+          "Syndrome",
+          "Usual mechanism",
+          "Often from"
+        ],
+        "rows": [
+          [
+            "Hypercalcemia",
+            "PTHrP",
+            "Squamous cancers, renal, breast, myeloma by local bone loss"
+          ],
+          [
+            "SIADH",
+            "Vasopressin",
+            "Small-cell lung cancer"
+          ],
+          [
+            "Cushing",
+            "ACTH",
+            "Small-cell lung cancer, neuroendocrine tumors"
+          ],
+          [
+            "Hypoglycemia",
+            "Big IGF-II",
+            "Mesenchymal tumors, hepatocellular carcinoma"
+          ],
+          [
+            "Osteomalacia",
+            "FGF23",
+            "A small mesenchymal tumor"
+          ],
+          [
+            "Erythrocytosis",
+            "Erythropoietin",
+            "Renal cell, hepatocellular, hemangioblastoma"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Forcing diuresis before the patient is volume replete.",
+      "Restricting fluid in adrenal failure and calling it SIADH.",
+      "Correcting sodium faster than 0.5–1 mmol/L per hour when the hyponatremia is chronic.",
+      "Missing immunotherapy adrenalitis because the patient is on a PD-1 antibody rather than a known hormone-secreting cancer.",
+      "Treating PTHrP hypercalcemia with prednisone as if it were calcitriol."
+    ],
+    "questions": [
+      {
+        "q": "Calcium is 15 mg/dL in a patient with squamous lung cancer. PTH is low. The first treatment is:",
+        "choices": [
+          "Prednisone, because this is calcitriol.",
+          "Saline, then a bisphosphonate such as zoledronate.",
+          "Cinacalcet as the only drug.",
+          "Fluid restriction."
+        ],
+        "answer": 1,
+        "why": "Humoral hypercalcemia is volume depletion plus bone resorption driven by PTHrP. Saline at 200–500 mL/h comes first. Zoledronate or pamidronate follows. Steroids are for calcitriol-mediated disease. Cinacalcet is not the opening move."
+      },
+      {
+        "q": "High-dose dexamethasone suppresses cortisol in about 80% of pituitary Cushing cases and fails in about 90% of:",
+        "choices": [
+          "Adrenal adenomas, which have high ACTH.",
+          "Ectopic ACTH production.",
+          "SIADH.",
+          "Normal people, who never suppress."
+        ],
+        "answer": 1,
+        "why": "Ectopic ACTH usually does not suppress. ACTH is high, typically above 100 pg/mL. A suppressed ACTH excludes the syndrome and points at the adrenal or at exogenous steroid."
+      },
+      {
+        "q": "Fasting hypoglycemia, low insulin, low IGF-I, a large retroperitoneal mass. The peptide is:",
+        "choices": [
+          "Insulin from an islet-cell carcinoma.",
+          "Incompletely processed IGF-II.",
+          "PTHrP.",
+          "FGF23."
+        ],
+        "answer": 1,
+        "why": "Mesenchymal tumors secrete big IGF-II, which activates the insulin receptor. Insulin and C-peptide are suppressed. FGF23 lowers phosphate, not glucose."
+      },
+      {
+        "q": "A patient on a PD-1 antibody develops fatigue and a low cortisol. This is:",
+        "choices": [
+          "Ectopic ACTH.",
+          "A possible immunotherapy endocrinopathy, including adrenalitis, and replacement comes before any debate about the cancer.",
+          "PTHrP.",
+          "Always metastasis to both adrenals, so no steroids are given."
+        ],
+        "answer": 1,
+        "why": "Checkpoint inhibitors cause hypophysitis, thyroiditis, and adrenal failure by autoimmunity. That is a drug toxicity. It is treated with replacement. It is not an ectopic hormone syndrome."
+      }
+    ],
+    "diagrams": [
+      "hypercalcemia"
+    ],
+    "seeAlso": [
+      "080",
+      "083",
+      "116"
+    ]
+  },
+  {
+    "id": "099",
+    "number": 99,
+    "title": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis",
+    "section": "neoplastic",
+    "author": "Josep Dalmau, Francesc Graus",
+    "minutes": 20,
+    "lede": "A neurologic syndrome can be the first sign of a cancer, and the antibody tells you how hard to look. Intracellular antibodies mean a T-cell attack and a likely tumor. Surface antibodies are more treatable and less tightly tied to cancer.",
+    "bedside": "A 64-year-old woman who smoked for 40 years cannot walk and has oscillopsia. The MRI is nearly normal. You send serum and spinal fluid for Hu and for the cerebellar antibodies, you image the chest for small-cell lung cancer, and you tell her family that the cancer, if it is there, may still be too small to see. You will keep looking for at least 3 years if the antibody is one of the high-risk ones and the first scans are empty.",
+    "anchors": [
+      "In 60% of patients the neurologic symptoms come before the cancer is known.",
+      "Disabling paraneoplastic neurologic syndromes occur in 0.5–1% of cancer patients, in 2–3% of those with neuroblastoma or small-cell lung cancer, and in 30–50% of those with thymoma.",
+      "High-risk antibodies imply more than a 70% chance of a tumor. Intermediate risk is 30–70%. Low risk is under 30%.",
+      "Antibodies to intracellular antigens are Hu, Yo, Ma2, and CRMP5 among others. The damage is T-cell mediated and often irreversible. Surface-receptor antibodies are more often directly pathogenic and respond to immunotherapy.",
+      "Only 60–70% of central paraneoplastic syndromes, and under 20% of nerve and muscle syndromes, have a detectable antibody.",
+      "Anti-NMDA-receptor encephalitis shows a normal MRI in about 65%. Relapses occur in 12–24%. About 5% of patients have isolated psychosis.",
+      "If a high-risk antibody is present and no tumor is found, keep screening for at least 3 years."
+    ],
+    "ideas": [
+      {
+        "term": "High-risk antibody",
+        "gloss": "An antibody with more than a 70% chance of an underlying tumor. Hu with small-cell lung cancer and Yo with breast or ovarian cancer are the classic pairs."
+      },
+      {
+        "term": "Onconeural antigen",
+        "gloss": "A protein shared by the tumor and a neuron. The immune response aimed at the tumor hits the neuron."
+      },
+      {
+        "term": "Surface versus intracellular",
+        "gloss": "Surface antibodies can be removed and the synapse can recover. Intracellular antibodies mark a T-cell attack that has often already killed the neuron."
+      },
+      {
+        "term": "Lambert-Eaton syndrome",
+        "gloss": "Antibodies to the P/Q-type voltage-gated calcium channel. Strength improves with repetition. Small-cell lung cancer is the tumor to find."
+      }
+    ],
+    "path": [
+      {
+        "id": "frame",
+        "kicker": "Frame",
+        "title": "The syndrome often arrives before the mass",
+        "body": "These disorders can hit any level of the nervous system. Most are autoimmune responses set off by a cancer. In 60% the neurology comes first, which is why a normal scan does not end the workup. Clinically severe syndromes are uncommon, half a percent to 1% of all cancer patients, but they cluster: 2–3% of neuroblastoma and small-cell lung cancer, and 30–50% of thymoma. Antibodies are grouped by how often a tumor is found. High risk means more than 70%, intermediate 30–70%, low under 30%. Intracellular targets, Hu, Yo, Ri, Ma2, CRMP5, drive CD8 T cells into the tissue. Surface targets, NMDA, LGI1, Caspr2, AMPA, GABA-B, are themselves the antigen the antibody binds, so removing the antibody can help. GAD65 and GFAP are intracellular exceptions that sit with the lower-risk group. Immune-checkpoint inhibitors can produce a similar picture in under 3% of treated patients. That is a drug toxicity with the same antibodies, and the cancer may or may not be the antigen source.",
+        "points": [
+          "A normal MRI does not exclude the diagnosis.",
+          "Thymoma is the tumor that most often does this.",
+          "Ask about a recent checkpoint inhibitor before you call it classic paraneoplastic disease."
+        ]
+      },
+      {
+        "id": "approach",
+        "kicker": "Approach",
+        "title": "Antibody in serum and fluid, then a search matched to the antibody",
+        "body": "The CSF often shows fewer than 200 mononuclear cells, a raised protein, and oligoclonal bands. Antibodies are more sensitive when both serum and fluid are sent. A positive intracellular antibody in the right syndrome is enough to hunt the tumor. A negative antibody does not clear the patient: 30–40% of central syndromes and most neuropathies have no antibody you can order. The search follows the antibody. Hu, CRMP5, and GABA-B point at the chest and small-cell lung cancer. Yo points at ovary and breast. Ma2 in a young man points at a testicular germ-cell tumor, and about 30% of Ma2 encephalitis improves when that tumor is treated. NMDA receptor in a young woman points at an ovarian teratoma. If the first CT is empty and the antibody is high risk, keep screening for at least 3 years. MRI of a limbic encephalitis shows medial temporal FLAIR change, but herpes and HHV-6 do the same thing, so infection is excluded before you commit to immunotherapy. Nerve and muscle syndromes, Lambert-Eaton, myasthenia, dermatomyositis, and sensory neuronopathy, need the same logic with less help from MRI.",
+        "points": [
+          "Send serum and CSF.",
+          "A young man with Ma2 needs a testicular ultrasound.",
+          "Do not stop looking after one negative CT when the antibody is Hu or Yo."
+        ]
+      },
+      {
+        "id": "cns",
+        "kicker": "Brain and cord",
+        "title": "Limbic encephalitis, cerebellar destruction, and NMDA receptor disease",
+        "body": "Limbic encephalitis is memory loss, seizures, and temporal MRI change. Hu is the cancer-linked classic, with small-cell lung cancer, and the injury is often fixed. Ma2 adds brainstem and hypothalamic failure, including narcolepsy and endocrine loss, and is the germ-cell association. Antibodies against surface receptors, LGI1, Caspr2, AMPA, GABA-B, produce a similar picture that can improve. LGI1 is the faciobrachial dystonic seizure antibody and is less often paraneoplastic. Cerebellar degeneration with Yo antibodies destroys Purkinje cells. The patient is left severely ataxic, and immunotherapy rarely gives the function back, so finding a breast or ovarian cancer still matters for the cancer, not as a promise to restore walking. Opsoclonus-myoclonus in a child is neuroblastoma. In an adult it is breast or lung, or no tumor. Anti-NMDA-receptor encephalitis is often a young woman or a child. Psychiatric change, seizures, abnormal movements, autonomic storms, and hypoventilation follow. About 5% have psychosis alone. MRI is normal in about 65%. Relapse occurs in 12–24%. Many do well if the teratoma is removed and they receive steroids, intravenous immunoglobulin, plasma exchange, rituximab, or cyclophosphamide. That recovery is the contrast with Hu and Yo.",
+        "points": [
+          "Yo cerebellar degeneration does not wait for the scan to be obvious.",
+          "NMDA-receptor disease is treatable. Hu disease usually is not.",
+          "Faciobrachial seizures are LGI1 until proved otherwise."
+        ]
+      },
+      {
+        "id": "nerve",
+        "kicker": "Nerve and muscle",
+        "title": "Lambert-Eaton is the one to remember on rounds",
+        "body": "Sensory neuronopathy is a dorsal-root ganglionitis. The patient has sensory ataxia and dead reflexes, often with Hu antibodies and small-cell lung cancer. Lambert-Eaton myasthenic syndrome is proximal weakness that improves after a few seconds of effort, lost reflexes, and a dry mouth, from antibodies to presynaptic P/Q calcium channels. Small-cell lung cancer is the tumor. Myasthenia gravis with a thymoma is the other end of the neuromuscular junction, postsynaptic acetylcholine-receptor antibodies, and thymoma is present in a large minority. Dermatomyositis in an adult, especially with severe skin findings, prompts a cancer search. Necrotizing autoimmune myopathy is more often a statin antibody than a cancer. Stiff-person syndrome with amphiphysin antibodies is the paraneoplastic form. Breast cancer is the association. The GAD65 form is usually not a cancer. Retinopathy can be a cancer-associated loss of vision with antibodies against recoverin, again with small-cell lung cancer. Treatment of the tumor helps some of these patients. It almost never reverses a completed sensory neuronopathy or a completed cerebellar destruction. Say that before the family hears 'paraneoplastic' as a synonym for reversible.",
+        "points": [
+          "Strength that improves with repetition is Lambert-Eaton, not myasthenia.",
+          "A smoker with a sensory ataxia needs a chest CT.",
+          "Thymoma is both myasthenia and a general paraneoplastic risk."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "Antibody, syndrome, tumor to look for",
+        "caption": "High-yield pairs from this chapter. A negative antibody does not end the search when the syndrome is classic.",
+        "columns": [
+          "Antibody",
+          "Syndrome",
+          "Tumor"
+        ],
+        "rows": [
+          [
+            "Hu",
+            "Encephalomyelitis, sensory neuronopathy",
+            "Small-cell lung cancer"
+          ],
+          [
+            "Yo",
+            "Cerebellar degeneration",
+            "Breast, ovary"
+          ],
+          [
+            "Ma2",
+            "Limbic, brainstem, hypothalamic",
+            "Testicular germ cell"
+          ],
+          [
+            "NMDA receptor",
+            "Psychiatric change, movement, hypoventilation",
+            "Ovarian teratoma"
+          ],
+          [
+            "P/Q calcium channel",
+            "Lambert-Eaton",
+            "Small-cell lung cancer"
+          ],
+          [
+            "Ach receptor",
+            "Myasthenia",
+            "Thymoma"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Stopping after one negative body CT in a Hu-positive patient.",
+      "Promising recovery from Yo cerebellar degeneration if the ovary is removed.",
+      "Missing NMDA-receptor encephalitis because the MRI is normal.",
+      "Calling Lambert-Eaton myasthenia and looking only at the thymus.",
+      "Forgetting that checkpoint inhibitors cause the same antibodies."
+    ],
+    "questions": [
+      {
+        "q": "A smoker develops sensory ataxia and a Hu antibody. How long do you keep looking if the first chest CT is normal?",
+        "choices": [
+          "You stop. A normal CT excludes cancer.",
+          "At least 3 years, because this is a high-risk antibody.",
+          "One month.",
+          "Only if a second antibody appears."
+        ],
+        "answer": 1,
+        "why": "High-risk antibodies justify repeated tumor screening for at least 3 years. The neurologic disease precedes the visible cancer in 60% of patients."
+      },
+      {
+        "q": "Which syndrome is most likely to improve with immunotherapy and tumor removal?",
+        "choices": [
+          "Yo-antibody cerebellar degeneration.",
+          "Hu sensory neuronopathy.",
+          "Anti-NMDA-receptor encephalitis with a teratoma.",
+          "A completed Purkinje-cell loss of any cause."
+        ],
+        "answer": 2,
+        "why": "Surface antibodies are pathogenic and the synapse can recover. Intracellular antibodies mark a T-cell attack that has usually already destroyed neurons. NMDA-receptor disease is the treatable prototype."
+      },
+      {
+        "q": "Strength improves after 10 seconds of sustained contraction. Reflexes are absent. The antibody and the tumor are:",
+        "choices": [
+          "Acetylcholine receptor and thymoma.",
+          "P/Q-type calcium channel and small-cell lung cancer.",
+          "Yo and ovarian cancer.",
+          "LGI1 and no tumor."
+        ],
+        "answer": 1,
+        "why": "That facilitation is Lambert-Eaton. The channel is presynaptic P/Q calcium. The cancer is small cell. Myasthenia fatigues with repetition and points at the thymus."
+      },
+      {
+        "q": "Disabling paraneoplastic neurologic disease is most frequent in:",
+        "choices": [
+          "All cancers equally, about 20%.",
+          "Thymoma, 30–50%, and small-cell lung cancer or neuroblastoma, 2–3%.",
+          "Prostate cancer only.",
+          "Patients without cancer, by definition."
+        ],
+        "answer": 1,
+        "why": "Overall frequency is 0.5–1%. It rises to 2–3% in neuroblastoma and small-cell lung cancer and to 30–50% in thymoma."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "083",
+      "093",
+      "095"
+    ]
+  },
+  {
+    "id": "100",
+    "number": 100,
+    "title": "Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
+    "section": "neoplastic",
+    "author": "",
+    "minutes": 16,
+    "lede": "Cure is not the end of the chart. Radiation, chemotherapy, hormones, and indefinite targeted drugs each leave a specific late injury. A survivorship plan names which injury and who is watching it.",
+    "bedside": "A 34-year-old woman finished chest radiation and doxorubicin for Hodgkin lymphoma eight years ago. She feels well. The visit is not a social call. You ask about smoking, you plan breast imaging because of the radiation, you listen for a murmur and ask about chest pain, you check the TSH, and you write down who owns the heart surveillance so it does not fall between the oncologist and the internist.",
+    "anchors": [
+      "The goal of cancer treatment is still long-term disease control. Late effects are the cost, not a reason to withhold curative therapy.",
+      "Radiation's long list includes second cancers, coronary and valvular disease, pericardial disease, vascular disease, hypopituitarism, infertility, hypothyroidism, bone loss, and strictures of bowel or ureter.",
+      "Anthracyclines cause heart failure and contribute to acute leukemia and cognitive change. Alkylators cause marrow failure, infertility, lung fibrosis, and heart failure. Bleomycin causes lung fibrosis.",
+      "Platinum drugs leave neuropathy, hearing loss, renal tubular injury, and a risk of second cancers. Taxanes and vinca alkaloids leave neuropathy.",
+      "Aromatase inhibitors cause flashes and fractures. Antiandrogens cause sexual dysfunction.",
+      "Targeted drugs and immunotherapy, especially when given without a stop date, add late effects that the older chemotherapy tables do not capture.",
+      "A written survivorship care plan is the chapter's tool for handing this list to the patient and to the physicians who will see her for decades."
+    ],
+    "ideas": [
+      {
+        "term": "Late effect",
+        "gloss": "An injury that appears or grows years after treatment. Coronary disease after mediastinal radiation is the example. It is not the nausea of week one."
+      },
+      {
+        "term": "Long-term effect",
+        "gloss": "A problem that starts during treatment and does not leave, such as cisplatin neuropathy or chronic lymphedema."
+      },
+      {
+        "term": "Survivorship care plan",
+        "gloss": "A document that records the cancer, the drugs and doses, the radiation fields, and the surveillance each toxicity requires."
+      },
+      {
+        "term": "Indefinite targeted therapy",
+        "gloss": "A drug continued for years, such as endocrine therapy or a maintenance kinase inhibitor. Its toxicity clock does not stop at the last infusion."
+      }
+    ],
+    "path": [
+      {
+        "id": "heart-lung",
+        "kicker": "Heart and lung",
+        "title": "Radiation and anthracyclines age the same organs",
+        "body": "Mediastinal and left-chest radiation produces coronary disease, valve disease, pericardial constriction, and peripheral vascular disease years later. The risk is higher with higher dose, younger age at treatment, and ongoing smoking. Anthracyclines add a dose-related cardiomyopathy that can appear long after the last infusion. The two together, as in older Hodgkin regimens that used both, are worse than either alone. Fluoropyrimidines can cause coronary spasm during treatment and are listed with later coronary risk as well. Bleomycin, alkylators, gemcitabine, and the taxanes can leave interstitial lung disease. Platinum drugs add a slower interstitial process. A survivor who is short of breath needs those drugs named before anyone calls it deconditioning. Smoking cessation is treatment, not advice, after thoracic radiation or bleomycin.",
+        "points": [
+          "Ask the radiation field, not only the drug list.",
+          "Chest pain after mantle radiation is coronary disease until proved otherwise.",
+          "Do not ignore a falling ejection fraction because the cancer is gone."
+        ]
+      },
+      {
+        "id": "marrow-nerves",
+        "kicker": "Marrow and nerves",
+        "title": "Second cancers and the neuropathies that stay",
+        "body": "Alkylating agents and anthracyclines raise the risk of myelodysplasia and acute leukemia. The risk is concentrated in the first decade and is higher after repeated courses and after treatment late in life. Topoisomerase II inhibitors produce an earlier leukemia, often with an 11q23 rearrangement, which is why etoposide appears in the testicular-cancer discussion. Radiation adds solid cancers in the field, typically after 10 years. Breast cancer after chest radiation is the one with a screening rule, developed in the Hodgkin chapter. Platinum, taxanes, and vinca alkaloids leave peripheral neuropathy that may improve and often does not. Platinum also takes hearing and the renal tubule. Antimetabolites and the same neurotoxic drugs are implicated in the cognitive change survivors describe. None of this is imagined. It is also not a reason to skip a curative regimen. It is a reason to write the exposure down.",
+        "points": [
+          "Leukemia risk and solid-tumor risk have different clocks.",
+          "A survivor's numb feet may be cisplatin, not diabetes.",
+          "Hearing loss after cisplatin is permanent. Say so before the first dose."
+        ]
+      },
+      {
+        "id": "hormones",
+        "kicker": "Hormones and fertility",
+        "title": "Infertility, bone, thyroid, and the sexual effects of hormone therapy",
+        "body": "Alkylators sterilize many men and produce premature ovarian failure, with the risk falling as the woman is younger. Radiation to the pelvis or the pituitary does the same. Sperm banking and fertility referral belong before treatment, as chapter 93 says for young men. Neck radiation causes hypothyroidism, so a TSH is part of follow-up, and it can cause hypopituitarism when the field was cranial. Aromatase inhibitors thin bone and cause flashes. Fractures are the late event to prevent, not an surprise. Antiandrogens and androgen deprivation impair sexual function, libido, and bone, and the hot-flash treatment is in chapter 74. Tamoxifen's uterine effect is an endometrial-cancer risk, not a bone benefit you can ignore the uterus for. Children treated for cancer carry these endocrine deficits into adulthood. Growth, puberty, and fertility are part of their adult visits.",
+        "points": [
+          "Offer fertility preservation before the gonadotoxic dose.",
+          "Check TSH after neck radiation.",
+          "Aromatase inhibitors need a bone plan."
+        ]
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "title": "Someone has to own the list",
+        "body": "Newer drugs did not retire this problem. Targeted agents and immunotherapy, particularly when they are continued indefinitely, add colitis, endocrinopathy, pneumonitis, and vascular events that outlast the prescription. The chapter's practical answer is a survivorship care plan. It records the diagnosis, the regimen and cumulative doses, the radiation fields, and the specific surveillance: heart function after anthracyclines, breasts after chest radiation, thyroid after neck radiation, kidneys and hearing after cisplatin, lungs after bleomycin, marrow after alkylators. It also records the nonmedical damage. Work, insurance, anxiety, and depression are common and are not outside the internist's job. The oncologist and the primary physician should be able to say which of them is ordering the echocardiogram. A plan that lives only in the oncology discharge summary does not do that.",
+        "points": [
+          "Write cumulative anthracycline dose and radiation fields.",
+          "Name the physician who owns each screening test.",
+          "Psychological and financial harm are late effects too."
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "title": "What to watch, by exposure",
+        "caption": "Paraphrased from the chapter's therapy-toxicity table. Not every patient needs every test.",
+        "columns": [
+          "Exposure",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Chest or mediastinal radiation",
+            "Coronary and valve disease, second breast cancer, hypothyroidism if the neck was included"
+          ],
+          [
+            "Anthracycline",
+            "Heart failure, leukemia"
+          ],
+          [
+            "Alkylator",
+            "Marrow failure and leukemia, infertility, lung fibrosis"
+          ],
+          [
+            "Bleomycin",
+            "Pulmonary fibrosis"
+          ],
+          [
+            "Cisplatin",
+            "Neuropathy, hearing loss, kidney injury"
+          ],
+          [
+            "Aromatase inhibitor",
+            "Bone loss and fractures"
+          ]
+        ]
+      }
+    ],
+    "pitfalls": [
+      "Discharging a cured patient with no record of the radiation field.",
+      "Attributing chest pain to anxiety in a survivor of mediastinal radiation.",
+      "Forgetting fertility counseling until after cyclophosphamide.",
+      "Stopping thyroid checks after neck radiation because the patient feels well.",
+      "Assuming immunotherapy toxicity ends when the infusion stops."
+    ],
+    "questions": [
+      {
+        "q": "Eight years after chest radiation and doxorubicin, new exertional chest pain should be treated as:",
+        "choices": [
+          "Anxiety until a panic screen is done.",
+          "Possible radiation- and anthracycline-related coronary disease until proved otherwise.",
+          "Unrelated to treatment because 8 years is too late.",
+          "Bleomycin lung, which presents as angina."
+        ],
+        "answer": 1,
+        "why": "Radiation causes coronary disease years later. Anthracyclines injure myocardium. The interval is typical of a late effect, not evidence against one. Bleomycin injures lung, not the coronary artery in this pattern."
+      },
+      {
+        "q": "Which pair is correctly matched?",
+        "choices": [
+          "Bleomycin and heart failure as its main late effect.",
+          "Cisplatin and neuropathy, hearing loss, and tubular kidney injury.",
+          "Aromatase inhibitors and pulmonary fibrosis.",
+          "Vincristine and acute leukemia as its signature toxicity."
+        ],
+        "answer": 1,
+        "why": "Platinum's late list is nerve, ear, and tubule. Bleomycin is lung. Aromatase inhibitors are bone and flashes. Vinca alkaloids are neuropathy. Leukemia is the alkylator and anthracycline problem."
+      },
+      {
+        "q": "A survivorship care plan exists so that:",
+        "choices": [
+          "The patient can stop all follow-up.",
+          "Dose, field, and the surveillance each toxicity needs are written down and assigned.",
+          "Only the oncologist ever sees the patient again.",
+          "Late effects can be excluded if the cancer is in remission."
+        ],
+        "answer": 1,
+        "why": "The plan is the handoff. It records what was given and who watches the heart, the breast, the thyroid, the marrow, and the mind. Remission does not retire the toxicities."
+      },
+      {
+        "q": "Alkylating agents threaten fertility. The right time to discuss preservation is:",
+        "choices": [
+          "After the last cycle.",
+          "Before the first gonadotoxic dose.",
+          "Only if the patient asks five years later.",
+          "Never, because modern doses do not affect fertility."
+        ],
+        "answer": 1,
+        "why": "Sperm banking and fertility referral have to precede the exposure. Chapter 93 makes the same point for young men facing cisplatin and etoposide. After the fact, the options are narrower."
+      }
+    ],
+    "diagrams": [],
+    "seeAlso": [
+      "074",
+      "078",
+      "093",
+      "114"
+    ]
+  }
+]
